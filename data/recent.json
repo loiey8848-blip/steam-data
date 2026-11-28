@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-11-28T09:52:33.013621+00:00",
+  "updated_at_utc": "2026-11-28T18:00:34.903825+00:00",
   "games": [
     {
       "appid": 3287520,
@@ -102,12 +102,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2390230,
-      "name": "The Chef's Shift",
-      "playtime_2weeks": 483,
-      "playtime_forever": 662,
-      "img_icon_url": "fbe3a52f168d813eba729e9ce368c8bffb06c10e",
-      "playtime_windows_forever": 662,
+      "appid": 1298140,
+      "name": "Fobia - St. Dinfna Hotel",
+      "playtime_2weeks": 500,
+      "playtime_forever": 518,
+      "img_icon_url": "ced55561576d98a21322c1f3435ef40337a41e43",
+      "playtime_windows_forever": 518,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -152,6 +152,17 @@
       "playtime_forever": 16585,
       "img_icon_url": "23474d61e4506351f9b26f230fd417d017cf2806",
       "playtime_windows_forever": 16585,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2390230,
+      "name": "The Chef's Shift",
+      "playtime_2weeks": 222,
+      "playtime_forever": 662,
+      "img_icon_url": "fbe3a52f168d813eba729e9ce368c8bffb06c10e",
+      "playtime_windows_forever": 662,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -225,7 +236,7 @@
     {
       "appid": 4348910,
       "name": "Probably Stolen",
-      "playtime_2weeks": 31,
+      "playtime_2weeks": 24,
       "playtime_forever": 3964,
       "img_icon_url": "63d2172e624b8a6df1a81b98ed9869d1b8bbcb54",
       "playtime_windows_forever": 3964,

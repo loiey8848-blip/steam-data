@@ -1,63 +1,8 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-11-28T09:52:33.013621+00:00",
+  "updated_at_utc": "2026-11-28T18:00:34.903825+00:00",
   "owned_games": 1727,
-  "new_games": [
-    {
-      "appid": 1597580,
-      "name": "Clid the Snail",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 721180,
-      "name": "Dustborn",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 1709870,
-      "name": "Spirited Thief",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 908050,
-      "name": "Summer Catchers",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 968370,
-      "name": "The Blind Prophet",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 1095290,
-      "name": "Zombie Soup",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    }
-  ],
+  "new_games": [],
   "games": [
     {
       "appid": 3768760,
@@ -4697,11 +4642,11 @@
     {
       "appid": 1298140,
       "name": "Fobia - St. Dinfna Hotel",
-      "playtime_minutes": 18,
-      "playtime_hours": 0.3,
-      "last_played_unix": 1795857939,
-      "last_played_utc": "2026-11-28T09:25:39+00:00",
-      "recent": false
+      "playtime_minutes": 518,
+      "playtime_hours": 8.6,
+      "last_played_unix": 1795887944,
+      "last_played_utc": "2026-11-28T17:45:44+00:00",
+      "recent": true
     },
     {
       "appid": 2720280,
