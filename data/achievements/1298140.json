@@ -3,9 +3,9 @@
   "appid": 1298140,
   "game": "Fobia - St. Dinfna Hotel",
   "total": 28,
-  "unlocked": 25,
-  "percent": 89.3,
-  "updated_at_utc": "2026-11-28T23:31:00.222623+00:00",
+  "unlocked": 28,
+  "percent": 100.0,
+  "updated_at_utc": "2026-11-29T05:49:23.328338+00:00",
   "achievements": [
     {
       "apiname": "STARTER",
@@ -184,22 +184,22 @@
     },
     {
       "apiname": "RAMBO",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795923555,
       "name": "Killer",
       "description": "Upgrade all weapons to max level"
     },
     {
       "apiname": "VIP",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795926616,
       "name": "VIP Client",
       "description": "Finish the game 3 times"
     },
     {
       "apiname": "INVINCIBLE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795915824,
       "name": "Invincible",
       "description": "Finish the game without taking damage"
     }

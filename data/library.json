@@ -1,8 +1,18 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-11-28T23:32:32.659477+00:00",
-  "owned_games": 1727,
-  "new_games": [],
+  "updated_at_utc": "2026-11-29T05:50:52.549641+00:00",
+  "owned_games": 1728,
+  "new_games": [
+    {
+      "appid": 829110,
+      "name": "LEGO® DC Super-Villains",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    }
+  ],
   "games": [
     {
       "appid": 3768760,
@@ -2194,11 +2204,11 @@
     {
       "appid": 1597580,
       "name": "Clid the Snail",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 25,
+      "playtime_hours": 0.4,
+      "last_played_unix": 1795921987,
+      "last_played_utc": "2026-11-29T03:13:07+00:00",
+      "recent": true
     },
     {
       "appid": 1551980,
@@ -4642,10 +4652,10 @@
     {
       "appid": 1298140,
       "name": "Fobia - St. Dinfna Hotel",
-      "playtime_minutes": 518,
-      "playtime_hours": 8.6,
-      "last_played_unix": 1795887944,
-      "last_played_utc": "2026-11-28T17:45:44+00:00",
+      "playtime_minutes": 768,
+      "playtime_hours": 12.8,
+      "last_played_unix": 1795931239,
+      "last_played_utc": "2026-11-29T05:47:19+00:00",
       "recent": true
     },
     {
@@ -7088,6 +7098,15 @@
       "recent": false
     },
     {
+      "appid": 829110,
+      "name": "LEGO® DC Super-Villains",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
       "appid": 920210,
       "name": "LEGO® Star Wars™: The Skywalker Saga",
       "playtime_minutes": 0,
@@ -8197,11 +8216,11 @@
     {
       "appid": 2350790,
       "name": "Moonlighter 2: The Endless Vault",
-      "playtime_minutes": 128,
-      "playtime_hours": 2.1,
-      "last_played_unix": 1788451865,
-      "last_played_utc": "2026-09-03T16:11:05+00:00",
-      "recent": false
+      "playtime_minutes": 268,
+      "playtime_hours": 4.5,
+      "last_played_unix": 1795931244,
+      "last_played_utc": "2026-11-29T05:47:24+00:00",
+      "recent": true
     },
     {
       "appid": 1866130,
@@ -12602,7 +12621,7 @@
       "playtime_hours": 11.0,
       "last_played_unix": 1794720045,
       "last_played_utc": "2026-11-15T05:20:45+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 1045720,
@@ -13858,10 +13877,10 @@
     {
       "appid": 365590,
       "name": "Tom Clancy's The Division",
-      "playtime_minutes": 6301,
-      "playtime_hours": 105.0,
-      "last_played_unix": 1795857602,
-      "last_played_utc": "2026-11-28T09:20:02+00:00",
+      "playtime_minutes": 6365,
+      "playtime_hours": 106.1,
+      "last_played_unix": 1795920397,
+      "last_played_utc": "2026-11-29T02:46:37+00:00",
       "recent": true
     },
     {

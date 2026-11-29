@@ -3,9 +3,9 @@
   "appid": 2350790,
   "game": "Moonlighter 2: The Endless Vault",
   "total": 56,
-  "unlocked": 7,
-  "percent": 12.5,
-  "updated_at_utc": "2026-09-17T14:14:47.465930+00:00",
+  "unlocked": 14,
+  "percent": 25.0,
+  "updated_at_utc": "2026-11-29T05:50:22.255064+00:00",
   "achievements": [
     {
       "apiname": "ACH001_NAME",
@@ -51,8 +51,8 @@
     },
     {
       "apiname": "ACH008_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795924229,
       "name": "An Unwelcome Guest",
       "description": "Enter the Gallery for the first time."
     },
@@ -93,8 +93,8 @@
     },
     {
       "apiname": "ACH014_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795923489,
       "name": "Wrong Home",
       "description": "Meet Moloch for the first time."
     },
@@ -128,15 +128,15 @@
     },
     {
       "apiname": "ACH019_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795926672,
       "name": "The Price of Greed",
       "description": ""
     },
     {
       "apiname": "ACH020_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795928654,
       "name": "Pet the Bloblet",
       "description": ""
     },
@@ -198,8 +198,8 @@
     },
     {
       "apiname": "ACH030_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795925230,
       "name": "Market Recon",
       "description": "Discover all prices of a relic."
     },
@@ -233,8 +233,8 @@
     },
     {
       "apiname": "ACH035_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795930928,
       "name": "Bullseye",
       "description": "Shoot 100 enemies with your Gun."
     },
@@ -317,8 +317,8 @@
     },
     {
       "apiname": "ACH047_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795928239,
       "name": "New Companion",
       "description": "Rescue your first Bloblet."
     },
