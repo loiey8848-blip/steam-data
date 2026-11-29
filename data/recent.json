@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-11-29T15:10:39.668977+00:00",
+  "updated_at_utc": "2026-11-29T22:32:11.306471+00:00",
   "games": [
     {
       "appid": 3287520,
@@ -38,7 +38,7 @@
     {
       "appid": 4829780,
       "name": "开拓物语",
-      "playtime_2weeks": 1474,
+      "playtime_2weeks": 1391,
       "playtime_forever": 1654,
       "img_icon_url": "de60d766e2dad0c276d73268232fa0724e93e052",
       "playtime_windows_forever": 1654,
@@ -69,23 +69,34 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1298140,
+      "name": "Fobia - St. Dinfna Hotel",
+      "playtime_2weeks": 1033,
+      "playtime_forever": 1051,
+      "img_icon_url": "ced55561576d98a21322c1f3435ef40337a41e43",
+      "playtime_windows_forever": 1051,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2350790,
+      "name": "Moonlighter 2: The Endless Vault",
+      "playtime_2weeks": 1033,
+      "playtime_forever": 1161,
+      "img_icon_url": "d81f04ab67d598bcf786925d7c9295dac67d070f",
+      "playtime_windows_forever": 1161,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3681010,
       "name": "Nioh 3",
       "playtime_2weeks": 995,
       "playtime_forever": 5581,
       "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
       "playtime_windows_forever": 5581,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1298140,
-      "name": "Fobia - St. Dinfna Hotel",
-      "playtime_2weeks": 862,
-      "playtime_forever": 880,
-      "img_icon_url": "ced55561576d98a21322c1f3435ef40337a41e43",
-      "playtime_windows_forever": 880,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -102,34 +113,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2350790,
-      "name": "Moonlighter 2: The Endless Vault",
-      "playtime_2weeks": 601,
-      "playtime_forever": 729,
-      "img_icon_url": "d81f04ab67d598bcf786925d7c9295dac67d070f",
-      "playtime_windows_forever": 729,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3985950,
       "name": "R.I.P. - Reincarnation Insurance Program",
       "playtime_2weeks": 577,
       "playtime_forever": 2219,
       "img_icon_url": "9289c5c99cbf147fc1c6ca7c9a9986ca7063b90d",
       "playtime_windows_forever": 2219,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3734290,
-      "name": "Goblin Sushi",
-      "playtime_2weeks": 438,
-      "playtime_forever": 1027,
-      "img_icon_url": "62ce9d6a9ca1ba00a1c5355cd2951b55da8959a1",
-      "playtime_windows_forever": 1027,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -163,6 +152,17 @@
       "playtime_forever": 16585,
       "img_icon_url": "23474d61e4506351f9b26f230fd417d017cf2806",
       "playtime_windows_forever": 16585,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3734290,
+      "name": "Goblin Sushi",
+      "playtime_2weeks": 146,
+      "playtime_forever": 1027,
+      "img_icon_url": "62ce9d6a9ca1ba00a1c5355cd2951b55da8959a1",
+      "playtime_windows_forever": 1027,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -247,7 +247,7 @@
     {
       "appid": 4348910,
       "name": "Probably Stolen",
-      "playtime_2weeks": 24,
+      "playtime_2weeks": 17,
       "playtime_forever": 3964,
       "img_icon_url": "63d2172e624b8a6df1a81b98ed9869d1b8bbcb54",
       "playtime_windows_forever": 3964,

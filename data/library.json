@@ -1,11 +1,11 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-11-29T15:10:39.668977+00:00",
-  "owned_games": 1730,
+  "updated_at_utc": "2026-11-29T22:32:11.306471+00:00",
+  "owned_games": 1743,
   "new_games": [
     {
-      "appid": 1790930,
-      "name": "Crisol: Theater of Idols",
+      "appid": 1158370,
+      "name": "Aragami 2",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -13,8 +13,107 @@
       "recent": false
     },
     {
-      "appid": 1820000,
-      "name": "Homura Hime",
+      "appid": 3396010,
+      "name": "Black Friday Janitor: Clean the Whole Mall",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 1422440,
+      "name": "Cataclismo",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 418950,
+      "name": "DreadOut: Keepers of The Dark",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 2243110,
+      "name": "EMPTY SHELL",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 3010850,
+      "name": "Gears of War: E-Day",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 2069250,
+      "name": "High On Life 2",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 2830030,
+      "name": "MOTORSLICE",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 1947910,
+      "name": "OPUS: Prism Peak",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 1691190,
+      "name": "Rogue Waters",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 2982610,
+      "name": "Stonemachia",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 3486530,
+      "name": "Stupid Never Dies",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 2200410,
+      "name": "Tales from Candleforth",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -588,6 +687,15 @@
       "playtime_hours": 74.5,
       "last_played_unix": 1699184788,
       "last_played_utc": "2023-11-05T11:46:28+00:00",
+      "recent": false
+    },
+    {
+      "appid": 1158370,
+      "name": "Aragami 2",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
       "recent": false
     },
     {
@@ -1277,6 +1385,15 @@
     {
       "appid": 1138660,
       "name": "Black Book",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 3396010,
+      "name": "Black Friday Janitor: Clean the Whole Mall",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -1979,6 +2096,15 @@
     {
       "appid": 2305840,
       "name": "Cat Quest III",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 1422440,
+      "name": "Cataclismo",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -3579,6 +3705,15 @@
       "recent": false
     },
     {
+      "appid": 418950,
+      "name": "DreadOut: Keepers of The Dark",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
       "appid": 1859370,
       "name": "Dream House Days DX",
       "playtime_minutes": 1,
@@ -3856,6 +3991,15 @@
       "last_played_unix": 1795750722,
       "last_played_utc": "2026-11-27T03:38:42+00:00",
       "recent": true
+    },
+    {
+      "appid": 2243110,
+      "name": "EMPTY SHELL",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
     },
     {
       "appid": 1654660,
@@ -4670,10 +4814,10 @@
     {
       "appid": 1298140,
       "name": "Fobia - St. Dinfna Hotel",
-      "playtime_minutes": 880,
-      "playtime_hours": 14.7,
-      "last_played_unix": 1795937961,
-      "last_played_utc": "2026-11-29T07:39:21+00:00",
+      "playtime_minutes": 1051,
+      "playtime_hours": 17.5,
+      "last_played_unix": 1795977881,
+      "last_played_utc": "2026-11-29T18:44:41+00:00",
       "recent": true
     },
     {
@@ -4940,6 +5084,15 @@
     {
       "appid": 2106670,
       "name": "Gatekeeper",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 3010850,
+      "name": "Gears of War: E-Day",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -5817,6 +5970,15 @@
       "playtime_hours": 5.5,
       "last_played_unix": 1678626853,
       "last_played_utc": "2023-03-12T13:14:13+00:00",
+      "recent": false
+    },
+    {
+      "appid": 2069250,
+      "name": "High On Life 2",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
       "recent": false
     },
     {
@@ -8243,10 +8405,10 @@
     {
       "appid": 2350790,
       "name": "Moonlighter 2: The Endless Vault",
-      "playtime_minutes": 729,
-      "playtime_hours": 12.2,
-      "last_played_unix": 1795964458,
-      "last_played_utc": "2026-11-29T15:00:58+00:00",
+      "playtime_minutes": 1161,
+      "playtime_hours": 19.4,
+      "last_played_unix": 1795990387,
+      "last_played_utc": "2026-11-29T22:13:07+00:00",
       "recent": true
     },
     {
@@ -8310,6 +8472,15 @@
       "playtime_hours": 37.5,
       "last_played_unix": 1787296041,
       "last_played_utc": "2026-08-21T07:07:21+00:00",
+      "recent": false
+    },
+    {
+      "appid": 2830030,
+      "name": "MOTORSLICE",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
       "recent": false
     },
     {
@@ -8958,6 +9129,15 @@
       "playtime_hours": 13.2,
       "last_played_unix": 1676564120,
       "last_played_utc": "2023-02-16T16:15:20+00:00",
+      "recent": false
+    },
+    {
+      "appid": 1947910,
+      "name": "OPUS: Prism Peak",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
       "recent": false
     },
     {
@@ -10466,6 +10646,15 @@
     {
       "appid": 1069690,
       "name": "Rogue Lords",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 1691190,
+      "name": "Rogue Waters",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -11994,6 +12183,15 @@
       "recent": false
     },
     {
+      "appid": 2982610,
+      "name": "Stonemachia",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
       "appid": 312670,
       "name": "Strange Brigade",
       "playtime_minutes": 129,
@@ -12050,6 +12248,15 @@
     {
       "appid": 1035560,
       "name": "Struggling",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 3486530,
+      "name": "Stupid Never Dies",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -12329,6 +12536,15 @@
     {
       "appid": 1652250,
       "name": "Tales And Tactics",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 2200410,
+      "name": "Tales from Candleforth",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,

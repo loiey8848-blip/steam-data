@@ -3,9 +3,9 @@
   "appid": 2350790,
   "game": "Moonlighter 2: The Endless Vault",
   "total": 56,
-  "unlocked": 29,
-  "percent": 51.8,
-  "updated_at_utc": "2026-11-29T15:10:07.819962+00:00",
+  "unlocked": 36,
+  "percent": 64.3,
+  "updated_at_utc": "2026-11-29T22:31:38.361154+00:00",
   "achievements": [
     {
       "apiname": "ACH001_NAME",
@@ -86,8 +86,8 @@
     },
     {
       "apiname": "ACH013_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795969938,
       "name": "Sweet Petrichor",
       "description": "Defeat Monte."
     },
@@ -177,8 +177,8 @@
     },
     {
       "apiname": "ACH026_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795974013,
       "name": "Expert Merchant",
       "description": "Complete the 4th challenge of the Endless Vault."
     },
@@ -191,8 +191,8 @@
     },
     {
       "apiname": "ACH029_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795974737,
       "name": "A Growing Business",
       "description": "Upgrade the Moonlighter to level 3."
     },
@@ -205,8 +205,8 @@
     },
     {
       "apiname": "ACH031_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795971143,
       "name": "Impulse Purchases",
       "description": "Spend a total of 123,456 gold."
     },
@@ -219,15 +219,15 @@
     },
     {
       "apiname": "ACH033_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795967233,
       "name": "Master Looter",
       "description": "Open 100 chests."
     },
     {
       "apiname": "ACH034_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795966068,
       "name": "Home Run",
       "description": "Defeat 50 enemies by ejecting them with the backpack."
     },
@@ -247,8 +247,8 @@
     },
     {
       "apiname": "ACH037_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1795979821,
       "name": "Humble Hero",
       "description": "Defeat a boss with the broom."
     },
