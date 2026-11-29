@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-11-29T05:50:52.549641+00:00",
+  "updated_at_utc": "2026-11-29T15:10:39.668977+00:00",
   "games": [
     {
       "appid": 3287520,
@@ -38,7 +38,7 @@
     {
       "appid": 4829780,
       "name": "开拓物语",
-      "playtime_2weeks": 1631,
+      "playtime_2weeks": 1474,
       "playtime_forever": 1654,
       "img_icon_url": "de60d766e2dad0c276d73268232fa0724e93e052",
       "playtime_windows_forever": 1654,
@@ -82,10 +82,10 @@
     {
       "appid": 1298140,
       "name": "Fobia - St. Dinfna Hotel",
-      "playtime_2weeks": 750,
-      "playtime_forever": 768,
+      "playtime_2weeks": 862,
+      "playtime_forever": 880,
       "img_icon_url": "ced55561576d98a21322c1f3435ef40337a41e43",
-      "playtime_windows_forever": 768,
+      "playtime_windows_forever": 880,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -97,6 +97,17 @@
       "playtime_forever": 832,
       "img_icon_url": "56033402015426177f92036f5d9de0236a6a3520",
       "playtime_windows_forever": 832,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2350790,
+      "name": "Moonlighter 2: The Endless Vault",
+      "playtime_2weeks": 601,
+      "playtime_forever": 729,
+      "img_icon_url": "d81f04ab67d598bcf786925d7c9295dac67d070f",
+      "playtime_windows_forever": 729,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -163,17 +174,6 @@
       "playtime_forever": 496,
       "img_icon_url": "7e0e360b65bd59eb7ac9a25e78c6ac715a05d243",
       "playtime_windows_forever": 496,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2350790,
-      "name": "Moonlighter 2: The Endless Vault",
-      "playtime_2weeks": 140,
-      "playtime_forever": 268,
-      "img_icon_url": "d81f04ab67d598bcf786925d7c9295dac67d070f",
-      "playtime_windows_forever": 268,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -251,17 +251,6 @@
       "playtime_forever": 3964,
       "img_icon_url": "63d2172e624b8a6df1a81b98ed9869d1b8bbcb54",
       "playtime_windows_forever": 3964,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3433110,
-      "name": "Cinema Theater Tycoon",
-      "playtime_2weeks": 17,
-      "playtime_forever": 17,
-      "img_icon_url": "4e1d95c87b78862c47c2f378f6d46d0df4e163bd",
-      "playtime_windows_forever": 17,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -349,17 +338,6 @@
       "playtime_2weeks": 1,
       "playtime_forever": 1,
       "img_icon_url": "0a589003807db78755d6898f13eae077d5cef1ca",
-      "playtime_windows_forever": 1,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2929250,
-      "name": "over the hill",
-      "playtime_2weeks": 1,
-      "playtime_forever": 1,
-      "img_icon_url": "00c947bb54b601d8f61cb9dee1d2fced70108b4a",
       "playtime_windows_forever": 1,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
