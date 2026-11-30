@@ -1,124 +1,16 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-11-29T22:32:11.306471+00:00",
-  "owned_games": 1743,
+  "updated_at_utc": "2026-11-30T06:28:21.331437+00:00",
+  "owned_games": 1744,
   "new_games": [
     {
-      "appid": 1158370,
-      "name": "Aragami 2",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 3396010,
-      "name": "Black Friday Janitor: Clean the Whole Mall",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 1422440,
-      "name": "Cataclismo",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 418950,
-      "name": "DreadOut: Keepers of The Dark",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 2243110,
-      "name": "EMPTY SHELL",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 3010850,
-      "name": "Gears of War: E-Day",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 2069250,
-      "name": "High On Life 2",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 2830030,
-      "name": "MOTORSLICE",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 1947910,
-      "name": "OPUS: Prism Peak",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 1691190,
-      "name": "Rogue Waters",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 2982610,
-      "name": "Stonemachia",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 3486530,
-      "name": "Stupid Never Dies",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 2200410,
-      "name": "Tales from Candleforth",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "appid": 562260,
+      "name": "WAVESHAPER",
+      "playtime_minutes": 176,
+      "playtime_hours": 2.9,
+      "last_played_unix": 1796019280,
+      "last_played_utc": "2026-11-30T06:14:40+00:00",
+      "recent": true
     }
   ],
   "games": [
@@ -5093,11 +4985,11 @@
     {
       "appid": 3010850,
       "name": "Gears of War: E-Day",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 18,
+      "playtime_hours": 0.3,
+      "last_played_unix": 1796006798,
+      "last_played_utc": "2026-11-30T02:46:38+00:00",
+      "recent": true
     },
     {
       "appid": 735290,
@@ -5232,7 +5124,7 @@
       "playtime_hours": 17.1,
       "last_played_unix": 1794790503,
       "last_played_utc": "2026-11-16T00:55:03+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 438490,
@@ -8405,10 +8297,10 @@
     {
       "appid": 2350790,
       "name": "Moonlighter 2: The Endless Vault",
-      "playtime_minutes": 1161,
-      "playtime_hours": 19.4,
-      "last_played_unix": 1795990387,
-      "last_played_utc": "2026-11-29T22:13:07+00:00",
+      "playtime_minutes": 1572,
+      "playtime_hours": 26.2,
+      "last_played_unix": 1796019297,
+      "last_played_utc": "2026-11-30T06:14:57+00:00",
       "recent": true
     },
     {
@@ -15034,6 +14926,15 @@
       "last_played_unix": 0,
       "last_played_utc": null,
       "recent": false
+    },
+    {
+      "appid": 562260,
+      "name": "WAVESHAPER",
+      "playtime_minutes": 176,
+      "playtime_hours": 2.9,
+      "last_played_unix": 1796019280,
+      "last_played_utc": "2026-11-30T06:14:40+00:00",
+      "recent": true
     },
     {
       "appid": 1823930,

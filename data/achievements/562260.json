@@ -1,0 +1,879 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 562260,
+  "game": "WAVESHAPER",
+  "total": 124,
+  "unlocked": 2,
+  "percent": 1.6,
+  "updated_at_utc": "2026-11-30T06:26:09.626194+00:00",
+  "achievements": [
+    {
+      "apiname": "ACHIEVEMENT_FRIENDS_HIGHSCORE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "THE KING IN THE LAND OF THE BLIND",
+      "description": "Have the best high score or streak among your friends (4 friends minimum)"
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE I",
+      "description": "Reach a score of 5 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE II",
+      "description": "Reach a score of 20 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE III",
+      "description": "Reach a score of 40 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE IV",
+      "description": "Reach a score of 60 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE V",
+      "description": "Reach a score of 80 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_6",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE VI",
+      "description": "Reach a score of 100 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_7",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE VII",
+      "description": "Reach a score of 120 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_FULL_HEAL_1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "COMEBACK I",
+      "description": "Heal from one health to full health on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_FULL_HEAL_2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "COMEBACK II",
+      "description": "Heal from one health to full health twice in one run on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_FULL_HEAL_3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "COMEBACK III",
+      "description": "Heal from one health to full health three times in one run on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_FULL_HEAL_4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "COMEBACK IV",
+      "description": "Heal from one health to full health four times in one run on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_FULL_HEAL_5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "COMEBACK V",
+      "description": "Heal from one health to full health five times in one run on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK I",
+      "description": "Earn 20 score without taking damage on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK II",
+      "description": "Earn 40 score without taking damage on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK III",
+      "description": "Earn 60 score without taking damage on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK IV",
+      "description": "Earn 80 score without taking damage on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_6",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK VI",
+      "description": "Earn 120 score without taking damage."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_8",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK VIII",
+      "description": "Earn 140 score without taking damage on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_10",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK X",
+      "description": "Earn 160 score without taking damage on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_5000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XXIII",
+      "description": "Earn 5,000 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_ATTEMPTS_2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "CONSOLATION PRIZE",
+      "description": "30 attempts."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_8",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE VIII",
+      "description": "Reach a score of 140 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_0",
+      "achieved": 1,
+      "unlocktime": 1796008713,
+      "name": "HOW DO I PLAY THIS GAME?",
+      "description": " "
+    },
+    {
+      "apiname": "ACHIEVEMENT_FULL_HEAL_6",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "COMEBACK VI",
+      "description": "Heal from one health to full health six times in one run on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_9",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE IX",
+      "description": "Reach a score of 160 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_10",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE X",
+      "description": "Reach a score of 180 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_11",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XI",
+      "description": "Reach a score of 200 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_12",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XII",
+      "description": "Reach a score of 220 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_13",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XIII",
+      "description": "Reach a score of 240 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_14",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XIV",
+      "description": "Reach a score of 260 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_15",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XV",
+      "description": "Reach a score of 280 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_16",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XVI",
+      "description": "Reach a score of 300 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_17",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XVII",
+      "description": "Reach a score of 320 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_18",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XVIII",
+      "description": "Reach a score of 330 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_19",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XIX",
+      "description": "Reach a score of 340 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_20",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XX",
+      "description": "Reach a score of 350 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_21",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXI",
+      "description": "Reach a score of 360 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_22",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXII",
+      "description": "Reach a score of 370 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_23",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXIII",
+      "description": "Reach a score of 380 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_24",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXIV",
+      "description": "Reach a score of 390 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_25",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXV",
+      "description": "Reach a score of 400 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_26",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXVI",
+      "description": "Reach a score of 410 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_27",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXVII",
+      "description": "Reach a score of 420 on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_01",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE I (HARD MODE)",
+      "description": "Reach a score of 10 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_02",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE II (HARD MODE)",
+      "description": "Reach a score of 20 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_03",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE III (HARD MODE)",
+      "description": "Reach a score of 30 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_04",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE IV (HARD MODE)",
+      "description": "Reach a score of 40 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_05",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE V (HARD MODE)",
+      "description": "Reach a score of 50 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_06",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE VI (HARD MODE)",
+      "description": "Reach a score of 60 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_07",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE VII (HARD MODE)",
+      "description": "Reach a score of 70 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_08",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE VIII (HARD MODE)",
+      "description": "Reach a score of 80 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_09",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE IX (HARD MODE)",
+      "description": "Reach a score of 90 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_10",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE X (HARD MODE)",
+      "description": "Reach a score of 100 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_11",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XI (HARD MODE)",
+      "description": "Reach a score of 110 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_12",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XII (HARD MODE)",
+      "description": "Reach a score of 120 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_13",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XIII (HARD MODE)",
+      "description": "Reach a score of 130 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_14",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XIV (HARD MODE)",
+      "description": "Reach a score of 140 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_15",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XV (HARD MODE)",
+      "description": "Reach a score of 150 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_16",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XVI (HARD MODE)",
+      "description": "Reach a score of 160 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_17",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XVII (HARD MODE)",
+      "description": "Reach a score of 170 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_18",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XVIII (HARD MODE)",
+      "description": "Reach a score of 180 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_19",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XIX (HARD MODE)",
+      "description": "Reach a score of 190 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_20",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XX (HARD MODE)",
+      "description": "Reach a score of 200 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_21",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXI (HARD MODE)",
+      "description": "Reach a score of 210 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_22",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXII (HARD MODE)",
+      "description": "Reach a score of 220 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_23",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXIII (HARD MODE)",
+      "description": "Reach a score of 230 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_24",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXIV (HARD MODE)",
+      "description": "Reach a score of 240 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_25",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXV (HARD MODE)",
+      "description": "Reach a score of 250 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCORE_HM_26",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "HIGH SCORE XXVI (HARD MODE)",
+      "description": "Reach a score of 260 on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_FULL_HEAL_HM_1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "COMEBACK I (HARD MODE)",
+      "description": "Heal from one health to full health on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_FULL_HEAL_HM_2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "COMEBACK II (HARD MODE)",
+      "description": "Heal from one health to full health twice in one run on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_FULL_HEAL_HM_3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "COMEBACK III (HARD MODE)",
+      "description": "Heal from one health to full health three times in one run on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_FULL_HEAL_HM_4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "COMEBACK IV (HARD MODE)",
+      "description": "Heal from one health to full health four times in one run on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_FULL_HEAL_HM_5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "COMEBACK V (HARD MODE)",
+      "description": "Heal from one health to full health five times in one run on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_FULL_HEAL_HM_6",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "COMEBACK VI (HARD MODE)",
+      "description": "Heal from one health to full health six times in one run on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_RTFM",
+      "achieved": 1,
+      "unlocktime": 1796008740,
+      "name": "RTFM",
+      "description": " "
+    },
+    {
+      "apiname": "ACHIEVEMENT_SPRITE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "BRING YOUR OWN SPRITES",
+      "description": "Use a custom sprite."
+    },
+    {
+      "apiname": "ACHIEVEMENT_CONTROLS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "ASSUMING CONTROL",
+      "description": "Customize the controls."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SHAPE1_1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "SHAPE I",
+      "description": "Destroy Triangle (up) 200 times."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SHAPE2_1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "SHAPE II",
+      "description": "Destroy Triangle (down) 200 times."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SHAPE3_1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "SHAPE III",
+      "description": "Destroy Square (up) 200 times."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SHAPE4_1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "SHAPE IV",
+      "description": "Destroy Square (down) 200 times."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SCREENSHOT",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TAKE A PICTURE",
+      "description": "Take a screenshot using the Steam overlay."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK V",
+      "description": "Earn 100 score without taking damage on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_7",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK VII",
+      "description": "Earn 130 score without taking damage on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_9",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK IX",
+      "description": "Earn 150 score without taking damage on Normal difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_HM_1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK I (HARD MODE)",
+      "description": "Earn 10 score without taking damage on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_HM_2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK II (HARD MODE)",
+      "description": "Earn 20 score without taking damage on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_HM_3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK III (HARD MODE)",
+      "description": "Earn 30 score without taking damage on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_HM_4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK IV (HARD MODE)",
+      "description": "Earn 40 score without taking damage on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_HM_5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK V (HARD MODE)",
+      "description": "Earn 50 score without taking damage on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_HM_6",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK VI (HARD MODE)",
+      "description": "Earn 60 score without taking damage on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_HM_7",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK VII (HARD MODE)",
+      "description": "Earn 70 score without taking damage on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_HM_8",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK VIII (HARD MODE)",
+      "description": "Earn 80 score without taking damage on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_HM_9",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK IX (HARD MODE)",
+      "description": "Earn 90 score without taking damage on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_STREAK_HM_10",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "STREAK X (HARD MODE)",
+      "description": "Earn 100 score without taking damage on Hard difficulty."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SHAPE1_2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "SHAPE V",
+      "description": "Destroy Triangle (up) 400 times."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SHAPE2_2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "SHAPE VI",
+      "description": "Destroy Triangle (down) 400 times."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SHAPE3_2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "SHAPE VII",
+      "description": "Destroy Square (up) 400 times."
+    },
+    {
+      "apiname": "ACHIEVEMENT_SHAPE4_2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "SHAPE VIII",
+      "description": "Destroy Square (down) 400 times."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE I",
+      "description": "Earn 100 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE II",
+      "description": "Earn 200 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE III",
+      "description": "Earn 300 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE IV",
+      "description": "Earn 400 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE V",
+      "description": "Earn 500 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_6",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE VI",
+      "description": "Earn 600 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_7",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE VII",
+      "description": "Earn 700 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_8",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE VIII",
+      "description": "Earn 800 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_9",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE IX",
+      "description": "Earn 900 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_10",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE X",
+      "description": "Earn 1,000 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_11",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XI",
+      "description": "Earn 1,250 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_12",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XII",
+      "description": "Earn 1,500 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_13",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XIII",
+      "description": "Earn 1,750 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_14",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XIV",
+      "description": "Earn 2,000 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_15",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XV",
+      "description": "Earn 2,250 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_16",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XVI",
+      "description": "Earn 2,500 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_17",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XVII",
+      "description": "Earn 2,750 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_18",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XVIII",
+      "description": "Earn 3,000 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_19",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XIX",
+      "description": "Earn 3,250 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_20",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XX",
+      "description": "Earn 3,500 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_21",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XXI",
+      "description": "Earn 3,750 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_SCORE_22",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "TOTAL SCORE XXII",
+      "description": "Earn 4,000 score across any number of runs."
+    },
+    {
+      "apiname": "ACHIEVEMENT_TOTAL_ATTEMPTS_1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "EVERYONE'S A WINNER",
+      "description": "except Stace"
+    }
+  ]
+}

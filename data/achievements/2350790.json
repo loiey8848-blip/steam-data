@@ -3,9 +3,9 @@
   "appid": 2350790,
   "game": "Moonlighter 2: The Endless Vault",
   "total": 56,
-  "unlocked": 36,
-  "percent": 64.3,
-  "updated_at_utc": "2026-11-29T22:31:38.361154+00:00",
+  "unlocked": 43,
+  "percent": 76.8,
+  "updated_at_utc": "2026-11-30T06:27:51.674503+00:00",
   "achievements": [
     {
       "apiname": "ACH001_NAME",
@@ -275,36 +275,36 @@
     },
     {
       "apiname": "ACH027_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796008476,
       "name": "Chosen Merchant",
       "description": "Complete the 5th challenge of the Endless Vault."
     },
     {
       "apiname": "ACH041_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796013184,
       "name": "Legendary Merchant",
       "description": "Complete the 6th challenge of the Endless Vault."
     },
     {
       "apiname": "ACH043_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796000742,
       "name": "Twilight Knight",
       "description": "Complete the Ultimate Kalina Challenge."
     },
     {
       "apiname": "ACH044_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796003290,
       "name": "Red Pill",
       "description": "Complete the Ultimate Gallery Challenge."
     },
     {
       "apiname": "ACH045_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796007630,
       "name": "Dream Catcher",
       "description": "Complete the Ultimate Aeolia Challenge."
     },
@@ -366,8 +366,8 @@
     },
     {
       "apiname": "ACH042_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796017389,
       "name": "Golden Merchant",
       "description": "Complete the 7th challenge of the Endless Vault."
     },
@@ -394,8 +394,8 @@
     },
     {
       "apiname": "ACH057_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796014085,
       "name": "Little Emporium",
       "description": "Upgrade the Moonlighter to level 4."
     }
