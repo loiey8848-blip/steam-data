@@ -3,9 +3,9 @@
   "appid": 3010850,
   "game": "Gears of War: E-Day",
   "total": 55,
-  "unlocked": 1,
-  "percent": 1.8,
-  "updated_at_utc": "2026-11-30T06:28:04.465397+00:00",
+  "unlocked": 3,
+  "percent": 5.5,
+  "updated_at_utc": "2026-11-30T20:54:06.001133+00:00",
   "achievements": [
     {
       "apiname": "Spend_Energy",
@@ -51,15 +51,15 @@
     },
     {
       "apiname": "Emergence_Begins",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796045751,
       "name": "Emergence Begins",
       "description": ""
     },
     {
       "apiname": "We_Must_Improvise",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796047176,
       "name": "We Must Improvise",
       "description": ""
     },

@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-11-30T06:28:21.331437+00:00",
+  "updated_at_utc": "2026-11-30T20:54:24.486853+00:00",
   "games": [
     {
       "appid": 3287520,
@@ -25,23 +25,23 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2350790,
+      "name": "Moonlighter 2: The Endless Vault",
+      "playtime_2weeks": 2237,
+      "playtime_forever": 2365,
+      "img_icon_url": "d81f04ab67d598bcf786925d7c9295dac67d070f",
+      "playtime_windows_forever": 2365,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 4521650,
       "name": "Farm & Feast",
       "playtime_2weeks": 1644,
       "playtime_forever": 1644,
       "img_icon_url": "aee84a25a559ef6e7831e10d82586cb8fe380459",
       "playtime_windows_forever": 1644,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2350790,
-      "name": "Moonlighter 2: The Endless Vault",
-      "playtime_2weeks": 1444,
-      "playtime_forever": 1572,
-      "img_icon_url": "d81f04ab67d598bcf786925d7c9295dac67d070f",
-      "playtime_windows_forever": 1572,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -69,17 +69,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4829780,
-      "name": "开拓物语",
-      "playtime_2weeks": 1135,
-      "playtime_forever": 1654,
-      "img_icon_url": "de60d766e2dad0c276d73268232fa0724e93e052",
-      "playtime_windows_forever": 1654,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1298140,
       "name": "Fobia - St. Dinfna Hotel",
       "playtime_2weeks": 1033,
@@ -102,6 +91,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 4829780,
+      "name": "开拓物语",
+      "playtime_2weeks": 808,
+      "playtime_forever": 1654,
+      "img_icon_url": "de60d766e2dad0c276d73268232fa0724e93e052",
+      "playtime_windows_forever": 1654,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1714510,
       "name": "Kusan : City of Wolves",
       "playtime_2weeks": 660,
@@ -119,6 +119,17 @@
       "playtime_forever": 2219,
       "img_icon_url": "9289c5c99cbf147fc1c6ca7c9a9986ca7063b90d",
       "playtime_windows_forever": 2219,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 562260,
+      "name": "WAVESHAPER",
+      "playtime_2weeks": 387,
+      "playtime_forever": 387,
+      "img_icon_url": "6b505f92f863977b2c1451a770e7b6f2a6308435",
+      "playtime_windows_forever": 387,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -157,12 +168,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 562260,
-      "name": "WAVESHAPER",
-      "playtime_2weeks": 176,
-      "playtime_forever": 176,
-      "img_icon_url": "6b505f92f863977b2c1451a770e7b6f2a6308435",
-      "playtime_windows_forever": 176,
+      "appid": 4634570,
+      "name": "Widget Idle",
+      "playtime_2weeks": 215,
+      "playtime_forever": 215,
+      "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
+      "playtime_windows_forever": 215,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2738080,
+      "name": "洞石火",
+      "playtime_2weeks": 196,
+      "playtime_forever": 196,
+      "img_icon_url": "67fa722af555ba91ed1b8326c09837cbef0a50e3",
+      "playtime_windows_forever": 196,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -196,6 +218,17 @@
       "playtime_forever": 6365,
       "img_icon_url": "93be9eec9ea09ee3cbc0f04de58f1c87a24b18f5",
       "playtime_windows_forever": 333,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3010850,
+      "name": "Gears of War: E-Day",
+      "playtime_2weeks": 79,
+      "playtime_forever": 79,
+      "img_icon_url": "53a324b2edd5bccb96e8e9e6066dad6820e1e809",
+      "playtime_windows_forever": 79,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -240,17 +273,6 @@
       "playtime_forever": 25,
       "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
       "playtime_windows_forever": 25,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3010850,
-      "name": "Gears of War: E-Day",
-      "playtime_2weeks": 18,
-      "playtime_forever": 18,
-      "img_icon_url": "53a324b2edd5bccb96e8e9e6066dad6820e1e809",
-      "playtime_windows_forever": 18,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -317,17 +339,6 @@
       "playtime_forever": 11008,
       "img_icon_url": "f260267377759a5fea6b651817c9a413c6b562b0",
       "playtime_windows_forever": 11008,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 4634570,
-      "name": "Widget Idle",
-      "playtime_2weeks": 3,
-      "playtime_forever": 3,
-      "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 3,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
