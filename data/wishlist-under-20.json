@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-11-30T06:28:21.331437+00:00",
-  "count": 3,
+  "updated_at_utc": "2026-11-30T20:54:24.486853+00:00",
+  "count": 2,
   "games": [
     {
       "appid": 224460,
@@ -15,20 +15,6 @@
       "price_initial_cny": 38.0,
       "price_final_cny": 19.0,
       "discount_percent": 50
-    },
-    {
-      "appid": 3314340,
-      "priority": 0,
-      "date_added_unix": 1792299267,
-      "date_added_utc": "2026-10-18T04:54:27+00:00",
-      "steam_url": "https://store.steampowered.com/app/3314340/",
-      "name": "Burgie's Cozy Kitchen",
-      "type": "game",
-      "is_free": false,
-      "currency": "CNY",
-      "price_initial_cny": 27.9,
-      "price_final_cny": 19.53,
-      "discount_percent": 30
     },
     {
       "appid": 4259360,
