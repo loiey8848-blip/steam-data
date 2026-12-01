@@ -3,9 +3,9 @@
   "appid": 4634570,
   "game": "Widget Idle",
   "total": 164,
-  "unlocked": 29,
-  "percent": 17.7,
-  "updated_at_utc": "2026-11-30T20:54:23.625647+00:00",
+  "unlocked": 33,
+  "percent": 20.1,
+  "updated_at_utc": "2026-12-01T10:28:28.559431+00:00",
   "achievements": [
     {
       "apiname": "thousand_widgets",
@@ -44,8 +44,8 @@
     },
     {
       "apiname": "ascend_1",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796091116,
       "name": "Unsinkable II",
       "description": "This one's unsinkable too. What of it?"
     },
@@ -471,8 +471,8 @@
     },
     {
       "apiname": "first_link",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796091194,
       "name": "First Link",
       "description": "Well, if you insist."
     },
@@ -569,8 +569,8 @@
     },
     {
       "apiname": "finders_keepers",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796105198,
       "name": "Finders Keepers",
       "description": ""
     },
@@ -835,8 +835,8 @@
     },
     {
       "apiname": "debug_production_king",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796097625,
       "name": "Millionaire Per Second",
       "description": "A small loan."
     },

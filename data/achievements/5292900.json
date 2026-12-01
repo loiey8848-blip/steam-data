@@ -5,77 +5,77 @@
   "total": 10,
   "unlocked": 10,
   "percent": 100.0,
-  "updated_at_utc": "2026-11-30T20:54:24.418835+00:00",
+  "updated_at_utc": "2026-12-01T10:28:29.450019+00:00",
   "achievements": [
     {
       "apiname": "ACH_DEFEAT_MOON_BARON",
       "achieved": 1,
       "unlocktime": 1795372976,
-      "name": "月亮落下了",
-      "description": "打败月亮男爵。"
+      "name": "The Moon Has Fallen",
+      "description": "Defeat the Moon Baron."
     },
     {
       "apiname": "ACH_DEFEAT_FROST_QUEEN",
       "achieved": 1,
       "unlocktime": 1795401406,
-      "name": "有点凉",
-      "description": "击败冰霜女王"
+      "name": "A Bit Chilly",
+      "description": "Defeat the Frost Queen."
     },
     {
       "apiname": "ACH_DEFEAT_PLAGUE_DOCTOR",
       "achieved": 1,
       "unlocktime": 1795402849,
-      "name": "医生，我不太舒服",
-      "description": "击败疫医"
+      "name": "Doctor, I Don’t Feel So Good",
+      "description": "Defeat the Plague Doctor."
     },
     {
       "apiname": "ACH_DEFEAT_LIPULA",
       "achieved": 1,
       "unlocktime": 1795407721,
-      "name": "看似公平",
-      "description": "击败利普拉"
+      "name": "Seems Fair",
+      "description": "Defeat Lipula."
     },
     {
       "apiname": "ACH_ENTER_ENDLESS",
       "achieved": 1,
       "unlocktime": 1795401458,
-      "name": "无尽之路",
-      "description": "开始一局无尽模式游戏"
+      "name": "The Endless Road",
+      "description": "Start a run in Endless Mode."
     },
     {
       "apiname": "ACH_CATCH_SHOOTING_STAR",
       "achieved": 1,
       "unlocktime": 1795280932,
-      "name": "抓住星星的",
-      "description": "通过点击彗星+1分"
+      "name": "Star Catcher",
+      "description": "Click a comet to gain 1 point."
     },
     {
       "apiname": "ACH_UNLOCK_ALL_PLUGINS",
       "achieved": 1,
       "unlocktime": 1795400713,
-      "name": "插件大师",
-      "description": "解锁所有插件"
+      "name": "Plugin Master",
+      "description": "Unlock all plugins."
     },
     {
       "apiname": "ACH_UNLOCK_ALL_DOLL_MODS",
       "achieved": 1,
       "unlocktime": 1795400713,
-      "name": "娃娃改造大师",
-      "description": "解锁所有娃娃改造项目"
+      "name": "Doll Mod Master",
+      "description": "Unlock all doll mods."
     },
     {
       "apiname": "ACH_UNLOCK_ALL_STARTER_DOLLS",
       "achieved": 1,
       "unlocktime": 1795407732,
-      "name": "娃娃收藏家",
-      "description": "解锁所有初始娃娃"
+      "name": "Doll Collector",
+      "description": "Unlock all starting dolls."
     },
     {
       "apiname": "ACH_GALLERY_COLLECTOR",
       "achieved": 1,
       "unlocktime": 1795407733,
-      "name": "收藏集",
-      "description": "解锁展览厅所有内容"
+      "name": "Complete Collection",
+      "description": "Unlock everything in the Gallery."
     }
   ]
 }

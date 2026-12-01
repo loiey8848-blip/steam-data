@@ -3,9 +3,9 @@
   "appid": 2350790,
   "game": "Moonlighter 2: The Endless Vault",
   "total": 56,
-  "unlocked": 54,
-  "percent": 96.4,
-  "updated_at_utc": "2026-11-30T20:53:52.177558+00:00",
+  "unlocked": 56,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-01T10:27:58.161519+00:00",
   "achievements": [
     {
       "apiname": "ACH001_NAME",
@@ -352,15 +352,15 @@
     },
     {
       "apiname": "ACH052_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796077298,
       "name": "Endless Backpack",
       "description": "Increase your backpack's capacity to max."
     },
     {
       "apiname": "ACH056_NAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796077298,
       "name": "Sold Out!",
       "description": "Get all the achievements."
     },

@@ -3,9 +3,9 @@
   "appid": 2510710,
   "game": "Kunitsu-Gami: Path of the Goddess",
   "total": 48,
-  "unlocked": 16,
-  "percent": 33.3,
-  "updated_at_utc": "2026-11-03T02:13:39.159134+00:00",
+  "unlocked": 20,
+  "percent": 41.7,
+  "updated_at_utc": "2026-12-01T10:27:58.690013+00:00",
   "achievements": [
     {
       "apiname": "1",
@@ -72,8 +72,8 @@
     },
     {
       "apiname": "10",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796120270,
       "name": "Purify Muenzuka Burial Grounds",
       "description": "Purge the defilement and recover Muenzuka Burial Grounds."
     },
@@ -254,15 +254,15 @@
     },
     {
       "apiname": "36",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796117987,
       "name": "A Blessing and a Curse",
       "description": "Complete a stage with 5 Mazo Talismans equipped. (Main game only)"
     },
     {
       "apiname": "37",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796117987,
       "name": "Multitasker",
       "description": "Complete a stage with 3 Tsuba Guards equipped. (Main game only)"
     },
@@ -289,8 +289,8 @@
     },
     {
       "apiname": "41",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796117258,
       "name": "Rags to Riches",
       "description": ""
     },

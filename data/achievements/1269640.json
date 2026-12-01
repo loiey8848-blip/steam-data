@@ -1,0 +1,88 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 1269640,
+  "game": "Beacon Pines",
+  "total": 11,
+  "unlocked": 11,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-01T10:26:57.915847+00:00",
+  "achievements": [
+    {
+      "apiname": "ACH_FIND_A_CHARM",
+      "achieved": 1,
+      "unlocktime": 1796092791,
+      "name": "A Charmed Life",
+      "description": "Find a Charm"
+    },
+    {
+      "apiname": "ACH_SOLVE_A_RIDDLE",
+      "achieved": 1,
+      "unlocktime": 1796099883,
+      "name": "Riddle Me This",
+      "description": "Solve a Riddle"
+    },
+    {
+      "apiname": "ACH_SMACK_THE_WATERMELON",
+      "achieved": 1,
+      "unlocktime": 1796093633,
+      "name": "Play that Funky Music",
+      "description": "Watermelon Bongo"
+    },
+    {
+      "apiname": "ACH_BOOKWORM",
+      "achieved": 1,
+      "unlocktime": 1796095618,
+      "name": "Nerd!!!",
+      "description": "Poke around the library"
+    },
+    {
+      "apiname": "ACH_FIRST_BIG_FREEZE",
+      "achieved": 1,
+      "unlocktime": 1796100905,
+      "name": "The Big Chill",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_BANG",
+      "achieved": 1,
+      "unlocktime": 1796111951,
+      "name": "Pop goes the Weasel",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_CATCH_ALL_FISH",
+      "achieved": 1,
+      "unlocktime": 1796107328,
+      "name": "Agile Angler",
+      "description": "Catch all the \"fish\""
+    },
+    {
+      "apiname": "ACH_CLOSE_THE_BOOK",
+      "achieved": 1,
+      "unlocktime": 1796113093,
+      "name": "Close the Book",
+      "description": "Close the Book"
+    },
+    {
+      "apiname": "ACH_MELON_KICKER",
+      "achieved": 1,
+      "unlocktime": 1796097181,
+      "name": "Melon Kicker",
+      "description": "Find a way to kick a melon"
+    },
+    {
+      "apiname": "ACH_MADE_OF_MONEY",
+      "achieved": 1,
+      "unlocktime": 1796095015,
+      "name": "Born in a Barn",
+      "description": "Born in a Barn"
+    },
+    {
+      "apiname": "ACH_COOK_ALL_FOOD",
+      "achieved": 1,
+      "unlocktime": 1796114116,
+      "name": "Yes Chef!",
+      "description": "Satisfy all customers in the cooking minigame."
+    }
+  ]
+}
