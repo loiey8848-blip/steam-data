@@ -1,8 +1,27 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-01T10:28:29.495459+00:00",
-  "owned_games": 1744,
-  "new_games": [],
+  "updated_at_utc": "2026-12-02T10:15:22.592995+00:00",
+  "owned_games": 1746,
+  "new_games": [
+    {
+      "appid": 3498700,
+      "name": "Appulse",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 4209920,
+      "name": "World Apart",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    }
+  ],
   "games": [
     {
       "appid": 3768760,
@@ -448,11 +467,11 @@
     {
       "appid": 1150440,
       "name": "Aliens: Dark Descent",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 15,
+      "playtime_hours": 0.2,
+      "last_played_unix": 1796184306,
+      "last_played_utc": "2026-12-02T04:05:06+00:00",
+      "recent": true
     },
     {
       "appid": 2704110,
@@ -569,6 +588,15 @@
       "playtime_hours": 74.5,
       "last_played_unix": 1699184788,
       "last_played_utc": "2023-11-05T11:46:28+00:00",
+      "recent": false
+    },
+    {
+      "appid": 3498700,
+      "name": "Appulse",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
       "recent": false
     },
     {
@@ -4862,7 +4890,7 @@
       "playtime_hours": 27.6,
       "last_played_unix": 1794980677,
       "last_played_utc": "2026-11-18T05:44:37+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 323190,
@@ -6964,10 +6992,10 @@
     {
       "appid": 2510710,
       "name": "Kunitsu-Gami: Path of the Goddess",
-      "playtime_minutes": 499,
-      "playtime_hours": 8.3,
-      "last_played_unix": 1796119222,
-      "last_played_utc": "2026-12-01T10:00:22+00:00",
+      "playtime_minutes": 1840,
+      "playtime_hours": 30.7,
+      "last_played_unix": 1796204994,
+      "last_played_utc": "2026-12-02T09:49:54+00:00",
       "recent": true
     },
     {
@@ -8246,7 +8274,7 @@
       "playtime_hours": 0.9,
       "last_played_unix": 1794917398,
       "last_played_utc": "2026-11-17T12:09:58+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 1927740,
@@ -8255,7 +8283,7 @@
       "playtime_hours": 0.1,
       "last_played_unix": 1794981251,
       "last_played_utc": "2026-11-18T05:54:11+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 4405880,
@@ -9848,7 +9876,7 @@
       "playtime_hours": 66.1,
       "last_played_unix": 1794924227,
       "last_played_utc": "2026-11-17T14:03:47+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 3263880,
@@ -15118,10 +15146,10 @@
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_minutes": 756,
-      "playtime_hours": 12.6,
-      "last_played_unix": 1796119700,
-      "last_played_utc": "2026-12-01T10:08:20+00:00",
+      "playtime_minutes": 2046,
+      "playtime_hours": 34.1,
+      "last_played_unix": 1796204994,
+      "last_played_utc": "2026-12-02T09:49:54+00:00",
       "recent": true
     },
     {
@@ -15248,6 +15276,15 @@
       "playtime_hours": 3.7,
       "last_played_unix": 1789696442,
       "last_played_utc": "2026-09-18T01:54:02+00:00",
+      "recent": false
+    },
+    {
+      "appid": 4209920,
+      "name": "World Apart",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
       "recent": false
     },
     {

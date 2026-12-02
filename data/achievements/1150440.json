@@ -1,0 +1,326 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 1150440,
+  "game": "Aliens: Dark Descent",
+  "total": 45,
+  "unlocked": 0,
+  "percent": 0.0,
+  "updated_at_utc": "2026-12-02T10:13:53.105574+00:00",
+  "achievements": [
+    {
+      "apiname": "ACH_PROLOGUE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "This Is Hayes, Pioneer Station, Signing Off",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_MISSION_01",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Something Lurks Under The Hills",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_MISSION_02",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "First Steps Into Madness",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_MISSION_03",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Harper's Hell",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_MISSION_04",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Making a Stand",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_MISSION_05",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Where It All Begun",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_MISSION_06",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Living Nightmare",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_MISSION_07",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Darwin Era Was Here",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_MISSION_08",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Deep Into Insanity",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_MISSION_09",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Passenger",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_MISSION_10",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Spire",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_MISSION_11",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Excavating The Truth",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_MISSION_12",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Abysmal Horrors",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_UNLOCK_APC",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The More The Merrier",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_FINISH_MEDIUM",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "This Went Smoothly",
+      "description": "Finish the game on Medium."
+    },
+    {
+      "apiname": "ACH_FINISH_HARD",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fair And Square",
+      "description": "Finish the game on Hard."
+    },
+    {
+      "apiname": "ACH_FINISH_NIGHTMARE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "This Ain't No Picnic",
+      "description": "Finish the game on Nightmare."
+    },
+    {
+      "apiname": "ACH_FINISH_IRONMAN",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Perfect Organism",
+      "description": "Finish the game on \"No One Can Hear Them Scream\" mode."
+    },
+    {
+      "apiname": "ACH_KILL_QUEENS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Regicide",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_KILL_XENOS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Cleaning Lethe, One Nest At A Time",
+      "description": "During a campaign, kill 100 Xenomorphs."
+    },
+    {
+      "apiname": "ACH_MAX_SERGEANT",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Come on, You Wanna Live Forever?",
+      "description": "Advance a Sergeant to level 10."
+    },
+    {
+      "apiname": "ACH_MAX_GUNNER",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "El Riesgo Siempre Vive",
+      "description": "Advance a Gunner to level 10."
+    },
+    {
+      "apiname": "ACH_MAX_MEDIC",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Bandage Lover",
+      "description": "Advance a Medic to level 10."
+    },
+    {
+      "apiname": "ACH_MAX_TECKER",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Cable Guy",
+      "description": "Advance a Tecker to level 10."
+    },
+    {
+      "apiname": "ACH_MAX_RECON",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Frontliner",
+      "description": "Advance a Recon to level 10."
+    },
+    {
+      "apiname": "ACH_MAX_ALL_CLASSES",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Hardened In The Heat Of Battle",
+      "description": "During a campaign, advance each Marine Class to level 10."
+    },
+    {
+      "apiname": "ACH_LURE_QUEEN",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Heavy Steps",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_EMBRAYO_EXTRACTION",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Stuff Of Nightmares",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_ALL_MARINES_ALIVE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Flawless Victory",
+      "description": "Keep all of your marines alive during a campaign."
+    },
+    {
+      "apiname": "ACH_ALL_DATAPAD",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Archivist",
+      "description": "Gather all datapads."
+    },
+    {
+      "apiname": "ACH_BARREL_KILL",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Colonial Barrels",
+      "description": "Kill an enemy by using an explosive barrel."
+    },
+    {
+      "apiname": "ACH_SECURE_MARINE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Damn Dude, You Gotta Lose Some Weight!",
+      "description": "Secure an unconscious marine."
+    },
+    {
+      "apiname": "ACH_DESTROY_EGGS_WITH_GRENADE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Omelette Du Fromage",
+      "description": "Destroy 4 eggs with one grenade or an RPG shot."
+    },
+    {
+      "apiname": "ACH_SENTRY_KILLS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Recouped Investment",
+      "description": "Have one Sentry kill at least 10 aliens."
+    },
+    {
+      "apiname": "ACH_APC_RUN_OVER",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Use The Bumper, That's What It's For",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_SAVE_MARINE_BLEEDING",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "This Was No Papercut",
+      "description": "Save a marine from dying of Bleeding."
+    },
+    {
+      "apiname": "ACH_KILL_ALL_ALIEN_ONSLAUGHT",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Keep 'Em Coming",
+      "description": "Kill every Alien of a Massive Onslaught."
+    },
+    {
+      "apiname": "ACH_PREVENT_ABDUCTED",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Snatched Out",
+      "description": "Prevent a marine from being Abducted."
+    },
+    {
+      "apiname": "ACH_OBJECTIVE_MARINE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The True Experience",
+      "description": "In any mission, complete at least one objective with only one marine in the squad."
+    },
+    {
+      "apiname": "ACH_USE_REDEMPTION",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Shrink Hates Me",
+      "description": "Remove a Trait from a marine."
+    },
+    {
+      "apiname": "ACH_KILL_UNDETECTED",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Call Me Snake",
+      "description": "Kill an enemy before they detect the squad."
+    },
+    {
+      "apiname": "ACH_ALL_XENO_TECHS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Perfect Enhancements",
+      "description": "During a campaign, unlock every Xeno Tech."
+    },
+    {
+      "apiname": "ACH_ALL_WEAPONS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "One For Every Occasion",
+      "description": "During a campaign, unlock every weapon."
+    },
+    {
+      "apiname": "ACH_SAVE_SURVIVORS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "People Person",
+      "description": "During a campaign, secure 5 survivors."
+    },
+    {
+      "apiname": "ACH_MARINE_PROSTHESIS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Chalk It Up To Experience",
+      "description": ""
+    }
+  ]
+}

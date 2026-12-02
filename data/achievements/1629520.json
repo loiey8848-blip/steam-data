@@ -1,0 +1,466 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 1629520,
+  "game": "A Little to the Left",
+  "total": 65,
+  "unlocked": 12,
+  "percent": 18.5,
+  "updated_at_utc": "2026-12-02T10:14:38.316319+00:00",
+  "achievements": [
+    {
+      "apiname": "ALTTL_CHAPTER1_COMPLETE",
+      "achieved": 1,
+      "unlocktime": 1769529979,
+      "name": "Home Sweet Home",
+      "description": "Chapter 1 Complete"
+    },
+    {
+      "apiname": "ALTTL_CHAPTER2_COMPLETE",
+      "achieved": 1,
+      "unlocktime": 1769532047,
+      "name": "Lost Recipe",
+      "description": "Chapter 2 Complete"
+    },
+    {
+      "apiname": "ALTTL_CHAPTER3_COMPLETE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Nitty Gritty",
+      "description": "Chapter 3 Complete"
+    },
+    {
+      "apiname": "ALTTL_CHAPTER4_COMPLETE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Inner Nature",
+      "description": "Chapter 4 Complete"
+    },
+    {
+      "apiname": "ALTTL_CHAPTER5_COMPLETE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Near Earth Organizer",
+      "description": "Chapter 5 Complete"
+    },
+    {
+      "apiname": "ALTTL_CAMPAIGN_COMPLETE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A Cozy Completion",
+      "description": "Complete the Campaign"
+    },
+    {
+      "apiname": "ALTTL_CHAPTER1_100",
+      "achieved": 1,
+      "unlocktime": 1769529979,
+      "name": "Guests Coming Over",
+      "description": "Chapter 1 100% Completion"
+    },
+    {
+      "apiname": "ALTTL_CHAPTER2_100",
+      "achieved": 1,
+      "unlocktime": 1769532047,
+      "name": "Clean Kitchen",
+      "description": "Chapter 2 100% Completion"
+    },
+    {
+      "apiname": "ALTTL_CHAPTER3_100",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Spring Cleaning",
+      "description": "Chapter 3 100% Completion"
+    },
+    {
+      "apiname": "ALTTL_CHAPTER4_100",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "One With Nature",
+      "description": "Chapter 4 100% Completion"
+    },
+    {
+      "apiname": "ALTTL_CHAPTER5_100",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Encounters of the Tidy Kind",
+      "description": "Chapter 5 100% Completion"
+    },
+    {
+      "apiname": "ALTTL_CAMPAIGN_100",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Tidy Triumph",
+      "description": "Find all solutions in A Little to the Left (100% Completion)"
+    },
+    {
+      "apiname": "MULTIPLE_SOLUTIONS_FOUND",
+      "achieved": 1,
+      "unlocktime": 1769527552,
+      "name": "Seeing In A New Light",
+      "description": "Solve a puzzle multiple ways"
+    },
+    {
+      "apiname": "TIDY_ITEMS_100",
+      "achieved": 1,
+      "unlocktime": 1769528119,
+      "name": "Triple Digit Tidier",
+      "description": "Tidy 100 Items"
+    },
+    {
+      "apiname": "DT_FIRST_DAILY_TIDY",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Today's Tidy",
+      "description": "Complete your first Daily Tidy"
+    },
+    {
+      "apiname": "DT_THREE_DAILY_TIDY",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Tidy Toddler",
+      "description": "Complete 3 Daily Tidy's"
+    },
+    {
+      "apiname": "HINTS_LET_IT_BE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Let It Be",
+      "description": "Skip a level with \"Let It Be\""
+    },
+    {
+      "apiname": "HINTS_USE_HINT",
+      "achieved": 1,
+      "unlocktime": 1769531244,
+      "name": "Helpful Hints",
+      "description": "Take a hint"
+    },
+    {
+      "apiname": "HINTS_HUNTER",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Hint Hunter",
+      "description": "Reveal 10 hints"
+    },
+    {
+      "apiname": "TIDY_ITEMS_250",
+      "achieved": 1,
+      "unlocktime": 1769530930,
+      "name": "Categorization Cadet",
+      "description": "Tidy 250 Items"
+    },
+    {
+      "apiname": "TIDY_ITEMS_500",
+      "achieved": 1,
+      "unlocktime": 1769533136,
+      "name": "Adept Aligner",
+      "description": "Tidy 500 Items"
+    },
+    {
+      "apiname": "TIDY_ITEMS_1000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Extraordinary Organizer",
+      "description": "Tidy 1000 Items"
+    },
+    {
+      "apiname": "ALTTL_CAMPAIGN_NO_HINT",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "No Squint Hint",
+      "description": "Complete the game without taking any hints (Requires clean playthrough)"
+    },
+    {
+      "apiname": "HINTS_ONE_CLEAN_PAGE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "One Clean Page",
+      "description": "Fully reveal a hint"
+    },
+    {
+      "apiname": "ALTTL_CAMPAIGN_SKIP_ALL",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "What Is Will Be",
+      "description": "Skip 10 levels with \"Let it Be\""
+    },
+    {
+      "apiname": "ALTTL_CAMPAIGN_NO_SKIP",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "No Mess Left Behind",
+      "description": "Finish the campaign without skipping a single level (Requires clean playthrough)"
+    },
+    {
+      "apiname": "DT_SEVEN_DAILY_TIDY",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "My Lucky Number",
+      "description": "Complete 7 Daily Tidy's"
+    },
+    {
+      "apiname": "DT_14_PLAYED",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Neat As A Pin",
+      "description": "Complete 14 Daily Tidy's"
+    },
+    {
+      "apiname": "DT_30_PLAYED",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Flip the Calendar",
+      "description": "Complete 30 Daily Tidy's"
+    },
+    {
+      "apiname": "DT_50_PLAYED",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Halfway There",
+      "description": "Complete 50 Daily Tidy's"
+    },
+    {
+      "apiname": "DT_75_PLAYED",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Three-Quarter Sorter",
+      "description": "Complete 75 Daily Tidy's"
+    },
+    {
+      "apiname": "DT_7_CONSECUTIVE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Sqweeky Clean",
+      "description": "Complete 7 consecutive Daily Tidy's"
+    },
+    {
+      "apiname": "DT_14_CONSECUTIVE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Two-week Sweep",
+      "description": "Complete 14 consecutive Daily Tidy's"
+    },
+    {
+      "apiname": "DT_30_CONSECUTIVE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Calendar Collector",
+      "description": "Complete 30 consecutive Daily Tidy's"
+    },
+    {
+      "apiname": "DT_ALL_BADGES",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Highly Decorated",
+      "description": "Achieve all Daily Tidy badge ranks"
+    },
+    {
+      "apiname": "UNIQUE_FUN_FOR_HUMANS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fun for Humans Too",
+      "description": "Having a ball with a ball inside a ball"
+    },
+    {
+      "apiname": "UNIQUE_BAD_KITTY",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Bad Kitty",
+      "description": "Where are your manners?"
+    },
+    {
+      "apiname": "UNIQUE_KEEP_AWAY",
+      "achieved": 1,
+      "unlocktime": 1769531496,
+      "name": "Keep Away",
+      "description": "Quick like a cat"
+    },
+    {
+      "apiname": "UNIQUE_EXACTING_EGGS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Exacting Eggs",
+      "description": "Balance the carton in minimum number of moves"
+    },
+    {
+      "apiname": "UNIQUE_DRAW_RAINBOW",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Draw Me A Rainbow",
+      "description": "Looks like we're missing a colour?"
+    },
+    {
+      "apiname": "UNIQUE_PERFECT_PET_CAT",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Harmonized Purr",
+      "description": "Purr-fect rhythm"
+    },
+    {
+      "apiname": "UNIQUE_TUPPERWARE_RAINBOW",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Rainbow To The Moon",
+      "description": "Complete the tower continuing the starting colour sequence"
+    },
+    {
+      "apiname": "UNIQUE_STABLE_STACKER",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Unstable Stacker",
+      "description": "Complete the tower by using every available spot"
+    },
+    {
+      "apiname": "UNIQUE_CREDITS_CHAOS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Be The Chaos",
+      "description": "Bat every name (first or last) and job title in the credits"
+    },
+    {
+      "apiname": "UNIQUE_TRIPLE_SOLVE",
+      "achieved": 1,
+      "unlocktime": 1769529370,
+      "name": "Triple Threat",
+      "description": "Solve a puzzle three ways"
+    },
+    {
+      "apiname": "UNIQUE_PATH_OF_DESTRUCTION",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Path of Destruction",
+      "description": "What a mess"
+    },
+    {
+      "apiname": "UNIQUE_SWEEP",
+      "achieved": 1,
+      "unlocktime": 1769531062,
+      "name": "Sweep Them On The Floor",
+      "description": "We'll worry about these bits later"
+    },
+    {
+      "apiname": "DLC1_COMPLETE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Other Side",
+      "description": "Complete the Cupboard & Drawers DLC"
+    },
+    {
+      "apiname": "DLC1_COMPLETE_100",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Everything Put Away",
+      "description": "Find all solutions in the Cupboards & Drawers DLC (100% Completion)"
+    },
+    {
+      "apiname": "DLC1_UNIQUE_PEN_CAPS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Where Is My Cap?",
+      "description": "Every cap has a new owner, but no two owners traded their caps (Cupboards & Drawers DLC)"
+    },
+    {
+      "apiname": "DLC1_UNIQUE_CAN_DO_ALTITUDE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Can Do Altitude",
+      "description": "That's one epic stack (Cupboards & Drawers DLC)"
+    },
+    {
+      "apiname": "DLC1_UNIQUE_BALANCED_MEAL",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A Balanced Meal",
+      "description": "All you can eat (Cupboards & Drawers DLC)"
+    },
+    {
+      "apiname": "DLC1_UNIQUE_NO_RUSH",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "In No Rush",
+      "description": "Sit with the cat for a while (Cupboards & Drawers DLC)"
+    },
+    {
+      "apiname": "DLC1_UNIQUE_PLAYING_WITH_POWER",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Now You’re Playing With Power",
+      "description": "A blast to the past (Cupboards & Drawers DLC)"
+    },
+    {
+      "apiname": "DLC1_UNIQUE_SHOW_OFF",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Show Off",
+      "description": "Be proud of your accomplishments (Cupboards & Drawers DLC)"
+    },
+    {
+      "apiname": "DLC2_COMPLETE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Shooting Star",
+      "description": "Complete the Seeing Stars DLC main campaign"
+    },
+    {
+      "apiname": "DLC2_COMPLETE_BONUS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Nine Lives",
+      "description": "Complete the bonus finale in the Seeing Stars DLC"
+    },
+    {
+      "apiname": "DLC2_COMPLETE_100",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Full Orbit",
+      "description": "Find all 100 solutions in the Seeing Stars DLC (100% Completion)"
+    },
+    {
+      "apiname": "DLC2_UNIQUE_STICKY",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Sticky Wand",
+      "description": "Introducing our newest flavour (Seeing Stars DLC)"
+    },
+    {
+      "apiname": "DLC2_UNIQUE_WATER",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "I'll Take My Water Neat",
+      "description": "I like my drinks lukewarm (Seeing Stars DLC)"
+    },
+    {
+      "apiname": "DLC2_UNIQUE_LOOKING_AT",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Whatcha Lookin' At?",
+      "description": "I'll go left, you go right (Seeing Stars DLC)"
+    },
+    {
+      "apiname": "DLC2_UNIQUE_KEEPING_COUNT",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Keeping Count",
+      "description": "Solve the Music Box with the Counter set to the hidden number (Seeing Stars DLC)"
+    },
+    {
+      "apiname": "DLC2_UNIQUE_BOSS_GEMS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Dead End Boss Gems",
+      "description": "That doesn't look like anything (Seeing Stars DLC)"
+    },
+    {
+      "apiname": "DLC2_UNIQUE_TOP_HEAVY",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Top Heavy Slice",
+      "description": "All for one (Seeing Stars DLC)"
+    },
+    {
+      "apiname": "DLC2_UNIQUE_WRONG_END",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Grabbed the Wrong End",
+      "description": "Ouch, that's sharp (Seeing Stars DLC)"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-01T10:28:29.495459+00:00",
+  "updated_at_utc": "2026-12-02T10:15:22.592995+00:00",
   "games": [
     {
       "appid": 3287520,
@@ -25,9 +25,20 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 4634570,
+      "name": "Widget Idle",
+      "playtime_2weeks": 2046,
+      "playtime_forever": 2046,
+      "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
+      "playtime_windows_forever": 2046,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3678970,
       "name": "TBH: Task Bar Hero",
-      "playtime_2weeks": 2026,
+      "playtime_2weeks": 1552,
       "playtime_forever": 5593,
       "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
       "playtime_windows_forever": 5593,
@@ -36,12 +47,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4521650,
-      "name": "Farm & Feast",
-      "playtime_2weeks": 1537,
-      "playtime_forever": 1644,
-      "img_icon_url": "aee84a25a559ef6e7831e10d82586cb8fe380459",
-      "playtime_windows_forever": 1644,
+      "appid": 2510710,
+      "name": "Kunitsu-Gami: Path of the Goddess",
+      "playtime_2weeks": 1401,
+      "playtime_forever": 1840,
+      "img_icon_url": "eed34c4514638511aac4fae06d34db86cbf81b55",
+      "playtime_windows_forever": 1840,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -69,6 +80,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 4521650,
+      "name": "Farm & Feast",
+      "playtime_2weeks": 1073,
+      "playtime_forever": 1644,
+      "img_icon_url": "aee84a25a559ef6e7831e10d82586cb8fe380459",
+      "playtime_windows_forever": 1644,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1298140,
       "name": "Fobia - St. Dinfna Hotel",
       "playtime_2weeks": 1033,
@@ -91,17 +113,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4634570,
-      "name": "Widget Idle",
-      "playtime_2weeks": 756,
-      "playtime_forever": 756,
-      "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 756,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1714510,
       "name": "Kusan : City of Wolves",
       "playtime_2weeks": 660,
@@ -119,17 +130,6 @@
       "playtime_forever": 2219,
       "img_icon_url": "9289c5c99cbf147fc1c6ca7c9a9986ca7063b90d",
       "playtime_windows_forever": 2219,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 4829780,
-      "name": "开拓物语",
-      "playtime_2weeks": 424,
-      "playtime_forever": 1654,
-      "img_icon_url": "de60d766e2dad0c276d73268232fa0724e93e052",
-      "playtime_windows_forever": 1654,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -234,17 +234,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2510710,
-      "name": "Kunitsu-Gami: Path of the Goddess",
-      "playtime_2weeks": 60,
-      "playtime_forever": 499,
-      "img_icon_url": "eed34c4514638511aac4fae06d34db86cbf81b55",
-      "playtime_windows_forever": 499,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 5245810,
       "name": "ForgeTax",
       "playtime_2weeks": 57,
@@ -289,12 +278,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4348910,
-      "name": "Probably Stolen",
-      "playtime_2weeks": 17,
-      "playtime_forever": 3964,
-      "img_icon_url": "63d2172e624b8a6df1a81b98ed9869d1b8bbcb54",
-      "playtime_windows_forever": 3964,
+      "appid": 1629520,
+      "name": "A Little to the Left",
+      "playtime_2weeks": 21,
+      "playtime_forever": 137,
+      "img_icon_url": "e783c2eadbfd7887a3c75a9f5e8ae60ef7296b90",
+      "playtime_windows_forever": 137,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1150440,
+      "name": "Aliens: Dark Descent",
+      "playtime_2weeks": 15,
+      "playtime_forever": 15,
+      "img_icon_url": "97e41160b136c61d7eca33ed195bf53c3158d839",
+      "playtime_windows_forever": 15,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -328,17 +328,6 @@
       "playtime_forever": 7,
       "img_icon_url": "878bee5c8a13bf94a11eab4742c02e7f95175d0f",
       "playtime_windows_forever": 7,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1927740,
-      "name": "Monument Valley 2",
-      "playtime_2weeks": 6,
-      "playtime_forever": 6,
-      "img_icon_url": "d75c87364b691eb027269bebe917f44c20a09e2f",
-      "playtime_windows_forever": 6,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -383,17 +372,6 @@
       "playtime_forever": 1,
       "img_icon_url": "0a589003807db78755d6898f13eae077d5cef1ca",
       "playtime_windows_forever": 1,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1927720,
-      "name": "Monument Valley",
-      "playtime_2weeks": 1,
-      "playtime_forever": 53,
-      "img_icon_url": "058aa7e0cd93213d60eefa6bf5ef75b1859075c2",
-      "playtime_windows_forever": 53,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
