@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-02T10:15:22.592995+00:00",
+  "updated_at_utc": "2026-12-03T14:36:11.688307+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -3341,14 +3341,14 @@
     {
       "appid": 1790930,
       "name": "Crisol: Theater of Idols",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false,
-      "achievements_unlocked": null,
-      "achievements_total": null,
-      "achievement_percent": null
+      "playtime_minutes": 46,
+      "playtime_hours": 0.8,
+      "last_played_unix": 1796269018,
+      "last_played_utc": "2026-12-03T03:36:58+00:00",
+      "recent": true,
+      "achievements_unlocked": 2,
+      "achievements_total": 28,
+      "achievement_percent": 7.1
     },
     {
       "appid": 2367610,
@@ -9293,14 +9293,14 @@
     {
       "appid": 2510710,
       "name": "Kunitsu-Gami: Path of the Goddess",
-      "playtime_minutes": 1840,
-      "playtime_hours": 30.7,
-      "last_played_unix": 1796204994,
-      "last_played_utc": "2026-12-02T09:49:54+00:00",
+      "playtime_minutes": 1916,
+      "playtime_hours": 31.9,
+      "last_played_unix": 1796209513,
+      "last_played_utc": "2026-12-02T11:05:13+00:00",
       "recent": true,
-      "achievements_unlocked": 43,
+      "achievements_unlocked": 48,
       "achievements_total": 48,
-      "achievement_percent": 89.6
+      "achievement_percent": 100.0
     },
     {
       "appid": 2902540,
@@ -9333,7 +9333,7 @@
       "playtime_hours": 13.9,
       "last_played_unix": 1795043815,
       "last_played_utc": "2026-11-18T23:16:55+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 45,
       "achievements_total": 45,
       "achievement_percent": 100.0
@@ -11955,6 +11955,18 @@
       "achievement_percent": 0.0
     },
     {
+      "appid": 1647220,
+      "name": "Once,in Times of Chaos",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false,
+      "achievements_unlocked": null,
+      "achievements_total": null,
+      "achievement_percent": null
+    },
+    {
       "appid": 1676910,
       "name": "Onde",
       "playtime_minutes": 0,
@@ -12665,14 +12677,14 @@
     {
       "appid": 1049280,
       "name": "Pilgrims",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false,
-      "achievements_unlocked": null,
-      "achievements_total": null,
-      "achievement_percent": null
+      "playtime_minutes": 142,
+      "playtime_hours": 2.4,
+      "last_played_unix": 1796219162,
+      "last_played_utc": "2026-12-02T13:46:02+00:00",
+      "recent": true,
+      "achievements_unlocked": 45,
+      "achievements_total": 45,
+      "achievement_percent": 100.0
     },
     {
       "appid": 1781010,
@@ -14825,14 +14837,14 @@
     {
       "appid": 2361770,
       "name": "SHINOBI: Art of Vengeance",
-      "playtime_minutes": 91,
-      "playtime_hours": 1.5,
-      "last_played_unix": 1758879428,
-      "last_played_utc": "2025-09-26T09:37:08+00:00",
-      "recent": false,
-      "achievements_unlocked": 5,
+      "playtime_minutes": 657,
+      "playtime_hours": 10.9,
+      "last_played_unix": 1796306911,
+      "last_played_utc": "2026-12-03T14:08:31+00:00",
+      "recent": true,
+      "achievements_unlocked": 20,
       "achievements_total": 29,
-      "achievement_percent": 17.2
+      "achievement_percent": 69.0
     },
     {
       "appid": 2072170,
@@ -20165,14 +20177,14 @@
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_minutes": 2046,
-      "playtime_hours": 34.1,
-      "last_played_unix": 1796204994,
-      "last_played_utc": "2026-12-02T09:49:54+00:00",
+      "playtime_minutes": 3076,
+      "playtime_hours": 51.3,
+      "last_played_unix": 1796306911,
+      "last_played_utc": "2026-12-03T14:08:31+00:00",
       "recent": true,
-      "achievements_unlocked": 46,
+      "achievements_unlocked": 73,
       "achievements_total": 164,
-      "achievement_percent": 28.0
+      "achievement_percent": 44.5
     },
     {
       "appid": 2072430,
@@ -20345,14 +20357,14 @@
     {
       "appid": 4209920,
       "name": "World Apart",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false,
-      "achievements_unlocked": null,
-      "achievements_total": null,
-      "achievement_percent": null
+      "playtime_minutes": 65,
+      "playtime_hours": 1.1,
+      "last_played_unix": 1796297099,
+      "last_played_utc": "2026-12-03T11:24:59+00:00",
+      "recent": true,
+      "achievements_unlocked": 4,
+      "achievements_total": 96,
+      "achievement_percent": 4.2
     },
     {
       "appid": 2019360,

@@ -3,9 +3,9 @@
   "appid": 2361770,
   "game": "SHINOBI: Art of Vengeance",
   "total": 29,
-  "unlocked": 5,
-  "percent": 17.2,
-  "updated_at_utc": "2026-09-15T06:52:48.448961+00:00",
+  "unlocked": 20,
+  "percent": 69.0,
+  "updated_at_utc": "2026-12-03T14:35:39.603883+00:00",
   "achievements": [
     {
       "apiname": "FIRST_ZONE_COMPLETE",
@@ -16,29 +16,29 @@
     },
     {
       "apiname": "SECOND_ZONE_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796269751,
       "name": "Second Zone Settled",
       "description": ""
     },
     {
       "apiname": "THIRD_ZONE_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796278583,
       "name": "Third Zone Thwarted",
       "description": ""
     },
     {
       "apiname": "FORTH_ZONE_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796287362,
       "name": "Fourth Zone Fixed",
       "description": ""
     },
     {
       "apiname": "GAME_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796300127,
       "name": "The Art of Vengeance",
       "description": "Completed the game."
     },
@@ -51,22 +51,22 @@
     },
     {
       "apiname": "ALL_NINPOS_UNLOCKED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796304090,
       "name": "Perfect Offense",
       "description": "Obtained all Ninpo."
     },
     {
       "apiname": "ALL_NINGIS_UNLOCKED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796281651,
       "name": "Perfect Movement",
       "description": "Obtained all Ningi."
     },
     {
       "apiname": "ALL_NINJUTSUS_UNLOCKED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796287362,
       "name": "Ultimate Power",
       "description": "Obtained all Ninjutsu."
     },
@@ -100,8 +100,8 @@
     },
     {
       "apiname": "CLAWS_UNLOCKED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796225129,
       "name": "Going Up",
       "description": ""
     },
@@ -114,22 +114,22 @@
     },
     {
       "apiname": "HOOK_UNLOCKED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796271854,
       "name": "Flying Ninja",
       "description": ""
     },
     {
       "apiname": "GROUND_SMASH_UNLOCKED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796276900,
       "name": "Earthquake",
       "description": ""
     },
     {
       "apiname": "GLIDER_UNLOCKED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796281651,
       "name": "Whirlwind",
       "description": ""
     },
@@ -149,22 +149,22 @@
     },
     {
       "apiname": "100_HIT_COMBO",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796273178,
       "name": "Combo Master",
       "description": ""
     },
     {
       "apiname": "MANY_COINS_COLLECTED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796286154,
       "name": "Treasure Hunter",
       "description": "Collected 40,000 coins."
     },
     {
       "apiname": "MANY_WATER_NINPO_PARRY",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796305472,
       "name": "Miraculous Comeback",
       "description": ""
     },
@@ -198,8 +198,8 @@
     },
     {
       "apiname": "SPEEDRUN_GAME_COMPLETED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796300127,
       "name": "Divine Speed",
       "description": ""
     },

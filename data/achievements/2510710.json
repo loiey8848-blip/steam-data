@@ -3,9 +3,9 @@
   "appid": 2510710,
   "game": "Kunitsu-Gami: Path of the Goddess",
   "total": 48,
-  "unlocked": 43,
-  "percent": 89.6,
-  "updated_at_utc": "2026-12-02T10:14:52.629444+00:00",
+  "unlocked": 48,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-03T14:35:42.292468+00:00",
   "achievements": [
     {
       "apiname": "1",
@@ -212,8 +212,8 @@
     },
     {
       "apiname": "30",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796208659,
       "name": "The End",
       "description": ""
     },
@@ -240,15 +240,15 @@
     },
     {
       "apiname": "34",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796208659,
       "name": "When You Wish Upon an Ema",
       "description": "Obtain all Ema Plaques."
     },
     {
       "apiname": "35",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796209509,
       "name": "Mountain Goddess Folklore",
       "description": "Obtain all Emaki Scrolls and view them from the tent."
     },
@@ -303,8 +303,8 @@
     },
     {
       "apiname": "43",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796208659,
       "name": "The Little Giant",
       "description": ""
     },
@@ -338,8 +338,8 @@
     },
     {
       "apiname": "48",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796209509,
       "name": "Kunitsu-Kami",
       "description": "Unlock all achievements."
     }

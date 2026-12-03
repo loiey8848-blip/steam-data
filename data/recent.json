@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-02T10:15:22.592995+00:00",
+  "updated_at_utc": "2026-12-03T14:36:11.688307+00:00",
   "games": [
     {
       "appid": 3287520,
@@ -9,6 +9,17 @@
       "playtime_forever": 5169,
       "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
       "playtime_windows_forever": 5169,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 4634570,
+      "name": "Widget Idle",
+      "playtime_2weeks": 3085,
+      "playtime_forever": 3076,
+      "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
+      "playtime_windows_forever": 3076,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -25,34 +36,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4634570,
-      "name": "Widget Idle",
-      "playtime_2weeks": 2046,
-      "playtime_forever": 2046,
-      "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 2046,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3678970,
-      "name": "TBH: Task Bar Hero",
-      "playtime_2weeks": 1552,
-      "playtime_forever": 5593,
-      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
-      "playtime_windows_forever": 5593,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 2510710,
       "name": "Kunitsu-Gami: Path of the Goddess",
-      "playtime_2weeks": 1401,
-      "playtime_forever": 1840,
+      "playtime_2weeks": 1476,
+      "playtime_forever": 1916,
       "img_icon_url": "eed34c4514638511aac4fae06d34db86cbf81b55",
-      "playtime_windows_forever": 1840,
+      "playtime_windows_forever": 1916,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -71,21 +60,10 @@
     {
       "appid": 1850570,
       "name": "DEATH STRANDING DIRECTOR'S CUT",
-      "playtime_2weeks": 1148,
+      "playtime_2weeks": 1140,
       "playtime_forever": 4604,
       "img_icon_url": "dd1abd2566c95d1e89408570719657a663591f8f",
       "playtime_windows_forever": 4604,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 4521650,
-      "name": "Farm & Feast",
-      "playtime_2weeks": 1073,
-      "playtime_forever": 1644,
-      "img_icon_url": "aee84a25a559ef6e7831e10d82586cb8fe380459",
-      "playtime_windows_forever": 1644,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -113,12 +91,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1714510,
-      "name": "Kusan : City of Wolves",
-      "playtime_2weeks": 660,
-      "playtime_forever": 832,
-      "img_icon_url": "56033402015426177f92036f5d9de0236a6a3520",
-      "playtime_windows_forever": 832,
+      "appid": 4521650,
+      "name": "Farm & Feast",
+      "playtime_2weeks": 686,
+      "playtime_forever": 1644,
+      "img_icon_url": "aee84a25a559ef6e7831e10d82586cb8fe380459",
+      "playtime_windows_forever": 1644,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -130,6 +108,28 @@
       "playtime_forever": 2219,
       "img_icon_url": "9289c5c99cbf147fc1c6ca7c9a9986ca7063b90d",
       "playtime_windows_forever": 2219,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2361770,
+      "name": "SHINOBI: Art of Vengeance",
+      "playtime_2weeks": 574,
+      "playtime_forever": 657,
+      "img_icon_url": "21449d2e4fb596a80389e1cb76da106b5250d801",
+      "playtime_windows_forever": 657,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3678970,
+      "name": "TBH: Task Bar Hero",
+      "playtime_2weeks": 554,
+      "playtime_forever": 5593,
+      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
+      "playtime_windows_forever": 5593,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -212,6 +212,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1049280,
+      "name": "Pilgrims",
+      "playtime_2weeks": 142,
+      "playtime_forever": 142,
+      "img_icon_url": "1f63c69bbaf23f612d86a507286448a143da7236",
+      "playtime_windows_forever": 142,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 365590,
       "name": "Tom Clancy's The Division",
       "playtime_2weeks": 84,
@@ -234,6 +245,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 4209920,
+      "name": "不问凡尘",
+      "playtime_2weeks": 65,
+      "playtime_forever": 65,
+      "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
+      "playtime_windows_forever": 65,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 5245810,
       "name": "ForgeTax",
       "playtime_2weeks": 57,
@@ -251,6 +273,17 @@
       "playtime_forever": 49,
       "img_icon_url": "2ea34baa3c6ac93489044273fc87eedc4c59106f",
       "playtime_windows_forever": 49,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1790930,
+      "name": "Crisol: Theater of Idols",
+      "playtime_2weeks": 46,
+      "playtime_forever": 46,
+      "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
+      "playtime_windows_forever": 46,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

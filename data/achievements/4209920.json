@@ -1,0 +1,683 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 4209920,
+  "game": "不问凡尘",
+  "total": 96,
+  "unlocked": 4,
+  "percent": 4.2,
+  "updated_at_utc": "2026-12-03T14:36:10.289383+00:00",
+  "achievements": [
+    {
+      "apiname": "ACH020",
+      "achieved": 1,
+      "unlocktime": 1796295172,
+      "name": "囊中有物",
+      "description": "同时持有1000灵石"
+    },
+    {
+      "apiname": "ACH022",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "腰缠万贯",
+      "description": "同时持有10000灵石"
+    },
+    {
+      "apiname": "ACH024",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "身家丰厚",
+      "description": "同时持有100000灵石"
+    },
+    {
+      "apiname": "ACH026",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "财通四海",
+      "description": "同时持有1000000灵石"
+    },
+    {
+      "apiname": "ACH005",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "同门相残",
+      "description": "亲手击杀1名与自己同宗门的NPC。"
+    },
+    {
+      "apiname": "ACH007",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "血染山门",
+      "description": "累计亲手击杀10名与自己同宗门的NPC。"
+    },
+    {
+      "apiname": "ACH009",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "逐客令",
+      "description": "在拍卖会中使违规值达到上限，并被驱逐出场。"
+    },
+    {
+      "apiname": "ACH011",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "家贼难防",
+      "description": "从自己的道侣身上偷窃成功，且未被发现。"
+    },
+    {
+      "apiname": "ACH013",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "筑基有成",
+      "description": "突破至筑基境。"
+    },
+    {
+      "apiname": "ACH015",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "元婴初成",
+      "description": "突破至元婴境。"
+    },
+    {
+      "apiname": "ACH017",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "采撷四方",
+      "description": "累计完成50次采集。"
+    },
+    {
+      "apiname": "ACH019",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "满载而归",
+      "description": "单次撤离时带出12格的临时背包。"
+    },
+    {
+      "apiname": "ACH001",
+      "achieved": 1,
+      "unlocktime": 1796295527,
+      "name": "一念化生",
+      "description": "有1名NPC使用了化身。"
+    },
+    {
+      "apiname": "ACH002",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "五影入世",
+      "description": "同时有5名NPC使用了化身。"
+    },
+    {
+      "apiname": "ACH003",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "十方化身",
+      "description": "同时有10名NPC使用了化身。"
+    },
+    {
+      "apiname": "ACH004",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "众生千面",
+      "description": "同时有50名NPC使用了化身。"
+    },
+    {
+      "apiname": "ACH006",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "煮豆燃萁",
+      "description": "累计亲手击杀5名与自己同宗门的NPC。"
+    },
+    {
+      "apiname": "ACH008",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "满门皆寂",
+      "description": "累计亲手击杀20名与自己同宗门的NPC。"
+    },
+    {
+      "apiname": "ACH010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "欺师灭祖",
+      "description": "亲手击杀自己的师父。"
+    },
+    {
+      "apiname": "ACH012",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "大器晚成",
+      "description": "同一境界连续突破失败3次后，成功完成突破。"
+    },
+    {
+      "apiname": "ACH014",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "丹成大道",
+      "description": "突破至结丹境。"
+    },
+    {
+      "apiname": "ACH016",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "化神通玄",
+      "description": "突破至化神境。"
+    },
+    {
+      "apiname": "ACH018",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "探幽寻微",
+      "description": "累计发现20个场景隐藏交互点。"
+    },
+    {
+      "apiname": "ACH027",
+      "achieved": 1,
+      "unlocktime": 1796294168,
+      "name": "高山流水",
+      "description": "与1名NPC结为好友。"
+    },
+    {
+      "apiname": "ACH028",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "三五知己",
+      "description": "同时拥有5名NPC好友。"
+    },
+    {
+      "apiname": "ACH029",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "交游广阔",
+      "description": "同时拥有10名NPC好友。"
+    },
+    {
+      "apiname": "ACH030",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "四海皆朋",
+      "description": "同时拥有20名NPC好友。"
+    },
+    {
+      "apiname": "ACH031",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "比翼同心",
+      "description": "与1名NPC结为道侣。"
+    },
+    {
+      "apiname": "ACH032",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "此心甚广",
+      "description": "同时拥有3名道侣。"
+    },
+    {
+      "apiname": "ACH033",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "情满仙途",
+      "description": "同时拥有5名道侣。"
+    },
+    {
+      "apiname": "ACH034",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "十全十美",
+      "description": "与十大美女结缘。"
+    },
+    {
+      "apiname": "ACH035",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "拜入仙门",
+      "description": "加入任意宗门，成为外门弟子。"
+    },
+    {
+      "apiname": "ACH036",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "登堂入室",
+      "description": "晋升为内门弟子。"
+    },
+    {
+      "apiname": "ACH037",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "衣钵真传",
+      "description": "晋升为真传弟子。"
+    },
+    {
+      "apiname": "ACH038",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "宗门柱石",
+      "description": "晋升为长老。"
+    },
+    {
+      "apiname": "ACH039",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "一门砥柱",
+      "description": "晋升为大长老。"
+    },
+    {
+      "apiname": "ACH040",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "功在宗门",
+      "description": "累计完成20次宗门任务。"
+    },
+    {
+      "apiname": "ACH041",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "丹火初燃",
+      "description": "成功炼制第一颗丹药。"
+    },
+    {
+      "apiname": "ACH044",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "百炼成器",
+      "description": "成功炼制第一件法宝。"
+    },
+    {
+      "apiname": "ACH048",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "本命相逢",
+      "description": "获得本命法宝。"
+    },
+    {
+      "apiname": "ACH049",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "一槌定音",
+      "description": "在拍卖会中拍得第一件物品。"
+    },
+    {
+      "apiname": "ACH050",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "竞价老手",
+      "description": "累计在拍卖会中拍得10件物品。"
+    },
+    {
+      "apiname": "ACH051",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "豪掷千金",
+      "description": "累计在拍卖会中拍得50件物品。"
+    },
+    {
+      "apiname": "ACH052",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "生财有道",
+      "description": "成功寄售一件物品并收到成交收益。"
+    },
+    {
+      "apiname": "ACH054",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "日进斗金",
+      "description": "累计通过拍卖会寄售获得100000灵石。"
+    },
+    {
+      "apiname": "ACH055",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "群英之首",
+      "description": "夺得群英会冠军。"
+    },
+    {
+      "apiname": "ACH056",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "运筹帷幄",
+      "description": "夺得演武大典冠军。"
+    },
+    {
+      "apiname": "ACH057",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "剑冠天宗",
+      "description": "夺得天宗论剑冠军。"
+    },
+    {
+      "apiname": "ACH062",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "鸿运当头",
+      "description": "在赌石中开出传奇玉相，且鉴价不低于原石购入价的10倍。"
+    },
+    {
+      "apiname": "ACH063",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "手染因果",
+      "description": "累计击杀1名NPC修仙者。"
+    },
+    {
+      "apiname": "ACH064",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "杀伐初起",
+      "description": "累计击杀10名NPC修仙者。"
+    },
+    {
+      "apiname": "ACH065",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "血债累累",
+      "description": "累计击杀50名NPC修仙者。"
+    },
+    {
+      "apiname": "ACH066",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "杀劫加身",
+      "description": "累计击杀100名NPC修仙者。"
+    },
+    {
+      "apiname": "ACH067",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "名师门下",
+      "description": "拥有1名师父。"
+    },
+    {
+      "apiname": "ACH068",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "初为人师",
+      "description": "同时拥有1名徒弟。"
+    },
+    {
+      "apiname": "ACH069",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "桃李三五",
+      "description": "同时拥有5名徒弟。"
+    },
+    {
+      "apiname": "ACH071",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "桃李满天下",
+      "description": "同时拥有20名徒弟。"
+    },
+    {
+      "apiname": "ACH072",
+      "achieved": 1,
+      "unlocktime": 1796295235,
+      "name": "灵芽初生",
+      "description": "任意一项灵根达到10点。"
+    },
+    {
+      "apiname": "ACH073",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "灵根初成",
+      "description": "任意一项灵根达到30点。"
+    },
+    {
+      "apiname": "ACH074",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "一脉通玄",
+      "description": "任意一项灵根达到70点。"
+    },
+    {
+      "apiname": "ACH075",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "天灵之资",
+      "description": "任意一项灵根达到130点。"
+    },
+    {
+      "apiname": "ACH078",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "五行圆融",
+      "description": "金、木、水、火、土五项灵根均达到50点。"
+    },
+    {
+      "apiname": "ACH079",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "妙手空空",
+      "description": "成功偷窃一件物品且未被发现。"
+    },
+    {
+      "apiname": "ACH080",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "顺手牵羊",
+      "description": "累计偷窃成功5次。"
+    },
+    {
+      "apiname": "ACH081",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "手到擒来",
+      "description": "累计偷窃成功10次。"
+    },
+    {
+      "apiname": "ACH083",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "无影神偷",
+      "description": "累计偷窃成功100次。"
+    },
+    {
+      "apiname": "ACH084",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "受人之托",
+      "description": "完成1次城市委托。"
+    },
+    {
+      "apiname": "ACH085",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "有求必应",
+      "description": "累计完成10次城市委托。"
+    },
+    {
+      "apiname": "ACH087",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "四方奔走",
+      "description": "累计完成100次城市委托。"
+    },
+    {
+      "apiname": "ACH088",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "初得赏识",
+      "description": "至少1个宗门的声望达到100。"
+    },
+    {
+      "apiname": "ACH089",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "宗门中坚",
+      "description": "至少1个宗门的声望达到700。"
+    },
+    {
+      "apiname": "ACH092",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "五宗闻名",
+      "description": "至少5个宗门的声望均达到500。"
+    },
+    {
+      "apiname": "ACH093",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "仙门皆知",
+      "description": "10个宗门的声望均达到1000。"
+    },
+    {
+      "apiname": "ACH094",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "初露头角",
+      "description": "至少1个城镇的声望达到100。"
+    },
+    {
+      "apiname": "ACH097",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "四方景仰",
+      "description": "4个城镇的声望均达到1500。"
+    },
+    {
+      "apiname": "ACH099",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "声传六地",
+      "description": "至少6个城镇的声望均达到1500。"
+    },
+    {
+      "apiname": "ACH101",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "天下皆知",
+      "description": "至少10个城镇的声望均达到1500。"
+    },
+    {
+      "apiname": "ACH105",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "逆劫筑基",
+      "description": "灭世难度下，突破至筑基境。"
+    },
+    {
+      "apiname": "ACH106",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "劫火凝丹",
+      "description": "灭世难度下，突破至结丹境。"
+    },
+    {
+      "apiname": "ACH107",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "破劫成婴",
+      "description": "灭世难度下，突破至元婴境。"
+    },
+    {
+      "apiname": "ACH108",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "万劫通玄",
+      "description": "灭世难度下，突破至化神境。"
+    },
+    {
+      "apiname": "ACH109",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "慧根圆满",
+      "description": "\t1名同道修士达到满悟性。"
+    },
+    {
+      "apiname": "ACH110",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "引凡入道",
+      "description": "\t首次帮助1名凡人踏入修途。"
+    },
+    {
+      "apiname": "ACH111",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "渡凡引仙",
+      "description": "累计帮助5名凡人踏入修途。"
+    },
+    {
+      "apiname": "ACH112",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "同道筑基",
+      "description": "\t1名同道修士达到筑基期。"
+    },
+    {
+      "apiname": "ACH113",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "同道金丹",
+      "description": "\t1名同道修士达到结丹期。"
+    },
+    {
+      "apiname": "ACH114",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "同道元婴",
+      "description": "\t1名同道修士达到元婴期。"
+    },
+    {
+      "apiname": "ACH115",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "仙缘初绽",
+      "description": "\t解锁1个十大仙姝的专属红色天赋。"
+    },
+    {
+      "apiname": "ACH116",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "群芳异禀",
+      "description": "\t解锁5个十大仙姝的专属红色天赋。"
+    },
+    {
+      "apiname": "ACH117",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "十姝天成",
+      "description": "\t解锁10个十大仙姝的专属红色天赋。"
+    },
+    {
+      "apiname": "ACH118",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "仙途有伴",
+      "description": "首次与1名修士结为同道。"
+    },
+    {
+      "apiname": "ACH119",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "\t大道同行",
+      "description": "\t同时拥有15名同道修士。"
+    },
+    {
+      "apiname": "ACH120",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "十八摸Ⅰ",
+      "description": "完成1位不同入住小重天仙友的全部18个触摸视频反馈。"
+    },
+    {
+      "apiname": "ACH121",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "十八摸Ⅱ",
+      "description": "完成3位不同入住小重天仙友的全部18个触摸视频反馈。"
+    },
+    {
+      "apiname": "ACH122",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "十八摸Ⅲ",
+      "description": "完成5位不同入住小重天仙友的全部18个触摸视频反馈。"
+    },
+    {
+      "apiname": "ACH123",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "十八摸Ⅳ",
+      "description": "完成10位不同入住小重天仙友的全部18个触摸视频反馈。"
+    }
+  ]
+}
