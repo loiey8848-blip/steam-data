@@ -3,9 +3,9 @@
   "appid": 2361770,
   "game": "SHINOBI: Art of Vengeance",
   "total": 29,
-  "unlocked": 20,
-  "percent": 69.0,
-  "updated_at_utc": "2026-12-03T14:35:39.603883+00:00",
+  "unlocked": 29,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-04T08:55:09.748614+00:00",
   "achievements": [
     {
       "apiname": "FIRST_ZONE_COMPLETE",
@@ -72,15 +72,15 @@
     },
     {
       "apiname": "VENGENCE_COMPLETED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796315606,
       "name": "Oboro Clan: Avenged",
       "description": "Defeated all Elite Squads."
     },
     {
       "apiname": "BOSS_RUSH_COMPLETED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796329659,
       "name": "I Am the Captain Now",
       "description": ""
     },
@@ -93,8 +93,8 @@
     },
     {
       "apiname": "ALL_SECRET_KEY_FOUND",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796321311,
       "name": "The Secret Lab",
       "description": ""
     },
@@ -135,8 +135,8 @@
     },
     {
       "apiname": "SHADOW_MASTER_CLONE_BEATEN",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796324196,
       "name": "Revenge of the Ninja Master",
       "description": ""
     },
@@ -170,29 +170,29 @@
     },
     {
       "apiname": "ALL_SHOP_ITEM_BOUGHT",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796322513,
       "name": "Take My Money",
       "description": "Purchased everything available in the shop."
     },
     {
       "apiname": "ALL_ARCADE_S_RANK",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796349765,
       "name": "SEGA Mega Play",
       "description": ""
     },
     {
       "apiname": "NO_HIT_ARCADE_COMPLETED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796332061,
       "name": "No-Hit Run",
       "description": ""
     },
     {
       "apiname": "ALL_UPGRADE_UNLOCKED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796318968,
       "name": "Complete Kit",
       "description": "Obtained every upgrade."
     },
@@ -205,8 +205,8 @@
     },
     {
       "apiname": "DARK_KATANA_OBTAINED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796311535,
       "name": "Ultimate Weapon",
       "description": "Reforged the Dark Katana."
     }

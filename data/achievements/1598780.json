@@ -3,9 +3,9 @@
   "appid": 1598780,
   "game": "Silly Polly Beast",
   "total": 32,
-  "unlocked": 1,
-  "percent": 3.1,
-  "updated_at_utc": "2026-09-15T06:52:14.866485+00:00",
+  "unlocked": 13,
+  "percent": 40.6,
+  "updated_at_utc": "2026-12-04T08:54:55.588182+00:00",
   "achievements": [
     {
       "apiname": "ACHIEVEMENT_FAST_ENDING",
@@ -16,43 +16,43 @@
     },
     {
       "apiname": "ACHIEVEMENT_BOSS_EP2_DEFEATED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796371583,
       "name": "BOSS EP2 DEFEATED",
       "description": "BOSS EP2 DEFEATED"
     },
     {
       "apiname": "ACHIEVEMENT_DANCE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796366652,
       "name": "DANCING QUEEN",
       "description": ""
     },
     {
       "apiname": "ACHIEVEMENT_OVERHEARD_OLDCITY",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796374053,
       "name": "OVERHEARD OLDCITY",
       "description": ""
     },
     {
       "apiname": "ACHIEVEMENT_STOP_MUSIC",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796368938,
       "name": "the concert is over",
       "description": ""
     },
     {
       "apiname": "ACHIEVEMENT_THEY_ARE_TOGETHER",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796370140,
       "name": "THEY ARE TOGETHER NOW",
       "description": ""
     },
     {
       "apiname": "ACHIEVEMENT_WHAT_AM_I",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796372127,
       "name": "WHAT AM I",
       "description": ""
     },
@@ -163,22 +163,22 @@
     },
     {
       "apiname": "ACHIEVEMENT_HARMFUL",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796363765,
       "name": "HARMFUL",
       "description": ""
     },
     {
       "apiname": "ACHIEVEMENT_HOLEY_HOOD",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796371705,
       "name": "HOLEY HOOD",
       "description": ""
     },
     {
       "apiname": "ACHIEVEMENT_MUSICBOX",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796367495,
       "name": "MUSICBOX",
       "description": ""
     },
@@ -198,15 +198,15 @@
     },
     {
       "apiname": "ACHIEVEMENT_NICE_TRY",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796372850,
       "name": "NICE TRY",
       "description": ""
     },
     {
       "apiname": "ACHIEVEMENT_ROCK_FIGHT_BACK",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796364487,
       "name": "ROCK FIGHT BACK",
       "description": ""
     },
@@ -219,8 +219,8 @@
     },
     {
       "apiname": "ACHIEVEMENT_BOTTLE_BREAKER",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796365810,
       "name": "BOTTLE BREAKER",
       "description": ""
     },

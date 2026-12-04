@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-03T14:36:11.688307+00:00",
+  "updated_at_utc": "2026-12-04T08:55:39.796066+00:00",
   "games": [
     {
       "appid": 3287520,
@@ -16,10 +16,10 @@
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 3085,
-      "playtime_forever": 3076,
+      "playtime_2weeks": 4005,
+      "playtime_forever": 4005,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 3076,
+      "playtime_windows_forever": 4005,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -47,12 +47,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1448440,
-      "name": "Wo Long: Fallen Dynasty",
-      "playtime_2weeks": 1364,
-      "playtime_forever": 4347,
-      "img_icon_url": "5d520e308b6acd4277b28f6f68db50782a9a9340",
-      "playtime_windows_forever": 4347,
+      "appid": 2361770,
+      "name": "SHINOBI: Art of Vengeance",
+      "playtime_2weeks": 1268,
+      "playtime_forever": 1359,
+      "img_icon_url": "21449d2e4fb596a80389e1cb76da106b5250d801",
+      "playtime_windows_forever": 1359,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -60,10 +60,21 @@
     {
       "appid": 1850570,
       "name": "DEATH STRANDING DIRECTOR'S CUT",
-      "playtime_2weeks": 1140,
+      "playtime_2weeks": 1132,
       "playtime_forever": 4604,
       "img_icon_url": "dd1abd2566c95d1e89408570719657a663591f8f",
       "playtime_windows_forever": 4604,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1448440,
+      "name": "Wo Long: Fallen Dynasty",
+      "playtime_2weeks": 1066,
+      "playtime_forever": 4347,
+      "img_icon_url": "5d520e308b6acd4277b28f6f68db50782a9a9340",
+      "playtime_windows_forever": 4347,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -91,45 +102,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4521650,
-      "name": "Farm & Feast",
-      "playtime_2weeks": 686,
-      "playtime_forever": 1644,
-      "img_icon_url": "aee84a25a559ef6e7831e10d82586cb8fe380459",
-      "playtime_windows_forever": 1644,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3985950,
       "name": "R.I.P. - Reincarnation Insurance Program",
-      "playtime_2weeks": 577,
+      "playtime_2weeks": 492,
       "playtime_forever": 2219,
       "img_icon_url": "9289c5c99cbf147fc1c6ca7c9a9986ca7063b90d",
       "playtime_windows_forever": 2219,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2361770,
-      "name": "SHINOBI: Art of Vengeance",
-      "playtime_2weeks": 574,
-      "playtime_forever": 657,
-      "img_icon_url": "21449d2e4fb596a80389e1cb76da106b5250d801",
-      "playtime_windows_forever": 657,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3678970,
-      "name": "TBH: Task Bar Hero",
-      "playtime_2weeks": 554,
-      "playtime_forever": 5593,
-      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
-      "playtime_windows_forever": 5593,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -185,6 +163,17 @@
       "playtime_forever": 16585,
       "img_icon_url": "23474d61e4506351f9b26f230fd417d017cf2806",
       "playtime_windows_forever": 16585,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1598780,
+      "name": "Silly Polly Beast",
+      "playtime_2weeks": 244,
+      "playtime_forever": 321,
+      "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
+      "playtime_windows_forever": 321,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -339,6 +328,17 @@
       "playtime_forever": 15,
       "img_icon_url": "4dce460b9d3c46066c3a4e5fcb2484acc2ebc624",
       "playtime_windows_forever": 15,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3678970,
+      "name": "TBH: Task Bar Hero",
+      "playtime_2weeks": 15,
+      "playtime_forever": 5593,
+      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
+      "playtime_windows_forever": 5593,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
