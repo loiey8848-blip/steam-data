@@ -1,56 +1,20 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-04T08:55:39.796066+00:00",
-  "owned_games": 1753,
+  "updated_at_utc": "2026-12-04T18:49:01.186107+00:00",
+  "owned_games": 1755,
   "new_games": [
     {
-      "appid": 3129360,
-      "name": "Aksun",
-      "playtime_minutes": 0,
+      "appid": 4414620,
+      "name": "Book Nook",
+      "playtime_minutes": 1,
       "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "last_played_unix": 1796385647,
+      "last_played_utc": "2026-12-04T12:00:47+00:00",
+      "recent": true
     },
     {
-      "appid": 2918090,
-      "name": "Fear The Timeloop",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 3161310,
-      "name": "Hela: of Mice & Magic",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 4264000,
-      "name": "Orion Blue",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 4253570,
-      "name": "Reshine",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 2686570,
-      "name": "Waltz and Jam",
+      "appid": 3907790,
+      "name": "OxyRail",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -1597,6 +1561,15 @@
       "last_played_unix": 1794886377,
       "last_played_utc": "2026-11-17T03:32:57+00:00",
       "recent": false
+    },
+    {
+      "appid": 4414620,
+      "name": "Book Nook",
+      "playtime_minutes": 1,
+      "playtime_hours": 0.0,
+      "last_played_unix": 1796385647,
+      "last_played_utc": "2026-12-04T12:00:47+00:00",
+      "recent": true
     },
     {
       "appid": 449960,
@@ -6632,11 +6605,11 @@
     {
       "appid": 907470,
       "name": "Iris.Fall",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 30,
+      "playtime_hours": 0.5,
+      "last_played_unix": 1796408719,
+      "last_played_utc": "2026-12-04T18:25:19+00:00",
+      "recent": true
     },
     {
       "appid": 899310,
@@ -9330,6 +9303,15 @@
       "recent": false
     },
     {
+      "appid": 3907790,
+      "name": "OxyRail",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
       "appid": 1768280,
       "name": "Ozymandias",
       "playtime_minutes": 0,
@@ -10412,11 +10394,11 @@
     {
       "appid": 4253570,
       "name": "Reshine",
-      "playtime_minutes": 0,
+      "playtime_minutes": 1,
       "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "last_played_unix": 1796385693,
+      "last_played_utc": "2026-12-04T12:01:33+00:00",
+      "recent": true
     },
     {
       "appid": 2050650,
@@ -11411,10 +11393,10 @@
     {
       "appid": 1598780,
       "name": "Silly Polly Beast",
-      "playtime_minutes": 321,
-      "playtime_hours": 5.3,
-      "last_played_unix": 1796374186,
-      "last_played_utc": "2026-12-04T08:49:46+00:00",
+      "playtime_minutes": 443,
+      "playtime_hours": 7.4,
+      "last_played_unix": 1796406507,
+      "last_played_utc": "2026-12-04T17:48:27+00:00",
       "recent": true
     },
     {
@@ -12648,7 +12630,7 @@
       "playtime_hours": 93.2,
       "last_played_unix": 1795191096,
       "last_played_utc": "2026-11-20T16:11:36+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 3070070,
@@ -14507,11 +14489,11 @@
     {
       "appid": 4934370,
       "name": "TV Archive: Tidy Up Together",
-      "playtime_minutes": 864,
-      "playtime_hours": 14.4,
-      "last_played_unix": 1793833778,
-      "last_played_utc": "2026-11-04T23:09:38+00:00",
-      "recent": false
+      "playtime_minutes": 993,
+      "playtime_hours": 16.6,
+      "last_played_unix": 1796382143,
+      "last_played_utc": "2026-12-04T11:02:23+00:00",
+      "recent": true
     },
     {
       "appid": 2732020,

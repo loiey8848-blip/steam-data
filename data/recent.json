@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-04T08:55:39.796066+00:00",
+  "updated_at_utc": "2026-12-04T18:49:01.186107+00:00",
   "games": [
     {
       "appid": 3287520,
@@ -69,17 +69,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1448440,
-      "name": "Wo Long: Fallen Dynasty",
-      "playtime_2weeks": 1066,
-      "playtime_forever": 4347,
-      "img_icon_url": "5d520e308b6acd4277b28f6f68db50782a9a9340",
-      "playtime_windows_forever": 4347,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1298140,
       "name": "Fobia - St. Dinfna Hotel",
       "playtime_2weeks": 1033,
@@ -102,9 +91,20 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1448440,
+      "name": "Wo Long: Fallen Dynasty",
+      "playtime_2weeks": 587,
+      "playtime_forever": 4347,
+      "img_icon_url": "5d520e308b6acd4277b28f6f68db50782a9a9340",
+      "playtime_windows_forever": 4347,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3985950,
       "name": "R.I.P. - Reincarnation Insurance Program",
-      "playtime_2weeks": 492,
+      "playtime_2weeks": 398,
       "playtime_forever": 2219,
       "img_icon_url": "9289c5c99cbf147fc1c6ca7c9a9986ca7063b90d",
       "playtime_windows_forever": 2219,
@@ -119,6 +119,17 @@
       "playtime_forever": 387,
       "img_icon_url": "6b505f92f863977b2c1451a770e7b6f2a6308435",
       "playtime_windows_forever": 387,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1598780,
+      "name": "Silly Polly Beast",
+      "playtime_2weeks": 365,
+      "playtime_forever": 443,
+      "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
+      "playtime_windows_forever": 443,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -168,17 +179,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1598780,
-      "name": "Silly Polly Beast",
-      "playtime_2weeks": 244,
-      "playtime_forever": 321,
-      "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
-      "playtime_windows_forever": 321,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 2738080,
       "name": "洞石火",
       "playtime_2weeks": 196,
@@ -207,6 +207,17 @@
       "playtime_forever": 142,
       "img_icon_url": "1f63c69bbaf23f612d86a507286448a143da7236",
       "playtime_windows_forever": 142,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 4934370,
+      "name": "TV Archive: Tidy Up Together",
+      "playtime_2weeks": 128,
+      "playtime_forever": 993,
+      "img_icon_url": "d8965270411d5b980d6857d0017f84340589d4a3",
+      "playtime_windows_forever": 993,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -289,6 +300,17 @@
       "playtime_deck_forever": 119
     },
     {
+      "appid": 907470,
+      "name": "Iris.Fall",
+      "playtime_2weeks": 30,
+      "playtime_forever": 30,
+      "img_icon_url": "16d78c6fd9ddb9572843204bd49eb3ad98fa74e7",
+      "playtime_windows_forever": 30,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1597580,
       "name": "Clid the Snail",
       "playtime_2weeks": 25,
@@ -333,17 +355,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3678970,
-      "name": "TBH: Task Bar Hero",
-      "playtime_2weeks": 15,
-      "playtime_forever": 5593,
-      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
-      "playtime_windows_forever": 5593,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 5001630,
       "name": "嘉豪",
       "playtime_2weeks": 13,
@@ -383,6 +394,28 @@
       "playtime_forever": 11008,
       "img_icon_url": "f260267377759a5fea6b651817c9a413c6b562b0",
       "playtime_windows_forever": 11008,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 4253570,
+      "name": "Reshine",
+      "playtime_2weeks": 1,
+      "playtime_forever": 1,
+      "img_icon_url": "9abe117e38f9abc011c0b33087646be4b30681cf",
+      "playtime_windows_forever": 1,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 4414620,
+      "name": "Book Nook",
+      "playtime_2weeks": 1,
+      "playtime_forever": 1,
+      "img_icon_url": "7f31495046fc23e7b7842e2d089b9621561a658b",
+      "playtime_windows_forever": 1,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

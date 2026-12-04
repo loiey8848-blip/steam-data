@@ -3,9 +3,9 @@
   "appid": 1598780,
   "game": "Silly Polly Beast",
   "total": 32,
-  "unlocked": 13,
-  "percent": 40.6,
-  "updated_at_utc": "2026-12-04T08:54:55.588182+00:00",
+  "unlocked": 15,
+  "percent": 46.9,
+  "updated_at_utc": "2026-12-04T18:48:12.844216+00:00",
   "achievements": [
     {
       "apiname": "ACHIEVEMENT_FAST_ENDING",
@@ -65,8 +65,8 @@
     },
     {
       "apiname": "ACHIEVEMENT_IT_IS_A_CRAZY_BOOK",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796406411,
       "name": "IT",
       "description": ""
     },
@@ -79,8 +79,8 @@
     },
     {
       "apiname": "ACHIEVEMENT_REST_AT_HOME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796388727,
       "name": "REST AT HOME",
       "description": ""
     },
