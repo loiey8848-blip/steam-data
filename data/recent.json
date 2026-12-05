@@ -1,7 +1,18 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-05T13:00:15.504317+00:00",
+  "updated_at_utc": "2026-12-05T21:46:56.075599+00:00",
   "games": [
+    {
+      "appid": 4634570,
+      "name": "Widget Idle",
+      "playtime_2weeks": 4156,
+      "playtime_forever": 4156,
+      "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
+      "playtime_windows_forever": 4156,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
     {
       "appid": 3287520,
       "name": "NINJA GAIDEN 2 Black",
@@ -9,17 +20,6 @@
       "playtime_forever": 5169,
       "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
       "playtime_windows_forever": 5169,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 4634570,
-      "name": "Widget Idle",
-      "playtime_2weeks": 4005,
-      "playtime_forever": 4005,
-      "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 4005,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -82,10 +82,10 @@
     {
       "appid": 1598780,
       "name": "Silly Polly Beast",
-      "playtime_2weeks": 726,
-      "playtime_forever": 804,
+      "playtime_2weeks": 892,
+      "playtime_forever": 970,
       "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
-      "playtime_windows_forever": 804,
+      "playtime_windows_forever": 970,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -93,7 +93,7 @@
     {
       "appid": 1850570,
       "name": "DEATH STRANDING DIRECTOR'S CUT",
-      "playtime_2weeks": 690,
+      "playtime_2weeks": 564,
       "playtime_forever": 4604,
       "img_icon_url": "dd1abd2566c95d1e89408570719657a663591f8f",
       "playtime_windows_forever": 4604,
@@ -124,6 +124,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1790930,
+      "name": "Crisol: Theater of Idols",
+      "playtime_2weeks": 361,
+      "playtime_forever": 361,
+      "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
+      "playtime_windows_forever": 361,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 2459550,
       "name": "Emberward",
       "playtime_2weeks": 329,
@@ -137,21 +148,10 @@
     {
       "appid": 5292900,
       "name": "WAKABOOM",
-      "playtime_2weeks": 269,
+      "playtime_2weeks": 253,
       "playtime_forever": 269,
       "img_icon_url": "48c34029308a14148f9fa003c2ad45a6d9d91659",
       "playtime_windows_forever": 269,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2246340,
-      "name": "Monster Hunter Wilds",
-      "playtime_2weeks": 265,
-      "playtime_forever": 16585,
-      "img_icon_url": "23474d61e4506351f9b26f230fd417d017cf2806",
-      "playtime_windows_forever": 16585,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -174,6 +174,17 @@
       "playtime_forever": 170,
       "img_icon_url": "1480aaf1d4064636ed356d75a696de5f1216b730",
       "playtime_windows_forever": 170,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2246340,
+      "name": "Monster Hunter Wilds",
+      "playtime_2weeks": 169,
+      "playtime_forever": 16585,
+      "img_icon_url": "23474d61e4506351f9b26f230fd417d017cf2806",
+      "playtime_windows_forever": 16585,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -207,17 +218,6 @@
       "playtime_forever": 993,
       "img_icon_url": "d8965270411d5b980d6857d0017f84340589d4a3",
       "playtime_windows_forever": 993,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1790930,
-      "name": "Crisol: Theater of Idols",
-      "playtime_2weeks": 108,
-      "playtime_forever": 108,
-      "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
-      "playtime_windows_forever": 108,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -361,17 +361,6 @@
       "playtime_forever": 7,
       "img_icon_url": "878bee5c8a13bf94a11eab4742c02e7f95175d0f",
       "playtime_windows_forever": 7,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2478120,
-      "name": "Nekograms",
-      "playtime_2weeks": 4,
-      "playtime_forever": 4,
-      "img_icon_url": "2b0b30473776ee5ed80e116900cc7da4a6520a3c",
-      "playtime_windows_forever": 4,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

@@ -3,9 +3,9 @@
   "appid": 1598780,
   "game": "Silly Polly Beast",
   "total": 32,
-  "unlocked": 25,
-  "percent": 78.1,
-  "updated_at_utc": "2026-12-05T12:59:32.554807+00:00",
+  "unlocked": 31,
+  "percent": 96.9,
+  "updated_at_utc": "2026-12-05T21:46:08.761836+00:00",
   "achievements": [
     {
       "apiname": "ACHIEVEMENT_FAST_ENDING",
@@ -121,29 +121,29 @@
     },
     {
       "apiname": "ACHIEVEMENT_BOSS_EP5_DEFEATED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796481502,
       "name": "BOSS EP5 DEFEATED",
       "description": "BOSS EP5 DEFEATED"
     },
     {
       "apiname": "ACHIEVEMENT_BOSS_UNCHAINED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796481685,
       "name": "UNCHAINED",
       "description": ""
     },
     {
       "apiname": "ACHIEVEMENT_ENDING_LEAVE_THIS_WORLD_A",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796482896,
       "name": "ENDING LEAVE THIS WORLD A",
       "description": ""
     },
     {
       "apiname": "ACHIEVEMENT_ENDING_LEAVE_THIS_WORLD_B",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796482048,
       "name": "ENDING LEAVE THIS WORLD B",
       "description": ""
     },
@@ -156,8 +156,8 @@
     },
     {
       "apiname": "ACHIEVEMENT_ENDING_SAVE_THIS_WORLD_B",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796482291,
       "name": "ENDING SAVE THIS WORLD B",
       "description": ""
     },
@@ -191,8 +191,8 @@
     },
     {
       "apiname": "ACHIEVEMENT_I_WILL_SURVIVE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796478800,
       "name": "I WILL SURVIVE",
       "description": ""
     },

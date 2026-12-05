@@ -3,9 +3,9 @@
   "appid": 1790930,
   "game": "Crisol: Theater of Idols",
   "total": 28,
-  "unlocked": 3,
-  "percent": 10.7,
-  "updated_at_utc": "2026-12-05T12:59:32.927015+00:00",
+  "unlocked": 8,
+  "percent": 28.6,
+  "updated_at_utc": "2026-12-05T21:46:09.531515+00:00",
   "achievements": [
     {
       "apiname": "ach_knifekill",
@@ -30,8 +30,8 @@
     },
     {
       "apiname": "ach_chapterone",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796502893,
       "name": "Forbidden Love",
       "description": "Complete chapter I on any difficulty."
     },
@@ -65,8 +65,8 @@
     },
     {
       "apiname": "ach_all_carnivalgames",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796503856,
       "name": "Carnival Trickster",
       "description": "Win at all carnival games."
     },
@@ -121,8 +121,8 @@
     },
     {
       "apiname": "ach_astilladodynamite",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796505179,
       "name": "Dyna-mighty",
       "description": "Detonate a stick of dynamite from an Astillado."
     },
@@ -135,15 +135,15 @@
     },
     {
       "apiname": "ach_destroyenemies",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796505901,
       "name": "Idol of the Century",
       "description": "Defeat 100 enemies."
     },
     {
       "apiname": "ach_performparries",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796495877,
       "name": "Parry Master",
       "description": "Perform 30 parries."
     },
