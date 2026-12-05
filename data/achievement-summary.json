@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-05T02:19:32.895848+00:00",
+  "updated_at_utc": "2026-12-05T13:00:15.504317+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -3365,14 +3365,14 @@
     {
       "appid": 1790930,
       "name": "Crisol: Theater of Idols",
-      "playtime_minutes": 46,
-      "playtime_hours": 0.8,
-      "last_played_unix": 1796269018,
-      "last_played_utc": "2026-12-03T03:36:58+00:00",
+      "playtime_minutes": 108,
+      "playtime_hours": 1.8,
+      "last_played_unix": 1796444608,
+      "last_played_utc": "2026-12-05T04:23:28+00:00",
       "recent": true,
-      "achievements_unlocked": 2,
+      "achievements_unlocked": 3,
       "achievements_total": 28,
-      "achievement_percent": 7.1
+      "achievement_percent": 10.7
     },
     {
       "appid": 2367610,
@@ -8453,14 +8453,14 @@
     {
       "appid": 1182620,
       "name": "Impostor Factory",
-      "playtime_minutes": 120,
-      "playtime_hours": 2.0,
-      "last_played_unix": 1796436240,
-      "last_played_utc": "2026-12-05T02:04:00+00:00",
+      "playtime_minutes": 170,
+      "playtime_hours": 2.8,
+      "last_played_unix": 1796439777,
+      "last_played_utc": "2026-12-05T03:02:57+00:00",
       "recent": true,
-      "achievements_unlocked": 0,
+      "achievements_unlocked": 1,
       "achievements_total": 1,
-      "achievement_percent": 0.0
+      "achievement_percent": 100.0
     },
     {
       "appid": 1119980,
@@ -15161,14 +15161,14 @@
     {
       "appid": 1598780,
       "name": "Silly Polly Beast",
-      "playtime_minutes": 443,
-      "playtime_hours": 7.4,
-      "last_played_unix": 1796406507,
-      "last_played_utc": "2026-12-04T17:48:27+00:00",
+      "playtime_minutes": 804,
+      "playtime_hours": 13.4,
+      "last_played_unix": 1796473661,
+      "last_played_utc": "2026-12-05T12:27:41+00:00",
       "recent": true,
-      "achievements_unlocked": 15,
+      "achievements_unlocked": 25,
       "achievements_total": 32,
-      "achievement_percent": 46.9
+      "achievement_percent": 78.1
     },
     {
       "appid": 975470,
@@ -20373,7 +20373,7 @@
       "playtime_hours": 72.5,
       "last_played_unix": 1795235745,
       "last_played_utc": "2026-11-21T04:35:45+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 90,
       "achievements_total": 90,
       "achievement_percent": 100.0

@@ -3,14 +3,14 @@
   "appid": 1598780,
   "game": "Silly Polly Beast",
   "total": 32,
-  "unlocked": 15,
-  "percent": 46.9,
-  "updated_at_utc": "2026-12-05T02:18:42.807021+00:00",
+  "unlocked": 25,
+  "percent": 78.1,
+  "updated_at_utc": "2026-12-05T12:59:32.554807+00:00",
   "achievements": [
     {
       "apiname": "ACHIEVEMENT_FAST_ENDING",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796452794,
       "name": "FAST ENDING",
       "description": ""
     },
@@ -58,8 +58,8 @@
     },
     {
       "apiname": "ACHIEVEMENT_BOSS_EP3_DEFEATED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796468519,
       "name": "BOSS EP3 DEFEATED",
       "description": "BOSS EP3 DEFEATED"
     },
@@ -72,8 +72,8 @@
     },
     {
       "apiname": "ACHIEVEMENT_RAT_KEBAB",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796467077,
       "name": "RAT KEBAB",
       "description": ""
     },
@@ -86,36 +86,36 @@
     },
     {
       "apiname": "ACHIEVEMENT_MARGO_DEFEATED",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796474897,
       "name": "BOSS EP4 DEFEATED",
       "description": "BOSS EP4 DEFEATED"
     },
     {
       "apiname": "ACHIEVEMENT_BURN_BURN_NEVER_RETURN",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796472970,
       "name": "BURN BURN",
       "description": "BURN BURN NEVER RETURN"
     },
     {
       "apiname": "ACHIEVEMENT_LOSE_A_LEG",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796470807,
       "name": "INCORRECTABLE",
       "description": ""
     },
     {
       "apiname": "ACHIEVEMENT_MELANCHOLY",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796473815,
       "name": "MELANCHOLY",
       "description": "you thought about life and you felt better"
     },
     {
       "apiname": "ACHIEVEMENT_NEVER_EVER_RETURN",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796473092,
       "name": "NEVER EVER",
       "description": "NEVER EVER RETURN"
     },
@@ -184,8 +184,8 @@
     },
     {
       "apiname": "ACHIEVEMENT_COME_FLY_WITH_ME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796469242,
       "name": "COME FLY WITH ME",
       "description": ""
     },
@@ -212,8 +212,8 @@
     },
     {
       "apiname": "ACHIEVEMENT_TRAPS_DESTROYER",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796470325,
       "name": "TRAPS DESTROYER",
       "description": ""
     },

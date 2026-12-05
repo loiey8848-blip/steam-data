@@ -3,9 +3,9 @@
   "appid": 1790930,
   "game": "Crisol: Theater of Idols",
   "total": 28,
-  "unlocked": 2,
-  "percent": 7.1,
-  "updated_at_utc": "2026-12-05T02:18:43.526638+00:00",
+  "unlocked": 3,
+  "percent": 10.7,
+  "updated_at_utc": "2026-12-05T12:59:32.927015+00:00",
   "achievements": [
     {
       "apiname": "ach_knifekill",
@@ -23,8 +23,8 @@
     },
     {
       "apiname": "ach_prologue",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796443926,
       "name": "And He Wandered the Earth",
       "description": "Complete the prologue on any difficulty."
     },

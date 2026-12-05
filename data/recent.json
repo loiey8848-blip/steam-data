@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-05T02:19:32.895848+00:00",
+  "updated_at_utc": "2026-12-05T13:00:15.504317+00:00",
   "games": [
     {
       "appid": 3287520,
@@ -58,17 +58,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1850570,
-      "name": "DEATH STRANDING DIRECTOR'S CUT",
-      "playtime_2weeks": 1132,
-      "playtime_forever": 4604,
-      "img_icon_url": "dd1abd2566c95d1e89408570719657a663591f8f",
-      "playtime_windows_forever": 4604,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1298140,
       "name": "Fobia - St. Dinfna Hotel",
       "playtime_2weeks": 1033,
@@ -91,23 +80,34 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1598780,
+      "name": "Silly Polly Beast",
+      "playtime_2weeks": 726,
+      "playtime_forever": 804,
+      "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
+      "playtime_windows_forever": 804,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1850570,
+      "name": "DEATH STRANDING DIRECTOR'S CUT",
+      "playtime_2weeks": 690,
+      "playtime_forever": 4604,
+      "img_icon_url": "dd1abd2566c95d1e89408570719657a663591f8f",
+      "playtime_windows_forever": 4604,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 562260,
       "name": "WAVESHAPER",
       "playtime_2weeks": 387,
       "playtime_forever": 387,
       "img_icon_url": "6b505f92f863977b2c1451a770e7b6f2a6308435",
       "playtime_windows_forever": 387,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1598780,
-      "name": "Silly Polly Beast",
-      "playtime_2weeks": 365,
-      "playtime_forever": 443,
-      "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
-      "playtime_windows_forever": 443,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -168,6 +168,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1182620,
+      "name": "Impostor Factory",
+      "playtime_2weeks": 170,
+      "playtime_forever": 170,
+      "img_icon_url": "1480aaf1d4064636ed356d75a696de5f1216b730",
+      "playtime_windows_forever": 170,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3372060,
       "name": "Hell Maiden",
       "playtime_2weeks": 145,
@@ -190,17 +201,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1448440,
-      "name": "Wo Long: Fallen Dynasty",
-      "playtime_2weeks": 139,
-      "playtime_forever": 4347,
-      "img_icon_url": "5d520e308b6acd4277b28f6f68db50782a9a9340",
-      "playtime_windows_forever": 4347,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 4934370,
       "name": "TV Archive: Tidy Up Together",
       "playtime_2weeks": 128,
@@ -212,12 +212,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1182620,
-      "name": "Impostor Factory",
-      "playtime_2weeks": 120,
-      "playtime_forever": 120,
-      "img_icon_url": "1480aaf1d4064636ed356d75a696de5f1216b730",
-      "playtime_windows_forever": 120,
+      "appid": 1790930,
+      "name": "Crisol: Theater of Idols",
+      "playtime_2weeks": 108,
+      "playtime_forever": 108,
+      "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
+      "playtime_windows_forever": 108,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -284,17 +284,6 @@
       "playtime_forever": 49,
       "img_icon_url": "2ea34baa3c6ac93489044273fc87eedc4c59106f",
       "playtime_windows_forever": 49,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1790930,
-      "name": "Crisol: Theater of Idols",
-      "playtime_2weeks": 46,
-      "playtime_forever": 46,
-      "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
-      "playtime_windows_forever": 46,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
