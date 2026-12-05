@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-04T18:49:01.186107+00:00",
+  "updated_at_utc": "2026-12-05T02:19:32.895848+00:00",
   "games": [
     {
       "appid": 3287520,
@@ -86,28 +86,6 @@
       "playtime_forever": 5581,
       "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
       "playtime_windows_forever": 5581,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1448440,
-      "name": "Wo Long: Fallen Dynasty",
-      "playtime_2weeks": 587,
-      "playtime_forever": 4347,
-      "img_icon_url": "5d520e308b6acd4277b28f6f68db50782a9a9340",
-      "playtime_windows_forever": 4347,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3985950,
-      "name": "R.I.P. - Reincarnation Insurance Program",
-      "playtime_2weeks": 398,
-      "playtime_forever": 2219,
-      "img_icon_url": "9289c5c99cbf147fc1c6ca7c9a9986ca7063b90d",
-      "playtime_windows_forever": 2219,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -212,12 +190,45 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1448440,
+      "name": "Wo Long: Fallen Dynasty",
+      "playtime_2weeks": 139,
+      "playtime_forever": 4347,
+      "img_icon_url": "5d520e308b6acd4277b28f6f68db50782a9a9340",
+      "playtime_windows_forever": 4347,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 4934370,
       "name": "TV Archive: Tidy Up Together",
       "playtime_2weeks": 128,
       "playtime_forever": 993,
       "img_icon_url": "d8965270411d5b980d6857d0017f84340589d4a3",
       "playtime_windows_forever": 993,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1182620,
+      "name": "Impostor Factory",
+      "playtime_2weeks": 120,
+      "playtime_forever": 120,
+      "img_icon_url": "1480aaf1d4064636ed356d75a696de5f1216b730",
+      "playtime_windows_forever": 120,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 907470,
+      "name": "Iris.Fall",
+      "playtime_2weeks": 95,
+      "playtime_forever": 95,
+      "img_icon_url": "16d78c6fd9ddb9572843204bd49eb3ad98fa74e7",
+      "playtime_windows_forever": 95,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -298,17 +309,6 @@
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 119,
       "playtime_deck_forever": 119
-    },
-    {
-      "appid": 907470,
-      "name": "Iris.Fall",
-      "playtime_2weeks": 30,
-      "playtime_forever": 30,
-      "img_icon_url": "16d78c6fd9ddb9572843204bd49eb3ad98fa74e7",
-      "playtime_windows_forever": 30,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
     },
     {
       "appid": 1597580,
@@ -399,6 +399,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 337340,
+      "name": "Finding Paradise",
+      "playtime_2weeks": 1,
+      "playtime_forever": 1,
+      "img_icon_url": "a73f4efe629814dee218036dfc08e293dea41137",
+      "playtime_windows_forever": 1,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 4253570,
       "name": "Reshine",
       "playtime_2weeks": 1,
@@ -449,6 +460,17 @@
       "playtime_forever": 731,
       "img_icon_url": "a41133bb58b577f529cc4481abc6b0e43f60ddd3",
       "playtime_windows_forever": 731,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "playtime_2weeks": 1,
+      "playtime_forever": 1127,
+      "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
+      "playtime_windows_forever": 1127,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

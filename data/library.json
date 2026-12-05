@@ -1,27 +1,8 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-04T18:49:01.186107+00:00",
+  "updated_at_utc": "2026-12-05T02:19:32.895848+00:00",
   "owned_games": 1755,
-  "new_games": [
-    {
-      "appid": 4414620,
-      "name": "Book Nook",
-      "playtime_minutes": 1,
-      "playtime_hours": 0.0,
-      "last_played_unix": 1796385647,
-      "last_played_utc": "2026-12-04T12:00:47+00:00",
-      "recent": true
-    },
-    {
-      "appid": 3907790,
-      "name": "OxyRail",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    }
-  ],
+  "new_games": [],
   "games": [
     {
       "appid": 3768760,
@@ -4607,11 +4588,11 @@
     {
       "appid": 337340,
       "name": "Finding Paradise",
-      "playtime_minutes": 0,
+      "playtime_minutes": 1,
       "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "last_played_unix": 1796413638,
+      "last_played_utc": "2026-12-04T19:47:18+00:00",
+      "recent": true
     },
     {
       "appid": 535160,
@@ -6362,11 +6343,11 @@
     {
       "appid": 1182620,
       "name": "Impostor Factory",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 120,
+      "playtime_hours": 2.0,
+      "last_played_unix": 1796436240,
+      "last_played_utc": "2026-12-05T02:04:00+00:00",
+      "recent": true
     },
     {
       "appid": 1119980,
@@ -6605,10 +6586,10 @@
     {
       "appid": 907470,
       "name": "Iris.Fall",
-      "playtime_minutes": 30,
-      "playtime_hours": 0.5,
-      "last_played_unix": 1796408719,
-      "last_played_utc": "2026-12-04T18:25:19+00:00",
+      "playtime_minutes": 95,
+      "playtime_hours": 1.6,
+      "last_played_unix": 1796428025,
+      "last_played_utc": "2026-12-04T23:47:05+00:00",
       "recent": true
     },
     {
@@ -10092,7 +10073,7 @@
       "playtime_hours": 37.0,
       "last_played_unix": 1795224214,
       "last_played_utc": "2026-11-21T01:23:34+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 1793170,
@@ -14887,9 +14868,9 @@
       "name": "Wallpaper Engine",
       "playtime_minutes": 1127,
       "playtime_hours": 18.8,
-      "last_played_unix": 1794553336,
-      "last_played_utc": "2026-11-13T07:02:16+00:00",
-      "recent": false
+      "last_played_unix": 1796425018,
+      "last_played_utc": "2026-12-04T22:56:58+00:00",
+      "recent": true
     },
     {
       "appid": 2686570,

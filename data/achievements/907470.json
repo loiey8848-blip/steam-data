@@ -3,9 +3,9 @@
   "appid": 907470,
   "game": "Iris.Fall",
   "total": 22,
-  "unlocked": 7,
-  "percent": 31.8,
-  "updated_at_utc": "2026-12-04T18:47:24.222911+00:00",
+  "unlocked": 22,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-05T02:17:55.280643+00:00",
   "achievements": [
     {
       "apiname": "ACHIEVEMENT_01",
@@ -30,36 +30,36 @@
     },
     {
       "apiname": "ACHIEVEMENT_04",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796410208,
       "name": "Hallway Breeze",
       "description": "Complete Chapter 4"
     },
     {
       "apiname": "ACHIEVEMENT_05",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796410456,
       "name": "Guiding Light",
       "description": "Complete Chapter 5"
     },
     {
       "apiname": "ACHIEVEMENT_06",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796426382,
       "name": "Book of Truth",
       "description": "Complete Chapter 6"
     },
     {
       "apiname": "ACHIEVEMENT_07",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796426870,
       "name": "Return to Reality",
       "description": "Complete Chapter 7"
     },
     {
       "apiname": "ACHIEVEMENT_08",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796428021,
       "name": "Iris.Fall",
       "description": "Clear the game"
     },
@@ -93,71 +93,71 @@
     },
     {
       "apiname": "ACHIEVEMENT_13",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796410085,
       "name": "Observer",
       "description": "Cover the eyes in the right order without making any mistakes."
     },
     {
       "apiname": "ACHIEVEMENT_14",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796410270,
       "name": "Hey Kitty",
       "description": "Chase after the resting cat 3 times in the Hall of Many-Doors."
     },
     {
       "apiname": "ACHIEVEMENT_15",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796410333,
       "name": "Cube Master",
       "description": "Rotate the cube just 3 times to complete the cube puzzle on the first floor."
     },
     {
       "apiname": "ACHIEVEMENT_16",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796426077,
       "name": "Ink Saver",
       "description": "Solve the typewriter puzzle in the Library on the first try."
     },
     {
       "apiname": "ACHIEVEMENT_17",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796426320,
       "name": "Quite Easily Done",
       "description": "Solve the huge book projection puzzle in the Library without removing any items from the wheel."
     },
     {
       "apiname": "ACHIEVEMENT_18",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796426625,
       "name": "Book Lover",
       "description": "Flip the pages more than 10 times in the Book World."
     },
     {
       "apiname": "ACHIEVEMENT_19",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796426748,
       "name": "Lingering Tune",
       "description": "Place the music note more than once in the Book World."
     },
     {
       "apiname": "ACHIEVEMENT_20",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796427173,
       "name": "Discovery",
       "description": "Find the hidden drawings behind the screen."
     },
     {
       "apiname": "ACHIEVEMENT_21",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796427596,
       "name": "Do Not Pass",
       "description": "Be blocked by different puppets in the shadow world."
     },
     {
       "apiname": "ACHIEVEMENT_22",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796427958,
       "name": "True Self",
       "description": "Observe the girl's front projection at the wheel."
     }
