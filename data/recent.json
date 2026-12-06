@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-05T21:46:56.075599+00:00",
+  "updated_at_utc": "2026-12-06T03:02:03.632770+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 4156,
-      "playtime_forever": 4156,
+      "playtime_2weeks": 4456,
+      "playtime_forever": 4456,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 4156,
+      "playtime_windows_forever": 4456,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -91,6 +91,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1790930,
+      "name": "Crisol: Theater of Idols",
+      "playtime_2weeks": 661,
+      "playtime_forever": 661,
+      "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
+      "playtime_windows_forever": 661,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1850570,
       "name": "DEATH STRANDING DIRECTOR'S CUT",
       "playtime_2weeks": 564,
@@ -119,17 +130,6 @@
       "playtime_forever": 364,
       "img_icon_url": "2cd30244e8b9a1b4d2a300e560e99bcdfc33f6ff",
       "playtime_windows_forever": 364,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1790930,
-      "name": "Crisol: Theater of Idols",
-      "playtime_2weeks": 361,
-      "playtime_forever": 361,
-      "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
-      "playtime_windows_forever": 361,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -174,17 +174,6 @@
       "playtime_forever": 170,
       "img_icon_url": "1480aaf1d4064636ed356d75a696de5f1216b730",
       "playtime_windows_forever": 170,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2246340,
-      "name": "Monster Hunter Wilds",
-      "playtime_2weeks": 169,
-      "playtime_forever": 16585,
-      "img_icon_url": "23474d61e4506351f9b26f230fd417d017cf2806",
-      "playtime_windows_forever": 16585,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

@@ -3,9 +3,9 @@
   "appid": 1790930,
   "game": "Crisol: Theater of Idols",
   "total": 28,
-  "unlocked": 8,
-  "percent": 28.6,
-  "updated_at_utc": "2026-12-05T21:46:09.531515+00:00",
+  "unlocked": 14,
+  "percent": 50.0,
+  "updated_at_utc": "2026-12-06T03:01:19.242748+00:00",
   "achievements": [
     {
       "apiname": "ach_knifekill",
@@ -37,8 +37,8 @@
     },
     {
       "apiname": "ach_chaptertwo",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796514847,
       "name": "The Promised Prince",
       "description": "Complete chapter II on any difficulty."
     },
@@ -72,29 +72,29 @@
     },
     {
       "apiname": "ach_absorbchickens",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796508424,
       "name": "Feeling Clucky, Punk?",
       "description": "Absorb 30 chickens."
     },
     {
       "apiname": "ach_all_crows",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796520550,
       "name": "Serial Murder",
       "description": "Free all crows."
     },
     {
       "apiname": "ach_all_vinyls",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796522473,
       "name": "Hopeless Melomaniac",
       "description": "Find all vinyl records."
     },
     {
       "apiname": "ach_all_maremanto",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796523975,
       "name": "Bookworm",
       "description": "Find all pages of The Maremanto."
     },
@@ -114,8 +114,8 @@
     },
     {
       "apiname": "ach_all_ulysses",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796524698,
       "name": "Fallen Idols",
       "description": "Destroy all Ulises idols."
     },

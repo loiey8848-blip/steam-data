@@ -3,9 +3,9 @@
   "appid": 4253570,
   "game": "Reshine",
   "total": 28,
-  "unlocked": 0,
-  "percent": 0.0,
-  "updated_at_utc": "2026-12-05T21:46:54.390297+00:00",
+  "unlocked": 2,
+  "percent": 7.1,
+  "updated_at_utc": "2026-12-06T03:02:02.257606+00:00",
   "achievements": [
     {
       "apiname": "OBJ_AlarmClock",
@@ -58,8 +58,8 @@
     },
     {
       "apiname": "OBJ_Compass",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796507641,
       "name": "Compass",
       "description": "Object fully restored!"
     },
@@ -184,8 +184,8 @@
     },
     {
       "apiname": "MISC_Customize",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796507641,
       "name": "Just the way I like it",
       "description": "Customize ambience, cutting mat design and Cinnamon fur color"
     },

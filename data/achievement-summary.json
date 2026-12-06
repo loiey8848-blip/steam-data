@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-05T21:46:56.075599+00:00",
+  "updated_at_utc": "2026-12-06T03:02:03.632770+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -3365,14 +3365,14 @@
     {
       "appid": 1790930,
       "name": "Crisol: Theater of Idols",
-      "playtime_minutes": 361,
-      "playtime_hours": 6.0,
-      "last_played_unix": 1796507001,
-      "last_played_utc": "2026-12-05T21:43:21+00:00",
+      "playtime_minutes": 661,
+      "playtime_hours": 11.0,
+      "last_played_unix": 1796525007,
+      "last_played_utc": "2026-12-06T02:43:27+00:00",
       "recent": true,
-      "achievements_unlocked": 8,
+      "achievements_unlocked": 14,
       "achievements_total": 28,
-      "achievement_percent": 28.6
+      "achievement_percent": 50.0
     },
     {
       "appid": 2367610,
@@ -10989,7 +10989,7 @@
       "playtime_hours": 276.4,
       "last_played_unix": 1795314838,
       "last_played_utc": "2026-11-22T02:33:58+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 50,
       "achievements_total": 50,
       "achievement_percent": 100.0
@@ -13834,9 +13834,9 @@
       "last_played_unix": 1796385693,
       "last_played_utc": "2026-12-04T12:01:33+00:00",
       "recent": true,
-      "achievements_unlocked": 0,
+      "achievements_unlocked": 2,
       "achievements_total": 28,
-      "achievement_percent": 0.0
+      "achievement_percent": 7.1
     },
     {
       "appid": 2050650,
@@ -20273,10 +20273,10 @@
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_minutes": 4156,
-      "playtime_hours": 69.3,
-      "last_played_unix": 1796506645,
-      "last_played_utc": "2026-12-05T21:37:25+00:00",
+      "playtime_minutes": 4456,
+      "playtime_hours": 74.3,
+      "last_played_unix": 1796524648,
+      "last_played_utc": "2026-12-06T02:37:28+00:00",
       "recent": true,
       "achievements_unlocked": 112,
       "achievements_total": 164,
