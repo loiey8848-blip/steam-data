@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-06T12:57:27.043948+00:00",
+  "updated_at_utc": "2026-12-06T21:41:33.200222+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 5063,
-      "playtime_forever": 5049,
+      "playtime_2weeks": 5245,
+      "playtime_forever": 5245,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 5049,
+      "playtime_windows_forever": 5245,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -135,17 +135,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 5292900,
-      "name": "WAKABOOM",
-      "playtime_2weeks": 253,
-      "playtime_forever": 269,
-      "img_icon_url": "48c34029308a14148f9fa003c2ad45a6d9d91659",
-      "playtime_windows_forever": 269,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 2738080,
       "name": "洞石火",
       "playtime_2weeks": 196,
@@ -157,23 +146,34 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1196590,
+      "name": "Resident Evil Village",
+      "playtime_2weeks": 175,
+      "playtime_forever": 283,
+      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
+      "playtime_windows_forever": 283,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 5292900,
+      "name": "WAKABOOM",
+      "playtime_2weeks": 173,
+      "playtime_forever": 269,
+      "img_icon_url": "48c34029308a14148f9fa003c2ad45a6d9d91659",
+      "playtime_windows_forever": 269,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1182620,
       "name": "Impostor Factory",
       "playtime_2weeks": 170,
       "playtime_forever": 170,
       "img_icon_url": "1480aaf1d4064636ed356d75a696de5f1216b730",
       "playtime_windows_forever": 170,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3372060,
-      "name": "Hell Maiden",
-      "playtime_2weeks": 145,
-      "playtime_forever": 496,
-      "img_icon_url": "7e0e360b65bd59eb7ac9a25e78c6ac715a05d243",
-      "playtime_windows_forever": 496,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

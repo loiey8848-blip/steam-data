@@ -1,0 +1,403 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 1196590,
+  "game": "Resident Evil Village",
+  "total": 56,
+  "unlocked": 13,
+  "percent": 23.2,
+  "updated_at_utc": "2026-12-06T21:40:01.689441+00:00",
+  "achievements": [
+    {
+      "apiname": "1",
+      "achieved": 1,
+      "unlocktime": 1771295729,
+      "name": "Not Lycan This...",
+      "description": ""
+    },
+    {
+      "apiname": "2",
+      "achieved": 1,
+      "unlocktime": 1771298270,
+      "name": "Four Lords",
+      "description": ""
+    },
+    {
+      "apiname": "3",
+      "achieved": 1,
+      "unlocktime": 1796572488,
+      "name": "That Sucked!",
+      "description": ""
+    },
+    {
+      "apiname": "4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Got No Strings",
+      "description": ""
+    },
+    {
+      "apiname": "5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fish Out of Water",
+      "description": ""
+    },
+    {
+      "apiname": "6",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Up Urs!",
+      "description": ""
+    },
+    {
+      "apiname": "7",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Temporary Measures",
+      "description": ""
+    },
+    {
+      "apiname": "8",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Iron Giant Down",
+      "description": ""
+    },
+    {
+      "apiname": "9",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Root of the Matter",
+      "description": ""
+    },
+    {
+      "apiname": "10",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Great Dad",
+      "description": "Finish the story on at least Casual difficulty."
+    },
+    {
+      "apiname": "11",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Best Dad Ever",
+      "description": "Finish the story on at least Standard difficulty."
+    },
+    {
+      "apiname": "12",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "World's Best Dad",
+      "description": "Finish the story on at least Hardcore difficulty."
+    },
+    {
+      "apiname": "13",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Universe's Best Dad",
+      "description": "Finish the story on the Village of Shadows difficulty."
+    },
+    {
+      "apiname": "14",
+      "achieved": 1,
+      "unlocktime": 1771294657,
+      "name": "Crafter",
+      "description": "Craft an item in the Crafting menu."
+    },
+    {
+      "apiname": "15",
+      "achieved": 1,
+      "unlocktime": 1771298497,
+      "name": "Patron",
+      "description": "Purchase something from the Duke in the story."
+    },
+    {
+      "apiname": "16",
+      "achieved": 1,
+      "unlocktime": 1796566193,
+      "name": "Petty Thief",
+      "description": "Unlock a simple lock with a lockpick."
+    },
+    {
+      "apiname": "17",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Repairer",
+      "description": "Combine a treasure into its complete form."
+    },
+    {
+      "apiname": "18",
+      "achieved": 1,
+      "unlocktime": 1796573271,
+      "name": "Hunter",
+      "description": "Hunt an animal during the story."
+    },
+    {
+      "apiname": "19",
+      "achieved": 1,
+      "unlocktime": 1796567203,
+      "name": "Get the Ball Rolling",
+      "description": "Solve a Labyrinth."
+    },
+    {
+      "apiname": "20",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Goooaaal!",
+      "description": ""
+    },
+    {
+      "apiname": "21",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Squawk Shot",
+      "description": "Shoot down five flying crows in the story."
+    },
+    {
+      "apiname": "22",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "When You Gotta Go...",
+      "description": "Open the door to every outhouse in the village in a single playthrough."
+    },
+    {
+      "apiname": "23",
+      "achieved": 1,
+      "unlocktime": 1796571286,
+      "name": "Hooligan",
+      "description": "Break every breakable window in Castle Dimitrescu in a single playthrough."
+    },
+    {
+      "apiname": "24",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Quit Hanging Around",
+      "description": ""
+    },
+    {
+      "apiname": "25",
+      "achieved": 1,
+      "unlocktime": 1796564078,
+      "name": "Push Comes to Shove",
+      "description": "Push away an enemy after guarding in the story."
+    },
+    {
+      "apiname": "26",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Trick Shot",
+      "description": "Defeat an enemy from long range with the sniper rifle in the story."
+    },
+    {
+      "apiname": "27",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Strategist",
+      "description": "Defeat at least three enemies with one attack in the story."
+    },
+    {
+      "apiname": "28",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Medium Rare",
+      "description": "Set fire to a Moroaică in the story."
+    },
+    {
+      "apiname": "29",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fast Reflexes",
+      "description": "Knock a flaming arrow out of the sky with a close combat weapon in the story."
+    },
+    {
+      "apiname": "30",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Leader of the Pack",
+      "description": "Take down the Vârcolac Alfa in the story."
+    },
+    {
+      "apiname": "31",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Timber",
+      "description": ""
+    },
+    {
+      "apiname": "32",
+      "achieved": 1,
+      "unlocktime": 1771299162,
+      "name": "Photographer",
+      "description": "Use Photo Mode."
+    },
+    {
+      "apiname": "33",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Lucky Number 7",
+      "description": "Have 777, 7,777, or 77,777 Lei in your possession in the story."
+    },
+    {
+      "apiname": "34",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Mapmatician",
+      "description": "Complete the village map."
+    },
+    {
+      "apiname": "35",
+      "achieved": 1,
+      "unlocktime": 1771296130,
+      "name": "Cynic",
+      "description": "Destroy a Goat of Warding."
+    },
+    {
+      "apiname": "36",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Heretic",
+      "description": "Destroy all the Goats of Warding."
+    },
+    {
+      "apiname": "37",
+      "achieved": 1,
+      "unlocktime": 1771298531,
+      "name": "Gunsmith",
+      "description": "Equip a gun with a customizable part."
+    },
+    {
+      "apiname": "38",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Veteran Gunsmith",
+      "description": "Equip every gun with their customizable parts in the story."
+    },
+    {
+      "apiname": "39",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Tinkerer",
+      "description": "Create every type of item available in the Crafting menu."
+    },
+    {
+      "apiname": "40",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Artisan",
+      "description": "Collect every crafting recipe."
+    },
+    {
+      "apiname": "41",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Bookworm",
+      "description": "Read every single file in the story."
+    },
+    {
+      "apiname": "42",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Don't Trust That Snake Oil",
+      "description": ""
+    },
+    {
+      "apiname": "43",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Dashing Dad",
+      "description": "Finish the story within 3 hours."
+    },
+    {
+      "apiname": "44",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Frugal Father",
+      "description": "Finish the story without spending more than 10,000 Lei."
+    },
+    {
+      "apiname": "45",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Knives Out",
+      "description": ""
+    },
+    {
+      "apiname": "46",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Combo King",
+      "description": "Get a combo of at least 30 during The Mercenaries."
+    },
+    {
+      "apiname": "47",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Legendary Cowboy",
+      "description": "Achieve at least an S Rank on all stages in The Mercenaries."
+    },
+    {
+      "apiname": "48",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Doll Collector",
+      "description": "View all character and weapon models."
+    },
+    {
+      "apiname": "49",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Art Collector",
+      "description": "View all concept art."
+    },
+    {
+      "apiname": "50",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Green Teen",
+      "description": "Finish Shadows of Rose on at least Casual difficulty."
+    },
+    {
+      "apiname": "51",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Serene Teen",
+      "description": "Finish Shadows of Rose on at least Standard difficulty."
+    },
+    {
+      "apiname": "52",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Supreme Teen",
+      "description": "Finish Shadows of Rose on Hardcore difficulty."
+    },
+    {
+      "apiname": "53",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "It's Starting to Grow on Me",
+      "description": ""
+    },
+    {
+      "apiname": "54",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Craftsmaster",
+      "description": "Craft every type of item in Shadows of Rose."
+    },
+    {
+      "apiname": "55",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Village of Blood",
+      "description": "Complete the Bloody Village in Additional Orders."
+    },
+    {
+      "apiname": "56",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "River of Blood",
+      "description": "Complete the Bloody River in Additional Orders."
+    }
+  ]
+}
