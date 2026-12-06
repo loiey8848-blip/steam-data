@@ -3,9 +3,9 @@
   "appid": 1859370,
   "game": "Dream House Days DX",
   "total": 6,
-  "unlocked": 1,
-  "percent": 16.7,
-  "updated_at_utc": "2026-12-06T03:01:19.709293+00:00",
+  "unlocked": 4,
+  "percent": 66.7,
+  "updated_at_utc": "2026-12-06T12:56:42.689145+00:00",
   "achievements": [
     {
       "apiname": "KAIROKUN",
@@ -16,22 +16,22 @@
     },
     {
       "apiname": "GAMECLEAR",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796527442,
       "name": "20 years of peace of mind and trust.",
       "description": "Proof of running an mansion for many years."
     },
     {
       "apiname": "RANKINGMANSTER",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796527442,
       "name": "Everyone's 「want to live」 is here!",
       "description": "Proof of winning 6 rankings."
     },
     {
       "apiname": "JOBMASTER",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796527442,
       "name": "I leave finding a job to you too.",
       "description": "Proof of discovering more than 50 jobs."
     },

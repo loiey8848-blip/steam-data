@@ -3,9 +3,9 @@
   "appid": 1790930,
   "game": "Crisol: Theater of Idols",
   "total": 28,
-  "unlocked": 14,
-  "percent": 50.0,
-  "updated_at_utc": "2026-12-06T03:01:19.242748+00:00",
+  "unlocked": 28,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-06T12:56:42.480722+00:00",
   "achievements": [
     {
       "apiname": "ach_knifekill",
@@ -16,8 +16,8 @@
     },
     {
       "apiname": "ach_thousandcoins",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796528912,
       "name": "Thanks for Your Donation",
       "description": "Collect 30000 coins."
     },
@@ -44,22 +44,22 @@
     },
     {
       "apiname": "ach_chapterthree",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796526141,
       "name": "Into the Abyss",
       "description": "Complete chapter III on any difficulty."
     },
     {
       "apiname": "ach_chapterfour",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796533133,
       "name": "A New Dawn",
       "description": "Complete the final chapter on any difficulty."
     },
     {
       "apiname": "ach_all_weaponsfound",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796526503,
       "name": "Army of One",
       "description": "Find all weapons."
     },
@@ -100,15 +100,15 @@
     },
     {
       "apiname": "ach_all_solari",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796528669,
       "name": "Sun Stealer",
       "description": "Open all Solari chests."
     },
     {
       "apiname": "ach_all_bloodechoes",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796529574,
       "name": "Bloody Memories",
       "description": "Discover all memories."
     },
@@ -128,8 +128,8 @@
     },
     {
       "apiname": "ach_oneshottwokills",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796527046,
       "name": "Two for One",
       "description": "Defeat two enemies with one shot."
     },
@@ -149,8 +149,8 @@
     },
     {
       "apiname": "ach_syringesatchelmax",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796529937,
       "name": "Phlebotomist",
       "description": "Fully upgrade the syringe satchel."
     },
@@ -163,43 +163,43 @@
     },
     {
       "apiname": "ach_fullyupgradedweapon",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796530119,
       "name": "Ironclad",
       "description": "Fully upgrade a weapon."
     },
     {
       "apiname": "ach_all_weaponsupgraded",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796530542,
       "name": "Warlord",
       "description": "Fully upgrade all weapons."
     },
     {
       "apiname": "ach_all_skills",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796530785,
       "name": "Sanguinomancer",
       "description": "Unlock all skills."
     },
     {
       "apiname": "ach_highestdifficulty",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796533133,
       "name": "Untouchable",
       "description": "Complete story mode on the highest difficulty."
     },
     {
       "apiname": "ach_cheapskate",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796547247,
       "name": "Piece of Cake",
       "description": "Complete story mode without purchasing anything in the shop."
     },
     {
       "apiname": "ach_speedrun",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796547247,
       "name": "Runs in the Blood",
       "description": "Complete story mode in under 3 hours."
     }

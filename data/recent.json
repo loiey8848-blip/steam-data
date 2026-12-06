@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-06T03:02:03.632770+00:00",
+  "updated_at_utc": "2026-12-06T12:57:27.043948+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 4456,
-      "playtime_forever": 4456,
+      "playtime_2weeks": 5063,
+      "playtime_forever": 5049,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 4456,
+      "playtime_windows_forever": 5049,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -58,6 +58,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1598780,
+      "name": "Silly Polly Beast",
+      "playtime_2weeks": 1120,
+      "playtime_forever": 1198,
+      "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
+      "playtime_windows_forever": 1198,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1298140,
       "name": "Fobia - St. Dinfna Hotel",
       "playtime_2weeks": 1033,
@@ -80,34 +91,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1598780,
-      "name": "Silly Polly Beast",
-      "playtime_2weeks": 892,
-      "playtime_forever": 970,
-      "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
-      "playtime_windows_forever": 970,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1790930,
       "name": "Crisol: Theater of Idols",
-      "playtime_2weeks": 661,
-      "playtime_forever": 661,
+      "playtime_2weeks": 966,
+      "playtime_forever": 966,
       "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
-      "playtime_windows_forever": 661,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1850570,
-      "name": "DEATH STRANDING DIRECTOR'S CUT",
-      "playtime_2weeks": 564,
-      "playtime_forever": 4604,
-      "img_icon_url": "dd1abd2566c95d1e89408570719657a663591f8f",
-      "playtime_windows_forever": 4604,
+      "playtime_windows_forever": 966,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
