@@ -3,9 +3,9 @@
   "appid": 1196590,
   "game": "Resident Evil Village",
   "total": 56,
-  "unlocked": 13,
-  "percent": 23.2,
-  "updated_at_utc": "2026-12-07T03:02:00.221963+00:00",
+  "unlocked": 19,
+  "percent": 33.9,
+  "updated_at_utc": "2026-12-07T14:44:48.105924+00:00",
   "achievements": [
     {
       "apiname": "1",
@@ -30,15 +30,15 @@
     },
     {
       "apiname": "4",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796648214,
       "name": "Got No Strings",
       "description": ""
     },
     {
       "apiname": "5",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796653200,
       "name": "Fish Out of Water",
       "description": ""
     },
@@ -121,8 +121,8 @@
     },
     {
       "apiname": "17",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796642269,
       "name": "Repairer",
       "description": "Combine a treasure into its complete form."
     },
@@ -156,8 +156,8 @@
     },
     {
       "apiname": "22",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796651097,
       "name": "When You Gotta Go...",
       "description": "Open the door to every outhouse in the village in a single playthrough."
     },
@@ -184,8 +184,8 @@
     },
     {
       "apiname": "26",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796643232,
       "name": "Trick Shot",
       "description": "Defeat an enemy from long range with the sniper rifle in the story."
     },
@@ -198,8 +198,8 @@
     },
     {
       "apiname": "28",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796654645,
       "name": "Medium Rare",
       "description": "Set fire to a Moroaică in the story."
     },

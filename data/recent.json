@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-07T03:03:36.757761+00:00",
+  "updated_at_utc": "2026-12-07T14:46:23.212624+00:00",
   "games": [
     {
       "appid": 4634570,
@@ -16,7 +16,7 @@
     {
       "appid": 3287520,
       "name": "NINJA GAIDEN 2 Black",
-      "playtime_2weeks": 4013,
+      "playtime_2weeks": 3461,
       "playtime_forever": 5169,
       "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
       "playtime_windows_forever": 5169,
@@ -113,6 +113,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1196590,
+      "name": "Resident Evil Village",
+      "playtime_2weeks": 385,
+      "playtime_forever": 493,
+      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
+      "playtime_windows_forever": 493,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1269640,
       "name": "Beacon Pines",
       "playtime_2weeks": 364,
@@ -135,23 +146,23 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2101960,
+      "name": "Cronos: The New Dawn",
+      "playtime_2weeks": 300,
+      "playtime_forever": 3484,
+      "img_icon_url": "d832ad543e3335f6b75acadedcb0dae460770da4",
+      "playtime_windows_forever": 3484,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 2738080,
       "name": "洞石火",
       "playtime_2weeks": 196,
       "playtime_forever": 196,
       "img_icon_url": "67fa722af555ba91ed1b8326c09837cbef0a50e3",
       "playtime_windows_forever": 196,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1196590,
-      "name": "Resident Evil Village",
-      "playtime_2weeks": 175,
-      "playtime_forever": 283,
-      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
-      "playtime_windows_forever": 283,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -234,17 +245,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 5292900,
-      "name": "WAKABOOM",
-      "playtime_2weeks": 65,
-      "playtime_forever": 269,
-      "img_icon_url": "48c34029308a14148f9fa003c2ad45a6d9d91659",
-      "playtime_windows_forever": 269,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 5245810,
       "name": "ForgeTax",
       "playtime_2weeks": 57,
@@ -276,17 +276,6 @@
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 119,
       "playtime_deck_forever": 119
-    },
-    {
-      "appid": 2101960,
-      "name": "Cronos: The New Dawn",
-      "playtime_2weeks": 30,
-      "playtime_forever": 3214,
-      "img_icon_url": "d832ad543e3335f6b75acadedcb0dae460770da4",
-      "playtime_windows_forever": 3214,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
     },
     {
       "appid": 1597580,
