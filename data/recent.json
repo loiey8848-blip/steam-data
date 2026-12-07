@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-06T21:41:33.200222+00:00",
+  "updated_at_utc": "2026-12-07T03:03:36.757761+00:00",
   "games": [
     {
       "appid": 4634570,
@@ -157,17 +157,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 5292900,
-      "name": "WAKABOOM",
-      "playtime_2weeks": 173,
-      "playtime_forever": 269,
-      "img_icon_url": "48c34029308a14148f9fa003c2ad45a6d9d91659",
-      "playtime_windows_forever": 269,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1182620,
       "name": "Impostor Factory",
       "playtime_2weeks": 170,
@@ -245,6 +234,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 5292900,
+      "name": "WAKABOOM",
+      "playtime_2weeks": 65,
+      "playtime_forever": 269,
+      "img_icon_url": "48c34029308a14148f9fa003c2ad45a6d9d91659",
+      "playtime_windows_forever": 269,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 5245810,
       "name": "ForgeTax",
       "playtime_2weeks": 57,
@@ -276,6 +276,17 @@
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 119,
       "playtime_deck_forever": 119
+    },
+    {
+      "appid": 2101960,
+      "name": "Cronos: The New Dawn",
+      "playtime_2weeks": 30,
+      "playtime_forever": 3214,
+      "img_icon_url": "d832ad543e3335f6b75acadedcb0dae460770da4",
+      "playtime_windows_forever": 3214,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
     },
     {
       "appid": 1597580,

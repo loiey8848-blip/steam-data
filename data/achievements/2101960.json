@@ -2,10 +2,10 @@
   "steamid": "76561198098784097",
   "appid": 2101960,
   "game": "Cronos: The New Dawn",
-  "total": 47,
-  "unlocked": 47,
-  "percent": 100.0,
-  "updated_at_utc": "2026-09-15T06:52:41.836752+00:00",
+  "total": 68,
+  "unlocked": 49,
+  "percent": 72.1,
+  "updated_at_utc": "2026-12-07T03:03:04.513823+00:00",
   "achievements": [
     {
       "apiname": "AFlickerOfHope",
@@ -335,6 +335,153 @@
       "unlocktime": 1767005352,
       "name": "The Pyromaniac",
       "description": "Burn Biomass with the Pyre."
+    },
+    {
+      "apiname": "ANewPath",
+      "achieved": 1,
+      "unlocktime": 1796611038,
+      "name": "A New Path",
+      "description": ""
+    },
+    {
+      "apiname": "OneMansTrash",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "One Man's Trash",
+      "description": ""
+    },
+    {
+      "apiname": "EyesOfTheVocation",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Eyes Of The Vocation",
+      "description": ""
+    },
+    {
+      "apiname": "Repurposed",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Repurposed",
+      "description": ""
+    },
+    {
+      "apiname": "ShakenConviction",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Shaken Conviction",
+      "description": ""
+    },
+    {
+      "apiname": "SecondWind",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Second Wind",
+      "description": ""
+    },
+    {
+      "apiname": "AgainstTheTide",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Against The Tide",
+      "description": ""
+    },
+    {
+      "apiname": "AnEndToFear",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "An End To Fear",
+      "description": ""
+    },
+    {
+      "apiname": "LazarusProtocol",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Lazarus Protocol",
+      "description": ""
+    },
+    {
+      "apiname": "FluffyFriends",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fluffy Friends",
+      "description": "Pet all of Pathfinder's lost cats."
+    },
+    {
+      "apiname": "LacrimaeRerum",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Lacrimae Rerum",
+      "description": "Find all relics of the Museum of Humanity."
+    },
+    {
+      "apiname": "ACodeInsteadOfASoul",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A Code Instead Of A Soul",
+      "description": "Find all of ND-0456's Travelogs."
+    },
+    {
+      "apiname": "WeAreTimeless",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "We Are Timeless",
+      "description": "Find all radio recordings."
+    },
+    {
+      "apiname": "UnlikelyAlliance",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Unlikely Alliance",
+      "description": ""
+    },
+    {
+      "apiname": "ThroughAndThrough",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Through And Through",
+      "description": "Kill 40 enemies using the Gladius IZ-4318."
+    },
+    {
+      "apiname": "PointBlank",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Point Blank",
+      "description": "Kill 20 enemies using the Hammer PROV-1618."
+    },
+    {
+      "apiname": "LineThemUp",
+      "achieved": 1,
+      "unlocktime": 1796611427,
+      "name": "Line Them Up",
+      "description": "Kill at least three enemies at once using Gladius IZ-4318's piercing bullets."
+    },
+    {
+      "apiname": "GameOfAppearances",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Game Of Appearances",
+      "description": "Kill 20 enemies distracted by the decoy."
+    },
+    {
+      "apiname": "AdvancedManeuvers",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Advanced Maneuvers",
+      "description": ""
+    },
+    {
+      "apiname": "IAmTheWarden",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "I Am The Warden",
+      "description": "Complete the Pathfinder's journey with difficulty set to Hard Mode."
+    },
+    {
+      "apiname": "ANewAwakening",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A New Awakening",
+      "description": "Complete the Pathfinder's journey with difficulty set to Normal Mode or higher."
     }
   ]
 }
