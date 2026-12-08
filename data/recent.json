@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-07T14:46:23.212624+00:00",
+  "updated_at_utc": "2026-12-08T04:52:26.931492+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 5245,
-      "playtime_forever": 5245,
+      "playtime_2weeks": 5257,
+      "playtime_forever": 5257,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 5245,
+      "playtime_windows_forever": 5257,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -16,7 +16,7 @@
     {
       "appid": 3287520,
       "name": "NINJA GAIDEN 2 Black",
-      "playtime_2weeks": 3461,
+      "playtime_2weeks": 2731,
       "playtime_forever": 5169,
       "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
       "playtime_windows_forever": 5169,
@@ -102,23 +102,23 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1196590,
+      "name": "Resident Evil Village",
+      "playtime_2weeks": 584,
+      "playtime_forever": 693,
+      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
+      "playtime_windows_forever": 693,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 562260,
       "name": "WAVESHAPER",
       "playtime_2weeks": 387,
       "playtime_forever": 387,
       "img_icon_url": "6b505f92f863977b2c1451a770e7b6f2a6308435",
       "playtime_windows_forever": 387,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1196590,
-      "name": "Resident Evil Village",
-      "playtime_2weeks": 385,
-      "playtime_forever": 493,
-      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
-      "playtime_windows_forever": 493,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -137,7 +137,7 @@
     {
       "appid": 2459550,
       "name": "Emberward",
-      "playtime_2weeks": 329,
+      "playtime_2weeks": 321,
       "playtime_forever": 799,
       "img_icon_url": "506b6d41af26db80cd496b376fdaecb03938dd02",
       "playtime_windows_forever": 799,
@@ -245,17 +245,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 5245810,
-      "name": "ForgeTax",
-      "playtime_2weeks": 57,
-      "playtime_forever": 227,
-      "img_icon_url": "8edbef069546b7373be2cca376490fc3fae9ed17",
-      "playtime_windows_forever": 227,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 2069250,
       "name": "High On Life 2",
       "playtime_2weeks": 49,
@@ -265,17 +254,6 @@
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1091500,
-      "name": "Cyberpunk 2077",
-      "playtime_2weeks": 39,
-      "playtime_forever": 3134,
-      "img_icon_url": "6897c3848f3e0350d512f59d5bae174a1e3739f9",
-      "playtime_windows_forever": 3015,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 119,
-      "playtime_deck_forever": 119
     },
     {
       "appid": 1597580,
@@ -298,6 +276,17 @@
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1091500,
+      "name": "Cyberpunk 2077",
+      "playtime_2weeks": 18,
+      "playtime_forever": 3134,
+      "img_icon_url": "6897c3848f3e0350d512f59d5bae174a1e3739f9",
+      "playtime_windows_forever": 3015,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 119,
+      "playtime_deck_forever": 119
     },
     {
       "appid": 1150440,
@@ -339,17 +328,6 @@
       "playtime_forever": 7,
       "img_icon_url": "878bee5c8a13bf94a11eab4742c02e7f95175d0f",
       "playtime_windows_forever": 7,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3321460,
-      "name": "Crimson Desert Enhanced",
-      "playtime_2weeks": 4,
-      "playtime_forever": 11008,
-      "img_icon_url": "f260267377759a5fea6b651817c9a413c6b562b0",
-      "playtime_windows_forever": 11008,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

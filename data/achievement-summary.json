@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-07T14:46:23.212624+00:00",
+  "updated_at_utc": "2026-12-08T04:52:26.931492+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -3333,7 +3333,7 @@
       "playtime_hours": 183.5,
       "last_played_unix": 1795492564,
       "last_played_utc": "2026-11-24T03:56:04+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 16,
       "achievements_total": 41,
       "achievement_percent": 39.0
@@ -6417,7 +6417,7 @@
       "playtime_hours": 3.8,
       "last_played_unix": 1795487460,
       "last_played_utc": "2026-11-24T02:31:00+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 21,
       "achievements_total": 21,
       "achievement_percent": 100.0
@@ -16515,6 +16515,18 @@
       "achievement_percent": 1.1
     },
     {
+      "appid": 3749760,
+      "name": "Sushi On Wheels",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false,
+      "achievements_unlocked": null,
+      "achievements_total": null,
+      "achievement_percent": null
+    },
+    {
       "appid": 3528450,
       "name": "Sweet Home",
       "playtime_minutes": 0,
@@ -20273,10 +20285,10 @@
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_minutes": 5245,
-      "playtime_hours": 87.4,
-      "last_played_unix": 1796575570,
-      "last_played_utc": "2026-12-06T16:46:10+00:00",
+      "playtime_minutes": 5257,
+      "playtime_hours": 87.6,
+      "last_played_unix": 1796660878,
+      "last_played_utc": "2026-12-07T16:27:58+00:00",
       "recent": true,
       "achievements_unlocked": 164,
       "achievements_total": 164,
