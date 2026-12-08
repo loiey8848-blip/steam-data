@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-08T04:52:26.931492+00:00",
+  "updated_at_utc": "2026-12-08T17:46:14.096968+00:00",
   "games": [
     {
       "appid": 4634570,
@@ -9,17 +9,6 @@
       "playtime_forever": 5257,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 5257,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3287520,
-      "name": "NINJA GAIDEN 2 Black",
-      "playtime_2weeks": 2731,
-      "playtime_forever": 5169,
-      "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
-      "playtime_windows_forever": 5169,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -36,12 +25,34 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 3287520,
+      "name": "NINJA GAIDEN 2 Black",
+      "playtime_2weeks": 2311,
+      "playtime_forever": 5169,
+      "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
+      "playtime_windows_forever": 5169,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 2510710,
       "name": "Kunitsu-Gami: Path of the Goddess",
       "playtime_2weeks": 1476,
       "playtime_forever": 1916,
       "img_icon_url": "eed34c4514638511aac4fae06d34db86cbf81b55",
       "playtime_windows_forever": 1916,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1196590,
+      "name": "Resident Evil Village",
+      "playtime_2weeks": 1306,
+      "playtime_forever": 1415,
+      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
+      "playtime_windows_forever": 1415,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -97,17 +108,6 @@
       "playtime_forever": 966,
       "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
       "playtime_windows_forever": 966,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1196590,
-      "name": "Resident Evil Village",
-      "playtime_2weeks": 584,
-      "playtime_forever": 693,
-      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
-      "playtime_windows_forever": 693,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -371,17 +371,6 @@
       "playtime_2weeks": 1,
       "playtime_forever": 1,
       "img_icon_url": "fcdbd4771560e804059087557dba71266357d027",
-      "playtime_windows_forever": 1,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3326230,
-      "name": "Hozy",
-      "playtime_2weeks": 1,
-      "playtime_forever": 1,
-      "img_icon_url": "0a589003807db78755d6898f13eae077d5cef1ca",
       "playtime_windows_forever": 1,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
