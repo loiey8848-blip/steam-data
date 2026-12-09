@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-09T03:19:49.112692+00:00",
+  "updated_at_utc": "2026-12-09T17:42:54.926144+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -865,6 +865,18 @@
       "achievements_unlocked": 6,
       "achievements_total": 30,
       "achievement_percent": 20.0
+    },
+    {
+      "appid": 5319020,
+      "name": "Art Shop: Tidy Up!",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false,
+      "achievements_unlocked": null,
+      "achievements_total": null,
+      "achievement_percent": null
     },
     {
       "appid": 1341820,
@@ -3881,14 +3893,14 @@
     {
       "appid": 1693980,
       "name": "Dead Space",
-      "playtime_minutes": 488,
-      "playtime_hours": 8.1,
-      "last_played_unix": 1747887393,
-      "last_played_utc": "2025-05-22T04:16:33+00:00",
-      "recent": false,
-      "achievements_unlocked": 19,
+      "playtime_minutes": 867,
+      "playtime_hours": 14.4,
+      "last_played_unix": 1796837809,
+      "last_played_utc": "2026-12-09T17:36:49+00:00",
+      "recent": true,
+      "achievements_unlocked": 37,
       "achievements_total": 47,
-      "achievement_percent": 40.4
+      "achievement_percent": 78.7
     },
     {
       "appid": 47780,
@@ -5189,10 +5201,10 @@
     {
       "appid": 2459550,
       "name": "Emberward",
-      "playtime_minutes": 799,
-      "playtime_hours": 13.3,
-      "last_played_unix": 1795750722,
-      "last_played_utc": "2026-11-27T03:38:42+00:00",
+      "playtime_minutes": 808,
+      "playtime_hours": 13.5,
+      "last_played_unix": 1796834348,
+      "last_played_utc": "2026-12-09T16:39:08+00:00",
       "recent": true,
       "achievements_unlocked": 46,
       "achievements_total": 100,
@@ -20465,14 +20477,14 @@
     {
       "appid": 4209920,
       "name": "World Apart",
-      "playtime_minutes": 65,
-      "playtime_hours": 1.1,
-      "last_played_unix": 1796297099,
-      "last_played_utc": "2026-12-03T11:24:59+00:00",
+      "playtime_minutes": 113,
+      "playtime_hours": 1.9,
+      "last_played_unix": 1796833383,
+      "last_played_utc": "2026-12-09T16:23:03+00:00",
       "recent": true,
-      "achievements_unlocked": 4,
+      "achievements_unlocked": 9,
       "achievements_total": 96,
-      "achievement_percent": 4.2
+      "achievement_percent": 9.4
     },
     {
       "appid": 2019360,
@@ -20692,7 +20704,7 @@
     },
     {
       "appid": 846870,
-      "name": "Yooka-Laylee and the Impossible Lair",
+      "name": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -20997,6 +21009,18 @@
       "playtime_hours": 2.6,
       "last_played_unix": 1647191845,
       "last_played_utc": "2022-03-13T17:17:25+00:00",
+      "recent": false,
+      "achievements_unlocked": null,
+      "achievements_total": null,
+      "achievement_percent": null
+    },
+    {
+      "appid": 5135870,
+      "name": "胡来！文字麻将",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
       "recent": false,
       "achievements_unlocked": null,
       "achievements_total": null,

@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-09T03:19:49.112692+00:00",
+  "updated_at_utc": "2026-12-09T17:42:54.926144+00:00",
   "games": [
     {
       "appid": 4634570,
@@ -25,23 +25,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3287520,
-      "name": "NINJA GAIDEN 2 Black",
-      "playtime_2weeks": 2271,
-      "playtime_forever": 5169,
-      "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
-      "playtime_windows_forever": 5169,
+      "appid": 1196590,
+      "name": "Resident Evil Village",
+      "playtime_2weeks": 2126,
+      "playtime_forever": 2235,
+      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
+      "playtime_windows_forever": 2235,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1196590,
-      "name": "Resident Evil Village",
-      "playtime_2weeks": 1876,
-      "playtime_forever": 1985,
-      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
-      "playtime_windows_forever": 1985,
+      "appid": 3287520,
+      "name": "NINJA GAIDEN 2 Black",
+      "playtime_2weeks": 1515,
+      "playtime_forever": 5169,
+      "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
+      "playtime_windows_forever": 5169,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -124,6 +124,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1693980,
+      "name": "Dead Space",
+      "playtime_2weeks": 379,
+      "playtime_forever": 867,
+      "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
+      "playtime_windows_forever": 867,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1269640,
       "name": "Beacon Pines",
       "playtime_2weeks": 364,
@@ -148,10 +159,10 @@
     {
       "appid": 2459550,
       "name": "Emberward",
-      "playtime_2weeks": 264,
-      "playtime_forever": 799,
+      "playtime_2weeks": 213,
+      "playtime_forever": 808,
       "img_icon_url": "506b6d41af26db80cd496b376fdaecb03938dd02",
-      "playtime_windows_forever": 799,
+      "playtime_windows_forever": 808,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -201,6 +212,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 4209920,
+      "name": "不问凡尘",
+      "playtime_2weeks": 113,
+      "playtime_forever": 113,
+      "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
+      "playtime_windows_forever": 113,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 907470,
       "name": "Iris.Fall",
       "playtime_2weeks": 95,
@@ -234,17 +256,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4209920,
-      "name": "不问凡尘",
-      "playtime_2weeks": 65,
-      "playtime_forever": 65,
-      "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
-      "playtime_windows_forever": 65,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 2069250,
       "name": "High On Life 2",
       "playtime_2weeks": 49,
@@ -256,23 +267,23 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1629520,
+      "name": "A Little to the Left",
+      "playtime_2weeks": 36,
+      "playtime_forever": 152,
+      "img_icon_url": "e783c2eadbfd7887a3c75a9f5e8ae60ef7296b90",
+      "playtime_windows_forever": 152,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1597580,
       "name": "Clid the Snail",
       "playtime_2weeks": 25,
       "playtime_forever": 25,
       "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
       "playtime_windows_forever": 25,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1629520,
-      "name": "A Little to the Left",
-      "playtime_2weeks": 21,
-      "playtime_forever": 137,
-      "img_icon_url": "e783c2eadbfd7887a3c75a9f5e8ae60ef7296b90",
-      "playtime_windows_forever": 137,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

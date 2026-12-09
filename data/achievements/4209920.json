@@ -3,9 +3,9 @@
   "appid": 4209920,
   "game": "不问凡尘",
   "total": 96,
-  "unlocked": 4,
-  "percent": 4.2,
-  "updated_at_utc": "2026-12-09T03:19:47.841400+00:00",
+  "unlocked": 9,
+  "percent": 9.4,
+  "updated_at_utc": "2026-12-09T17:42:53.769400+00:00",
   "achievements": [
     {
       "apiname": "ACH020",
@@ -268,8 +268,8 @@
     },
     {
       "apiname": "ACH041",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796831370,
       "name": "丹火初燃",
       "description": "成功炼制第一颗丹药。"
     },
@@ -443,15 +443,15 @@
     },
     {
       "apiname": "ACH079",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796832207,
       "name": "妙手空空",
       "description": "成功偷窃一件物品且未被发现。"
     },
     {
       "apiname": "ACH080",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796832587,
       "name": "顺手牵羊",
       "description": "累计偷窃成功5次。"
     },
@@ -471,8 +471,8 @@
     },
     {
       "apiname": "ACH084",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796832446,
       "name": "受人之托",
       "description": "完成1次城市委托。"
     },
@@ -520,8 +520,8 @@
     },
     {
       "apiname": "ACH094",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796831771,
       "name": "初露头角",
       "description": "至少1个城镇的声望达到100。"
     },
