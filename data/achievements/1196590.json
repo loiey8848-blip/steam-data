@@ -3,9 +3,9 @@
   "appid": 1196590,
   "game": "Resident Evil Village",
   "total": 56,
-  "unlocked": 45,
-  "percent": 80.4,
-  "updated_at_utc": "2026-12-08T17:44:43.175836+00:00",
+  "unlocked": 51,
+  "percent": 91.1,
+  "updated_at_utc": "2026-12-09T03:18:16.634776+00:00",
   "achievements": [
     {
       "apiname": "1",
@@ -275,15 +275,15 @@
     },
     {
       "apiname": "39",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796752682,
       "name": "Tinkerer",
       "description": "Create every type of item available in the Crafting menu."
     },
     {
       "apiname": "40",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796752320,
       "name": "Artisan",
       "description": "Collect every crafting recipe."
     },
@@ -324,15 +324,15 @@
     },
     {
       "apiname": "46",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796753885,
       "name": "Combo King",
       "description": "Get a combo of at least 30 during The Mercenaries."
     },
     {
       "apiname": "47",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796785154,
       "name": "Legendary Cowboy",
       "description": "Achieve at least an S Rank on all stages in The Mercenaries."
     },
@@ -387,15 +387,15 @@
     },
     {
       "apiname": "55",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796755207,
       "name": "Village of Blood",
       "description": "Complete the Bloody Village in Additional Orders."
     },
     {
       "apiname": "56",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796757250,
       "name": "River of Blood",
       "description": "Complete the Bloody River in Additional Orders."
     }

@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-08T17:46:14.096968+00:00",
+  "updated_at_utc": "2026-12-09T03:19:49.112692+00:00",
   "games": [
     {
       "appid": 4634570,
@@ -27,10 +27,21 @@
     {
       "appid": 3287520,
       "name": "NINJA GAIDEN 2 Black",
-      "playtime_2weeks": 2311,
+      "playtime_2weeks": 2271,
       "playtime_forever": 5169,
       "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
       "playtime_windows_forever": 5169,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1196590,
+      "name": "Resident Evil Village",
+      "playtime_2weeks": 1876,
+      "playtime_forever": 1985,
+      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
+      "playtime_windows_forever": 1985,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -42,17 +53,6 @@
       "playtime_forever": 1916,
       "img_icon_url": "eed34c4514638511aac4fae06d34db86cbf81b55",
       "playtime_windows_forever": 1916,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1196590,
-      "name": "Resident Evil Village",
-      "playtime_2weeks": 1306,
-      "playtime_forever": 1415,
-      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
-      "playtime_windows_forever": 1415,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -135,23 +135,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2459550,
-      "name": "Emberward",
-      "playtime_2weeks": 321,
-      "playtime_forever": 799,
-      "img_icon_url": "506b6d41af26db80cd496b376fdaecb03938dd02",
-      "playtime_windows_forever": 799,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 2101960,
       "name": "Cronos: The New Dawn",
       "playtime_2weeks": 300,
       "playtime_forever": 3484,
       "img_icon_url": "d832ad543e3335f6b75acadedcb0dae460770da4",
       "playtime_windows_forever": 3484,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2459550,
+      "name": "Emberward",
+      "playtime_2weeks": 264,
+      "playtime_forever": 799,
+      "img_icon_url": "506b6d41af26db80cd496b376fdaecb03938dd02",
+      "playtime_windows_forever": 799,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -276,17 +276,6 @@
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1091500,
-      "name": "Cyberpunk 2077",
-      "playtime_2weeks": 18,
-      "playtime_forever": 3134,
-      "img_icon_url": "6897c3848f3e0350d512f59d5bae174a1e3739f9",
-      "playtime_windows_forever": 3015,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 119,
-      "playtime_deck_forever": 119
     },
     {
       "appid": 1150440,
