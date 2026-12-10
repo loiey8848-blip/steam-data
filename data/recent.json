@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-09T17:42:54.926144+00:00",
+  "updated_at_utc": "2026-12-10T07:25:25.590056+00:00",
   "games": [
     {
       "appid": 4634570,
@@ -31,17 +31,6 @@
       "playtime_forever": 2235,
       "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
       "playtime_windows_forever": 2235,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3287520,
-      "name": "NINJA GAIDEN 2 Black",
-      "playtime_2weeks": 1515,
-      "playtime_forever": 5169,
-      "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
-      "playtime_windows_forever": 5169,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -80,6 +69,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1693980,
+      "name": "Dead Space",
+      "playtime_2weeks": 1064,
+      "playtime_forever": 1553,
+      "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
+      "playtime_windows_forever": 1553,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1298140,
       "name": "Fobia - St. Dinfna Hotel",
       "playtime_2weeks": 1033,
@@ -113,23 +113,23 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 3287520,
+      "name": "NINJA GAIDEN 2 Black",
+      "playtime_2weeks": 760,
+      "playtime_forever": 5169,
+      "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
+      "playtime_windows_forever": 5169,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 562260,
       "name": "WAVESHAPER",
       "playtime_2weeks": 387,
       "playtime_forever": 387,
       "img_icon_url": "6b505f92f863977b2c1451a770e7b6f2a6308435",
       "playtime_windows_forever": 387,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1693980,
-      "name": "Dead Space",
-      "playtime_2weeks": 379,
-      "playtime_forever": 867,
-      "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
-      "playtime_windows_forever": 867,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -157,12 +157,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2459550,
-      "name": "Emberward",
-      "playtime_2weeks": 213,
-      "playtime_forever": 808,
-      "img_icon_url": "506b6d41af26db80cd496b376fdaecb03938dd02",
-      "playtime_windows_forever": 808,
+      "appid": 4209920,
+      "name": "不问凡尘",
+      "playtime_2weeks": 222,
+      "playtime_forever": 222,
+      "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
+      "playtime_windows_forever": 222,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -174,6 +174,17 @@
       "playtime_forever": 196,
       "img_icon_url": "67fa722af555ba91ed1b8326c09837cbef0a50e3",
       "playtime_windows_forever": 196,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2459550,
+      "name": "Emberward",
+      "playtime_2weeks": 172,
+      "playtime_forever": 808,
+      "img_icon_url": "506b6d41af26db80cd496b376fdaecb03938dd02",
+      "playtime_windows_forever": 808,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -207,17 +218,6 @@
       "playtime_forever": 993,
       "img_icon_url": "d8965270411d5b980d6857d0017f84340589d4a3",
       "playtime_windows_forever": 993,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 4209920,
-      "name": "不问凡尘",
-      "playtime_2weeks": 113,
-      "playtime_forever": 113,
-      "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
-      "playtime_windows_forever": 113,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

@@ -3,9 +3,9 @@
   "appid": 1693980,
   "game": "Dead Space",
   "total": 47,
-  "unlocked": 37,
-  "percent": 78.7,
-  "updated_at_utc": "2026-12-09T17:42:10.153381+00:00",
+  "unlocked": 45,
+  "percent": 95.7,
+  "updated_at_utc": "2026-12-10T07:24:43.036107+00:00",
   "achievements": [
     {
       "apiname": "ach01",
@@ -121,8 +121,8 @@
     },
     {
       "apiname": "ach17",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796868562,
       "name": "Trusted Contractor",
       "description": "Complete New Game Plus on any difficulty mode."
     },
@@ -135,8 +135,8 @@
     },
     {
       "apiname": "ach19",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796861958,
       "name": "Built To Order",
       "description": "Install every weapon upgrade."
     },
@@ -163,15 +163,15 @@
     },
     {
       "apiname": "ach23",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796840708,
       "name": "Pusher",
       "description": "Kill 30 enemies with the Force Gun."
     },
     {
       "apiname": "ach24",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796845870,
       "name": "Eviscerator",
       "description": "Kill 30 enemies with the Line Gun."
     },
@@ -212,8 +212,8 @@
     },
     {
       "apiname": "ach30",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796857456,
       "name": "Merchant",
       "description": "Collect all Schematics."
     },
@@ -261,15 +261,15 @@
     },
     {
       "apiname": "ach37",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796865261,
       "name": "Maxed Out",
       "description": "Fully upgrade all weapons and equipment."
     },
     {
       "apiname": "ach38",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796854333,
       "name": "Front Toward Enemy",
       "description": ""
     },
@@ -331,8 +331,8 @@
     },
     {
       "apiname": "ach47",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796868562,
       "name": "Reunion",
       "description": ""
     }

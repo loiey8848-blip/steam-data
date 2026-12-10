@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-09T17:42:54.926144+00:00",
+  "updated_at_utc": "2026-12-10T07:25:25.590056+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -3893,14 +3893,14 @@
     {
       "appid": 1693980,
       "name": "Dead Space",
-      "playtime_minutes": 867,
-      "playtime_hours": 14.4,
-      "last_played_unix": 1796837809,
-      "last_played_utc": "2026-12-09T17:36:49+00:00",
+      "playtime_minutes": 1553,
+      "playtime_hours": 25.9,
+      "last_played_unix": 1796887021,
+      "last_played_utc": "2026-12-10T07:17:01+00:00",
       "recent": true,
-      "achievements_unlocked": 37,
+      "achievements_unlocked": 45,
       "achievements_total": 47,
-      "achievement_percent": 78.7
+      "achievement_percent": 95.7
     },
     {
       "appid": 47780,
@@ -4959,6 +4959,18 @@
       "achievement_percent": null
     },
     {
+      "appid": 4150720,
+      "name": "Drunken Goddess Reflux",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false,
+      "achievements_unlocked": null,
+      "achievements_total": null,
+      "achievement_percent": null
+    },
+    {
       "appid": 2714620,
       "name": "Duck Detective: The Ghost of Glamping",
       "playtime_minutes": 93,
@@ -5045,6 +5057,18 @@
     {
       "appid": 239140,
       "name": "Dying Light",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false,
+      "achievements_unlocked": null,
+      "achievements_total": null,
+      "achievement_percent": null
+    },
+    {
+      "appid": 534380,
+      "name": "Dying Light 2: Reloaded Edition",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -11259,6 +11283,18 @@
       "achievement_percent": 0.0
     },
     {
+      "appid": 3284200,
+      "name": "Muri: Wildwoods",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false,
+      "achievements_unlocked": null,
+      "achievements_total": null,
+      "achievement_percent": null
+    },
+    {
       "appid": 774171,
       "name": "Muse Dash",
       "playtime_minutes": 1193,
@@ -16558,9 +16594,9 @@
       "last_played_unix": 1795742069,
       "last_played_utc": "2026-11-27T01:14:29+00:00",
       "recent": true,
-      "achievements_unlocked": 27,
+      "achievements_unlocked": 31,
       "achievements_total": 54,
-      "achievement_percent": 50.0
+      "achievement_percent": 57.4
     },
     {
       "appid": 1865960,
@@ -20477,14 +20513,14 @@
     {
       "appid": 4209920,
       "name": "World Apart",
-      "playtime_minutes": 113,
-      "playtime_hours": 1.9,
-      "last_played_unix": 1796833383,
-      "last_played_utc": "2026-12-09T16:23:03+00:00",
+      "playtime_minutes": 222,
+      "playtime_hours": 3.7,
+      "last_played_unix": 1796875920,
+      "last_played_utc": "2026-12-10T04:12:00+00:00",
       "recent": true,
-      "achievements_unlocked": 9,
+      "achievements_unlocked": 24,
       "achievements_total": 96,
-      "achievement_percent": 9.4
+      "achievement_percent": 25.0
     },
     {
       "appid": 2019360,

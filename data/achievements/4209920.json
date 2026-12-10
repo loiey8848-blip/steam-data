@@ -3,9 +3,9 @@
   "appid": 4209920,
   "game": "不问凡尘",
   "total": 96,
-  "unlocked": 9,
-  "percent": 9.4,
-  "updated_at_utc": "2026-12-09T17:42:53.769400+00:00",
+  "unlocked": 24,
+  "percent": 25.0,
+  "updated_at_utc": "2026-12-10T07:25:24.835817+00:00",
   "achievements": [
     {
       "apiname": "ACH020",
@@ -16,8 +16,8 @@
     },
     {
       "apiname": "ACH022",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796872753,
       "name": "腰缠万贯",
       "description": "同时持有10000灵石"
     },
@@ -58,15 +58,15 @@
     },
     {
       "apiname": "ACH011",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796871479,
       "name": "家贼难防",
       "description": "从自己的道侣身上偷窃成功，且未被发现。"
     },
     {
       "apiname": "ACH013",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796874650,
       "name": "筑基有成",
       "description": "突破至筑基境。"
     },
@@ -100,15 +100,15 @@
     },
     {
       "apiname": "ACH002",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796869622,
       "name": "五影入世",
       "description": "同时有5名NPC使用了化身。"
     },
     {
       "apiname": "ACH003",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796871978,
       "name": "十方化身",
       "description": "同时有10名NPC使用了化身。"
     },
@@ -177,8 +177,8 @@
     },
     {
       "apiname": "ACH028",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796871125,
       "name": "三五知己",
       "description": "同时拥有5名NPC好友。"
     },
@@ -198,22 +198,22 @@
     },
     {
       "apiname": "ACH031",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796870828,
       "name": "比翼同心",
       "description": "与1名NPC结为道侣。"
     },
     {
       "apiname": "ACH032",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796871671,
       "name": "此心甚广",
       "description": "同时拥有3名道侣。"
     },
     {
       "apiname": "ACH033",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796872710,
       "name": "情满仙途",
       "description": "同时拥有5名道侣。"
     },
@@ -226,8 +226,8 @@
     },
     {
       "apiname": "ACH035",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796870122,
       "name": "拜入仙门",
       "description": "加入任意宗门，成为外门弟子。"
     },
@@ -275,8 +275,8 @@
     },
     {
       "apiname": "ACH044",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796871244,
       "name": "百炼成器",
       "description": "成功炼制第一件法宝。"
     },
@@ -324,8 +324,8 @@
     },
     {
       "apiname": "ACH055",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796874586,
       "name": "群英之首",
       "description": "夺得群英会冠军。"
     },
@@ -492,8 +492,8 @@
     },
     {
       "apiname": "ACH088",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796870122,
       "name": "初得赏识",
       "description": "至少1个宗门的声望达到100。"
     },
@@ -597,8 +597,8 @@
     },
     {
       "apiname": "ACH112",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796874650,
       "name": "同道筑基",
       "description": "\t1名同道修士达到筑基期。"
     },
@@ -639,8 +639,8 @@
     },
     {
       "apiname": "ACH118",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796870908,
       "name": "仙途有伴",
       "description": "首次与1名修士结为同道。"
     },
