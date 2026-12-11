@@ -1,0 +1,242 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 820540,
+  "game": "Bloodroots",
+  "total": 33,
+  "unlocked": 17,
+  "percent": 51.5,
+  "updated_at_utc": "2026-12-11T17:42:52.031555+00:00",
+  "achievements": [
+    {
+      "apiname": "PerfectVariety",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Spice of Life",
+      "description": "Kill every enemy in a level with a different weapon"
+    },
+    {
+      "apiname": "PerfectCombo",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "C-C-Combo Maker!",
+      "description": "Finish any level in one continuous Combo"
+    },
+    {
+      "apiname": "PerfectMobility",
+      "achieved": 1,
+      "unlocktime": 1796993744,
+      "name": "Hold Me Closer, Bullet Dancer",
+      "description": "Get a perfect score for Mobility in any level"
+    },
+    {
+      "apiname": "PerfectTiming",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Politeness of Kings",
+      "description": "Get Perfect Timing on half the kills of a level"
+    },
+    {
+      "apiname": "EnemiesSetAflame",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "An Ode to Flint",
+      "description": "Set 500 enemies on fire"
+    },
+    {
+      "apiname": "KilledByLastEnemy",
+      "achieved": 1,
+      "unlocktime": 1796992716,
+      "name": "One Room From Retirement",
+      "description": "Die at the hands of the last enemy in an area"
+    },
+    {
+      "apiname": "TotalHatsUnlocked",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Haberdash-em-up",
+      "description": "Unlock all hats"
+    },
+    {
+      "apiname": "CollectiblesFound",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "An American Black Wolf in Tarrytown",
+      "description": "Find all hidden wolves"
+    },
+    {
+      "apiname": "LevelOnlyPunches",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Showoff",
+      "description": "Don't use any weapons for a whole level"
+    },
+    {
+      "apiname": "MonumentValleySpeedrun",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Meep Meep",
+      "description": "Finish any level in Act 2 in under 3.5 minutes"
+    },
+    {
+      "apiname": "DeathsInLevel",
+      "achieved": 1,
+      "unlocktime": 1797000545,
+      "name": "\"There Are Other Worlds Than These\"",
+      "description": "Die 100 times in a level"
+    },
+    {
+      "apiname": "DeathsInRoom",
+      "achieved": 1,
+      "unlocktime": 1797000002,
+      "name": "\"Ned Ryerson!\"",
+      "description": "Die 50 times in a single room"
+    },
+    {
+      "apiname": "FISH_KillCount",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "\"Permission to Come Aboard?\"",
+      "description": "Kill 100 enemies with a fish"
+    },
+    {
+      "apiname": "LastEnemyHidden",
+      "achieved": 1,
+      "unlocktime": 1796993262,
+      "name": "Marco Polo",
+      "description": "Search for the last enemy of an area"
+    },
+    {
+      "apiname": "CARROT_KillCount",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Took a Wrong Turn at Albuquerque",
+      "description": "Kill 100 enemies with a carrot"
+    },
+    {
+      "apiname": "HATCHET_1",
+      "achieved": 1,
+      "unlocktime": 1796995910,
+      "name": "\"I will chop your heads off!\"",
+      "description": "Kill 25 enemies with an Hatchet"
+    },
+    {
+      "apiname": "HATCHET_2",
+      "achieved": 1,
+      "unlocktime": 1796998977,
+      "name": "\"The Honeymoon Was Killer\"",
+      "description": "Kill 50 enemies with an Hatchet"
+    },
+    {
+      "apiname": "HATCHET_3",
+      "achieved": 1,
+      "unlocktime": 1797005541,
+      "name": "\"12:15 (Earthly Time) on Next Tuesday Night\"",
+      "description": "Kill 100 enemies with an Hatchet"
+    },
+    {
+      "apiname": "World0Completed",
+      "achieved": 1,
+      "unlocktime": 1797001575,
+      "name": "Brought Home the Bacon",
+      "description": "Complete Act 1"
+    },
+    {
+      "apiname": "World1Completed",
+      "achieved": 1,
+      "unlocktime": 1797009931,
+      "name": "Bison bison Bison bison bison bison Bison bison.",
+      "description": "Complete Act 2"
+    },
+    {
+      "apiname": "World2Completed",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Something to Crow About",
+      "description": "Complete Act 3"
+    },
+    {
+      "apiname": "GameCompleted",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "\"Dark and Silent and Complete.\"",
+      "description": "Complete Game"
+    },
+    {
+      "apiname": "PerfectScore",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Honorary Blood Beast",
+      "description": "Get a score greater than 1,000,000"
+    },
+    {
+      "apiname": "HatUnlocked_1_Achieved",
+      "achieved": 1,
+      "unlocktime": 1796994947,
+      "name": "King of the forest",
+      "description": "Unlock the Bear Hat"
+    },
+    {
+      "apiname": "HatUnlocked_2_Achieved",
+      "achieved": 1,
+      "unlocktime": 1796997532,
+      "name": "Keeper of the deep",
+      "description": "Unlock the Fish Hat"
+    },
+    {
+      "apiname": "HatUnlocked_3_Achieved",
+      "achieved": 1,
+      "unlocktime": 1797001575,
+      "name": "Foul creature of excess",
+      "description": "Unlock the Boar Hat"
+    },
+    {
+      "apiname": "HatUnlocked_4_Achieved",
+      "achieved": 1,
+      "unlocktime": 1797004218,
+      "name": "Spry scout of the underbrush",
+      "description": "Unlock the Deer Hat"
+    },
+    {
+      "apiname": "HatUnlocked_5_Achieved",
+      "achieved": 1,
+      "unlocktime": 1797007703,
+      "name": "Gentle giant",
+      "description": "Unlock the Dog Hat"
+    },
+    {
+      "apiname": "HatUnlocked_6_Achieved",
+      "achieved": 1,
+      "unlocktime": 1797009931,
+      "name": "Underappreciated ungulate",
+      "description": "Unlock the Bison Hat"
+    },
+    {
+      "apiname": "HatUnlocked_7_Achieved",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Courier of the woods",
+      "description": "Unlock the Rabbit Hat"
+    },
+    {
+      "apiname": "HatUnlocked_8_Achieved",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Protector of ponds",
+      "description": "Unlock the Frog Hat"
+    },
+    {
+      "apiname": "HatUnlocked_9_Achieved",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Cleverest bird in the sky",
+      "description": "Unlock the Crow Hat"
+    },
+    {
+      "apiname": "FirstCollectibleFound",
+      "achieved": 1,
+      "unlocktime": 1796993019,
+      "name": "His Darkest and Most Precious Secrets",
+      "description": "Find your first wolf"
+    }
+  ]
+}

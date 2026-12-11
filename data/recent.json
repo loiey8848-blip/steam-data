@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-11T01:11:39.274839+00:00",
+  "updated_at_utc": "2026-12-11T17:44:48.427928+00:00",
   "games": [
     {
       "appid": 4634570,
@@ -91,17 +91,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3681010,
-      "name": "Nioh 3",
-      "playtime_2weeks": 995,
-      "playtime_forever": 5581,
-      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
-      "playtime_windows_forever": 5581,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1790930,
       "name": "Crisol: Theater of Idols",
       "playtime_2weeks": 966,
@@ -113,9 +102,31 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 3681010,
+      "name": "Nioh 3",
+      "playtime_2weeks": 741,
+      "playtime_forever": 5581,
+      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
+      "playtime_windows_forever": 5581,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 525360,
+      "name": "Shio",
+      "playtime_2weeks": 724,
+      "playtime_forever": 724,
+      "img_icon_url": "4ca53edcfde503f7afe6b43465ea2e5168ca2bd4",
+      "playtime_windows_forever": 724,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3287520,
       "name": "NINJA GAIDEN 2 Black",
-      "playtime_2weeks": 589,
+      "playtime_2weeks": 426,
       "playtime_forever": 5169,
       "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
       "playtime_windows_forever": 5169,
@@ -152,6 +163,17 @@
       "playtime_forever": 3484,
       "img_icon_url": "d832ad543e3335f6b75acadedcb0dae460770da4",
       "playtime_windows_forever": 3484,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 820540,
+      "name": "Bloodroots",
+      "playtime_2weeks": 293,
+      "playtime_forever": 293,
+      "img_icon_url": "d6867265d54cfb12c45e5e4a089a64f6d82901b3",
+      "playtime_windows_forever": 293,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -234,17 +256,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 525360,
-      "name": "Shio",
-      "playtime_2weeks": 120,
-      "playtime_forever": 120,
-      "img_icon_url": "4ca53edcfde503f7afe6b43465ea2e5168ca2bd4",
-      "playtime_windows_forever": 120,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 907470,
       "name": "Iris.Fall",
       "playtime_2weeks": 95,
@@ -273,17 +284,6 @@
       "playtime_forever": 79,
       "img_icon_url": "53a324b2edd5bccb96e8e9e6066dad6820e1e809",
       "playtime_windows_forever": 79,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2459550,
-      "name": "Emberward",
-      "playtime_2weeks": 73,
-      "playtime_forever": 808,
-      "img_icon_url": "506b6d41af26db80cd496b376fdaecb03938dd02",
-      "playtime_windows_forever": 808,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -333,6 +333,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 4253570,
+      "name": "Reshine",
+      "playtime_2weeks": 15,
+      "playtime_forever": 15,
+      "img_icon_url": "9abe117e38f9abc011c0b33087646be4b30681cf",
+      "playtime_windows_forever": 15,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1150440,
       "name": "Aliens: Dark Descent",
       "playtime_2weeks": 15,
@@ -344,23 +355,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 837880,
-      "name": "You Suck at Parking® - Complete Edition",
-      "playtime_2weeks": 15,
-      "playtime_forever": 15,
-      "img_icon_url": "4dce460b9d3c46066c3a4e5fcb2484acc2ebc624",
-      "playtime_windows_forever": 15,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 5001630,
-      "name": "嘉豪",
-      "playtime_2weeks": 13,
-      "playtime_forever": 13,
-      "img_icon_url": "db7b3fec247babd1ae2d2a3df5e9f4e1e01cc4d0",
-      "playtime_windows_forever": 13,
+      "appid": 2459550,
+      "name": "Emberward",
+      "playtime_2weeks": 9,
+      "playtime_forever": 808,
+      "img_icon_url": "506b6d41af26db80cd496b376fdaecb03938dd02",
+      "playtime_windows_forever": 808,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -388,45 +388,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4253570,
-      "name": "Reshine",
-      "playtime_2weeks": 1,
-      "playtime_forever": 1,
-      "img_icon_url": "9abe117e38f9abc011c0b33087646be4b30681cf",
-      "playtime_windows_forever": 1,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 4414620,
       "name": "Book Nook",
       "playtime_2weeks": 1,
       "playtime_forever": 1,
       "img_icon_url": "7f31495046fc23e7b7842e2d089b9621561a658b",
       "playtime_windows_forever": 1,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1859370,
-      "name": "Dream House Days DX",
-      "playtime_2weeks": 1,
-      "playtime_forever": 1,
-      "img_icon_url": "fcdbd4771560e804059087557dba71266357d027",
-      "playtime_windows_forever": 1,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1543030,
-      "name": "Sword and Fairy 7",
-      "playtime_2weeks": 1,
-      "playtime_forever": 731,
-      "img_icon_url": "a41133bb58b577f529cc4481abc6b0e43f60ddd3",
-      "playtime_windows_forever": 731,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

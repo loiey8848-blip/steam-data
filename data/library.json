@@ -1,8 +1,36 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-11T01:11:39.274839+00:00",
-  "owned_games": 1761,
-  "new_games": [],
+  "updated_at_utc": "2026-12-11T17:44:48.427928+00:00",
+  "owned_games": 1764,
+  "new_games": [
+    {
+      "appid": 1052990,
+      "name": "A Monster's Expedition",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 4767480,
+      "name": "Lords of the Fallen II",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 3558670,
+      "name": "Tomb Raider: Legacy of Atlantis",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    }
+  ],
   "games": [
     {
       "appid": 3768760,
@@ -182,6 +210,15 @@
       "playtime_hours": 3.8,
       "last_played_unix": 1678706989,
       "last_played_utc": "2023-03-13T11:29:49+00:00",
+      "recent": false
+    },
+    {
+      "appid": 1052990,
+      "name": "A Monster's Expedition",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
       "recent": false
     },
     {
@@ -1438,11 +1475,11 @@
     {
       "appid": 820540,
       "name": "Bloodroots",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 293,
+      "playtime_hours": 4.9,
+      "last_played_unix": 1797010374,
+      "last_played_utc": "2026-12-11T17:32:54+00:00",
+      "recent": true
     },
     {
       "appid": 1490840,
@@ -3638,7 +3675,7 @@
       "playtime_hours": 0.0,
       "last_played_unix": 1795761975,
       "last_played_utc": "2026-11-27T06:46:15+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 2119660,
@@ -6725,7 +6762,7 @@
       "playtime_hours": 0.2,
       "last_played_unix": 1795787603,
       "last_played_utc": "2026-11-27T13:53:23+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 747620,
@@ -7508,6 +7545,15 @@
       "playtime_hours": 134.6,
       "last_played_unix": 1774776641,
       "last_played_utc": "2026-03-29T09:30:41+00:00",
+      "recent": false
+    },
+    {
+      "appid": 4767480,
+      "name": "Lords of the Fallen II",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
       "recent": false
     },
     {
@@ -10411,10 +10457,10 @@
     {
       "appid": 4253570,
       "name": "Reshine",
-      "playtime_minutes": 1,
-      "playtime_hours": 0.0,
-      "last_played_unix": 1796385693,
-      "last_played_utc": "2026-12-04T12:01:33+00:00",
+      "playtime_minutes": 15,
+      "playtime_hours": 0.2,
+      "last_played_unix": 1796990075,
+      "last_played_utc": "2026-12-11T11:54:35+00:00",
       "recent": true
     },
     {
@@ -11248,10 +11294,10 @@
     {
       "appid": 525360,
       "name": "Shio",
-      "playtime_minutes": 120,
-      "playtime_hours": 2.0,
-      "last_played_unix": 1796950337,
-      "last_played_utc": "2026-12-11T00:52:17+00:00",
+      "playtime_minutes": 724,
+      "playtime_hours": 12.1,
+      "last_played_unix": 1796992248,
+      "last_played_utc": "2026-12-11T12:30:48+00:00",
       "recent": true
     },
     {
@@ -12449,7 +12495,7 @@
       "playtime_hours": 12.2,
       "last_played_unix": 1795742069,
       "last_played_utc": "2026-11-27T01:14:29+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 1865960,
@@ -14162,6 +14208,15 @@
       "recent": false
     },
     {
+      "appid": 3558670,
+      "name": "Tomb Raider: Legacy of Atlantis",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
       "appid": 1836030,
       "name": "TOOK: The Immortal Hero",
       "playtime_minutes": 0,
@@ -15572,7 +15627,7 @@
       "playtime_hours": 0.2,
       "last_played_unix": 1795789922,
       "last_played_utc": "2026-11-27T14:32:02+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 985900,
