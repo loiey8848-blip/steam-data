@@ -3,168 +3,168 @@
   "appid": 435120,
   "game": "Rusty Lake Hotel",
   "total": 23,
-  "unlocked": 0,
-  "percent": 0.0,
-  "updated_at_utc": "2026-09-15T06:49:49.837501+00:00",
+  "unlocked": 23,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-11T01:09:04.060156+00:00",
   "achievements": [
     {
       "apiname": "achievement_1",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796939033,
       "name": "Secret Rusty Lake Specialty",
       "description": "Mr. Owl - 1"
     },
     {
       "apiname": "achievement_2",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796939156,
       "name": "Just Hanging",
       "description": "Mr. Owl - 2"
     },
     {
       "apiname": "achievement_3",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796939458,
       "name": "The Elevator",
       "description": "Mr. Owl - 3"
     },
     {
       "apiname": "achievement_11",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796933352,
       "name": "Deer Meat",
       "description": "Mr. Deer - 1"
     },
     {
       "apiname": "achievement_12",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796932145,
       "name": "Mushrooms",
       "description": "Mr. Deer - 2"
     },
     {
       "apiname": "achievement_13",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796932627,
       "name": "Rosemary",
       "description": "Mr. Deer - 3"
     },
     {
       "apiname": "achievement_14",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796933050,
       "name": "Albert's Way ",
       "description": "Mr. Deer - 4"
     },
     {
       "apiname": "achievement_21",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796938791,
       "name": "Boar Ribs",
       "description": "Mr. Boar - 1"
     },
     {
       "apiname": "achievement_22",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796937704,
       "name": "Red Wine",
       "description": "Mr. Boar - 2"
     },
     {
       "apiname": "achievement_23",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796938488,
       "name": "Tomatoes",
       "description": "Mr. Boar - 3"
     },
     {
       "apiname": "achievement_24",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796938126,
       "name": "You know what to do!",
       "description": "Mr. Boar - 4"
     },
     {
       "apiname": "achievement_31",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796937461,
       "name": "Pheasant Breast",
       "description": "Ms. Pheasant - 1"
     },
     {
       "apiname": "achievement_32",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796936314,
       "name": "White Wine",
       "description": "Ms. Pheasant - 2"
     },
     {
       "apiname": "achievement_33",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796936676,
       "name": "Thyme",
       "description": "Ms. Pheasant - 3"
     },
     {
       "apiname": "achievement_34",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796937099,
       "name": "Need a hand?",
       "description": "Ms. Pheasant - 4"
     },
     {
       "apiname": "achievement_41",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796934622,
       "name": "Rabbit Leg",
       "description": "Mr. Rabbit - 1"
     },
     {
       "apiname": "achievement_42",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796933594,
       "name": "Carrot",
       "description": "Mr. Rabbit - 2"
     },
     {
       "apiname": "achievement_43",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796934379,
       "name": "White Beans",
       "description": "Mr. Rabbit - 3"
     },
     {
       "apiname": "achievement_44",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796933897,
       "name": "Watch Closely!",
       "description": "Mr. Rabbit - 4"
     },
     {
       "apiname": "achievement_51",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796936071,
       "name": "Pigeon Wing",
       "description": "Mrs. Pigeon - 1"
     },
     {
       "apiname": "achievement_52",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796934924,
       "name": "Potatoes",
       "description": "Mrs. Pigeon - 2"
     },
     {
       "apiname": "achievement_53",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796935709,
       "name": "Blackberries",
       "description": "Mrs. Pigeon - 3"
     },
     {
       "apiname": "achievement_54",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796935286,
       "name": "Can't catch me!",
       "description": "Mrs. Pigeon - 4"
     }

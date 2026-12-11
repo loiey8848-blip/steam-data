@@ -3,9 +3,9 @@
   "appid": 744190,
   "game": "Rusty Lake Paradise",
   "total": 50,
-  "unlocked": 27,
-  "percent": 54.0,
-  "updated_at_utc": "2026-09-15T06:50:36.889487+00:00",
+  "unlocked": 50,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-11T01:09:36.874779+00:00",
   "achievements": [
     {
       "apiname": "achievement_0",
@@ -23,8 +23,8 @@
     },
     {
       "apiname": "achievement_2",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796918054,
       "name": "Save The Goat",
       "description": "Water Turns Into Blood - 3"
     },
@@ -37,8 +37,8 @@
     },
     {
       "apiname": "achievement_4",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796918537,
       "name": "The First Symbol",
       "description": "Water Turns Into Blood - 5"
     },
@@ -58,8 +58,8 @@
     },
     {
       "apiname": "achievement_7",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796918960,
       "name": "I only play guitar",
       "description": "Frogs - 3"
     },
@@ -72,8 +72,8 @@
     },
     {
       "apiname": "achievement_9",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796919202,
       "name": "The Second Symbol",
       "description": "Frogs - 5"
     },
@@ -100,8 +100,8 @@
     },
     {
       "apiname": "achievement_13",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796919865,
       "name": "Harvey",
       "description": "Lice & Gnats - 4"
     },
@@ -128,22 +128,22 @@
     },
     {
       "apiname": "achievement_17",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796924550,
       "name": "The Hungry Ghost",
       "description": "Flies - 3"
     },
     {
       "apiname": "achievement_18",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796924853,
       "name": "Watch Closely!",
       "description": "Flies - 4"
     },
     {
       "apiname": "achievement_19",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796925155,
       "name": "The Fourth Symbol",
       "description": "Flies - 5"
     },
@@ -156,8 +156,8 @@
     },
     {
       "apiname": "achievement_21",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796926000,
       "name": "Perfect Rusty Lake Burger",
       "description": "Diseased Livestock - 2"
     },
@@ -170,15 +170,15 @@
     },
     {
       "apiname": "achievement_23",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796925818,
       "name": "Dutch Gouda Cheese",
       "description": "Diseased Livestock - 4"
     },
     {
       "apiname": "achievement_24",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796926243,
       "name": "The Fifth Symbol",
       "description": "Diseased Livestock - 5"
     },
@@ -198,8 +198,8 @@
     },
     {
       "apiname": "achievement_27",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796926908,
       "name": "Nosebleed",
       "description": "Boils - 3"
     },
@@ -212,8 +212,8 @@
     },
     {
       "apiname": "achievement_29",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796926545,
       "name": "The Sixth Symbol ",
       "description": "Boils - 5"
     },
@@ -233,22 +233,22 @@
     },
     {
       "apiname": "achievement_32",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796927813,
       "name": "The Hand",
       "description": "Hail - 3"
     },
     {
       "apiname": "achievement_33",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796927330,
       "name": "From The Deep",
       "description": "Hail - 4"
     },
     {
       "apiname": "achievement_34",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796928175,
       "name": "The Seventh Symbol ",
       "description": "Hail - 5"
     },
@@ -268,8 +268,8 @@
     },
     {
       "apiname": "achievement_37",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796929200,
       "name": "Follow Me",
       "description": "Locusts - 3"
     },
@@ -282,8 +282,8 @@
     },
     {
       "apiname": "achievement_39",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796928778,
       "name": "The Eighth Symbol",
       "description": "Locusts - 5"
     },
@@ -310,15 +310,15 @@
     },
     {
       "apiname": "achievement_43",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796930225,
       "name": "Mr. Crow",
       "description": "Darkness - 4"
     },
     {
       "apiname": "achievement_44",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796929743,
       "name": "The Ninth Symbol",
       "description": "Darkness - 5"
     },
@@ -338,22 +338,22 @@
     },
     {
       "apiname": "achievement_47",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796931490,
       "name": "The Owl Mask",
       "description": "Dead of the Firstborn - 3"
     },
     {
       "apiname": "achievement_48",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796931673,
       "name": "Paradise Will Rise Again!",
       "description": "Dead of the Firstborn - 4"
     },
     {
       "apiname": "achievement_49",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796930708,
       "name": "The Tenth Symbol",
       "description": "Death of the Firstborn - 5"
     }

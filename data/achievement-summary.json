@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-10T07:25:25.590056+00:00",
+  "updated_at_utc": "2026-12-11T01:11:39.274839+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -1672,7 +1672,7 @@
     },
     {
       "appid": 409720,
-      "name": "BioShock 2 Remastered",
+      "name": "BioShock 2: Legacy Edition",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -1684,7 +1684,7 @@
     },
     {
       "appid": 8870,
-      "name": "BioShock Infinite",
+      "name": "BioShock Infinite: Legacy Edition",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -3893,14 +3893,14 @@
     {
       "appid": 1693980,
       "name": "Dead Space",
-      "playtime_minutes": 1553,
-      "playtime_hours": 25.9,
-      "last_played_unix": 1796887021,
-      "last_played_utc": "2026-12-10T07:17:01+00:00",
+      "playtime_minutes": 1901,
+      "playtime_hours": 31.7,
+      "last_played_unix": 1796911660,
+      "last_played_utc": "2026-12-10T14:07:40+00:00",
       "recent": true,
-      "achievements_unlocked": 45,
+      "achievements_unlocked": 47,
       "achievements_total": 47,
-      "achievement_percent": 95.7
+      "achievement_percent": 100.0
     },
     {
       "appid": 47780,
@@ -14357,38 +14357,38 @@
     {
       "appid": 435120,
       "name": "Rusty Lake Hotel",
-      "playtime_minutes": 192,
-      "playtime_hours": 3.2,
-      "last_played_unix": 1516468582,
-      "last_played_utc": "2018-01-20T17:16:22+00:00",
-      "recent": false,
-      "achievements_unlocked": 0,
+      "playtime_minutes": 319,
+      "playtime_hours": 5.3,
+      "last_played_unix": 1796939462,
+      "last_played_utc": "2026-12-10T21:51:02+00:00",
+      "recent": true,
+      "achievements_unlocked": 23,
       "achievements_total": 23,
-      "achievement_percent": 0.0
+      "achievement_percent": 100.0
     },
     {
       "appid": 744190,
       "name": "Rusty Lake Paradise",
-      "playtime_minutes": 275,
-      "playtime_hours": 4.6,
-      "last_played_unix": 1516185701,
-      "last_played_utc": "2018-01-17T10:41:41+00:00",
-      "recent": false,
-      "achievements_unlocked": 27,
+      "playtime_minutes": 433,
+      "playtime_hours": 7.2,
+      "last_played_unix": 1796931676,
+      "last_played_utc": "2026-12-10T19:41:16+00:00",
+      "recent": true,
+      "achievements_unlocked": 50,
       "achievements_total": 50,
-      "achievement_percent": 54.0
+      "achievement_percent": 100.0
     },
     {
       "appid": 532110,
       "name": "Rusty Lake: Roots",
-      "playtime_minutes": 259,
-      "playtime_hours": 4.3,
-      "last_played_unix": 1516286507,
-      "last_played_utc": "2018-01-18T14:41:47+00:00",
-      "recent": false,
-      "achievements_unlocked": 9,
+      "playtime_minutes": 316,
+      "playtime_hours": 5.3,
+      "last_played_unix": 1796942997,
+      "last_played_utc": "2026-12-10T22:49:57+00:00",
+      "recent": true,
+      "achievements_unlocked": 16,
       "achievements_total": 16,
-      "achievement_percent": 56.2
+      "achievement_percent": 100.0
     },
     {
       "appid": 1067540,
@@ -14993,14 +14993,14 @@
     {
       "appid": 525360,
       "name": "Shio",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false,
-      "achievements_unlocked": null,
-      "achievements_total": null,
-      "achievement_percent": null
+      "playtime_minutes": 120,
+      "playtime_hours": 2.0,
+      "last_played_unix": 1796950337,
+      "last_played_utc": "2026-12-11T00:52:17+00:00",
+      "recent": true,
+      "achievements_unlocked": 13,
+      "achievements_total": 41,
+      "achievement_percent": 31.7
     },
     {
       "appid": 3496000,

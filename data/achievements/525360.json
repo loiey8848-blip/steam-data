@@ -1,0 +1,298 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 525360,
+  "game": "Shio",
+  "total": 41,
+  "unlocked": 13,
+  "percent": 31.7,
+  "updated_at_utc": "2026-12-11T01:09:16.776863+00:00",
+  "achievements": [
+    {
+      "apiname": "end_ep1",
+      "achieved": 1,
+      "unlocktime": 1796949536,
+      "name": "Good Job",
+      "description": "Complete Chapter 1"
+    },
+    {
+      "apiname": "end_ep1boss",
+      "achieved": 1,
+      "unlocktime": 1796950079,
+      "name": "Sleep",
+      "description": "Complete Boss Stage in Chapter 1"
+    },
+    {
+      "apiname": "end_ep2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Tigers come from afar",
+      "description": "Complete Chapter 2"
+    },
+    {
+      "apiname": "end_ep2boss",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Dignity Of The Adults",
+      "description": "Complete Boss Stage in Chapter 2"
+    },
+    {
+      "apiname": "end_ep3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Gao’s Memories",
+      "description": "Complete Chapter 3"
+    },
+    {
+      "apiname": "end_ep3boss_real",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Everything Collapsed",
+      "description": "Complete Boss Stage in Chapter 3(Without Chopping Your Hand)"
+    },
+    {
+      "apiname": "end_ep4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Last Pleasure",
+      "description": "Complete Chapter 4"
+    },
+    {
+      "apiname": "lovePeter",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Old Friend Gao",
+      "description": ""
+    },
+    {
+      "apiname": "deepSleep",
+      "achieved": 1,
+      "unlocktime": 1796944417,
+      "name": "Deep Sleep",
+      "description": ""
+    },
+    {
+      "apiname": "startNightmare",
+      "achieved": 1,
+      "unlocktime": 1796945202,
+      "name": "The Nightmare",
+      "description": ""
+    },
+    {
+      "apiname": "humanMask",
+      "achieved": 1,
+      "unlocktime": 1796945264,
+      "name": "Leather Mask",
+      "description": ""
+    },
+    {
+      "apiname": "firstPassRefer",
+      "achieved": 1,
+      "unlocktime": 1796943452,
+      "name": "Make a Difference",
+      "description": "Beat Gao’s Time"
+    },
+    {
+      "apiname": "sunRise",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Rising Sun",
+      "description": ""
+    },
+    {
+      "apiname": "thousandDeath",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "I See Dead People",
+      "description": "Die 1000 times"
+    },
+    {
+      "apiname": "collectItems",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Picnic Time",
+      "description": ""
+    },
+    {
+      "apiname": "collectReadings",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Bookworm",
+      "description": ""
+    },
+    {
+      "apiname": "fakeEnd",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fake Dreams",
+      "description": ""
+    },
+    {
+      "apiname": "realEnd",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Shabby House",
+      "description": ""
+    },
+    {
+      "apiname": "allPassRefer",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "linger On",
+      "description": "Total Time"
+    },
+    {
+      "apiname": "secret1_ep1",
+      "achieved": 1,
+      "unlocktime": 1796944719,
+      "name": "It’s Not My Fault",
+      "description": ""
+    },
+    {
+      "apiname": "secret2_ep1",
+      "achieved": 1,
+      "unlocktime": 1796946226,
+      "name": "Free Fall",
+      "description": ""
+    },
+    {
+      "apiname": "secret3_ep1",
+      "achieved": 1,
+      "unlocktime": 1796947129,
+      "name": "Hide The Night",
+      "description": ""
+    },
+    {
+      "apiname": "secret4_ep1",
+      "achieved": 1,
+      "unlocktime": 1796948514,
+      "name": "Full of People",
+      "description": ""
+    },
+    {
+      "apiname": "shioLetter",
+      "achieved": 1,
+      "unlocktime": 1796947971,
+      "name": "Agreement",
+      "description": ""
+    },
+    {
+      "apiname": "peterBottle",
+      "achieved": 1,
+      "unlocktime": 1796943874,
+      "name": "Empty",
+      "description": ""
+    },
+    {
+      "apiname": "passRefer_ep1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Mania",
+      "description": "Total Time On Chapter 1"
+    },
+    {
+      "apiname": "secret1_ep2",
+      "achieved": 1,
+      "unlocktime": 1796950921,
+      "name": "Overnight",
+      "description": ""
+    },
+    {
+      "apiname": "secret2_ep2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Dreamless",
+      "description": ""
+    },
+    {
+      "apiname": "secret3_ep2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Wild Kid",
+      "description": ""
+    },
+    {
+      "apiname": "secret4_ep2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Shame",
+      "description": ""
+    },
+    {
+      "apiname": "passRefer_ep2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Riders On The Storm",
+      "description": "Total Time On Chapter 2"
+    },
+    {
+      "apiname": "defeatHu",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Treasure Under The Bed",
+      "description": ""
+    },
+    {
+      "apiname": "secret1_ep3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Crowded",
+      "description": ""
+    },
+    {
+      "apiname": "secret2_ep3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Do Not Argue",
+      "description": ""
+    },
+    {
+      "apiname": "secret3_ep3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Wealth",
+      "description": ""
+    },
+    {
+      "apiname": "secret4_ep3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Big Family",
+      "description": ""
+    },
+    {
+      "apiname": "passRefer_ep3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fog",
+      "description": "Total Time On Chapter 3"
+    },
+    {
+      "apiname": "end_ep3boss_fake",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Expectations",
+      "description": ""
+    },
+    {
+      "apiname": "littleRoom",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Metamorphosis",
+      "description": ""
+    },
+    {
+      "apiname": "passRefer_ep4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Heavy Rain",
+      "description": "Total Time On Chapter 4"
+    },
+    {
+      "apiname": "icey",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Love Shio",
+      "description": ""
+    }
+  ]
+}

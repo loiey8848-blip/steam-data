@@ -3,9 +3,9 @@
   "appid": 532110,
   "game": "Rusty Lake: Roots",
   "total": 16,
-  "unlocked": 9,
-  "percent": 56.2,
-  "updated_at_utc": "2026-09-15T06:50:07.734342+00:00",
+  "unlocked": 16,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-11T01:09:17.198135+00:00",
   "achievements": [
     {
       "apiname": "tree",
@@ -58,8 +58,8 @@
     },
     {
       "apiname": "dale",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796940039,
       "name": "The Date",
       "description": "The day he was born"
     },
@@ -79,43 +79,43 @@
     },
     {
       "apiname": "medals",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796941544,
       "name": "The Last Emblem",
       "description": "Back to your roots"
     },
     {
       "apiname": "daughter",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796941121,
       "name": "Laura",
       "description": "She will return to the lake"
     },
     {
       "apiname": "black_cube",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796942751,
       "name": "Black Cube",
       "description": "Dark memories"
     },
     {
       "apiname": "white_cube",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796942389,
       "name": "White Cube",
       "description": "Light memories"
     },
     {
       "apiname": "cocktail",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796942086,
       "name": "Rusty Lake Cocktail",
       "description": "You look like you can use a drink"
     },
     {
       "apiname": "crow",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1796942993,
       "name": "The Crow",
       "description": "The crow and his brother"
     }

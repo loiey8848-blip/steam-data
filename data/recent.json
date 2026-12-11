@@ -1,11 +1,11 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-10T07:25:25.590056+00:00",
+  "updated_at_utc": "2026-12-11T01:11:39.274839+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 5257,
+      "playtime_2weeks": 5253,
       "playtime_forever": 5257,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 5257,
@@ -47,6 +47,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1693980,
+      "name": "Dead Space",
+      "playtime_2weeks": 1413,
+      "playtime_forever": 1901,
+      "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
+      "playtime_windows_forever": 1901,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 2361770,
       "name": "SHINOBI: Art of Vengeance",
       "playtime_2weeks": 1268,
@@ -64,17 +75,6 @@
       "playtime_forever": 1198,
       "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
       "playtime_windows_forever": 1198,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1693980,
-      "name": "Dead Space",
-      "playtime_2weeks": 1064,
-      "playtime_forever": 1553,
-      "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
-      "playtime_windows_forever": 1553,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -115,7 +115,7 @@
     {
       "appid": 3287520,
       "name": "NINJA GAIDEN 2 Black",
-      "playtime_2weeks": 760,
+      "playtime_2weeks": 589,
       "playtime_forever": 5169,
       "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
       "playtime_windows_forever": 5169,
@@ -179,23 +179,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2459550,
-      "name": "Emberward",
-      "playtime_2weeks": 172,
-      "playtime_forever": 808,
-      "img_icon_url": "506b6d41af26db80cd496b376fdaecb03938dd02",
-      "playtime_windows_forever": 808,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1182620,
       "name": "Impostor Factory",
       "playtime_2weeks": 170,
       "playtime_forever": 170,
       "img_icon_url": "1480aaf1d4064636ed356d75a696de5f1216b730",
       "playtime_windows_forever": 170,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 744190,
+      "name": "Rusty Lake Paradise",
+      "playtime_2weeks": 157,
+      "playtime_forever": 433,
+      "img_icon_url": "36da615f72a4cf76cd309a4ef9ae3b171ccd24ef",
+      "playtime_windows_forever": 157,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -218,6 +218,28 @@
       "playtime_forever": 993,
       "img_icon_url": "d8965270411d5b980d6857d0017f84340589d4a3",
       "playtime_windows_forever": 993,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 435120,
+      "name": "Rusty Lake Hotel",
+      "playtime_2weeks": 127,
+      "playtime_forever": 319,
+      "img_icon_url": "0ed54f72d51f8090bb2ab0f6467bd85ca25ddefc",
+      "playtime_windows_forever": 127,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 525360,
+      "name": "Shio",
+      "playtime_2weeks": 120,
+      "playtime_forever": 120,
+      "img_icon_url": "4ca53edcfde503f7afe6b43465ea2e5168ca2bd4",
+      "playtime_windows_forever": 120,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -251,6 +273,28 @@
       "playtime_forever": 79,
       "img_icon_url": "53a324b2edd5bccb96e8e9e6066dad6820e1e809",
       "playtime_windows_forever": 79,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2459550,
+      "name": "Emberward",
+      "playtime_2weeks": 73,
+      "playtime_forever": 808,
+      "img_icon_url": "506b6d41af26db80cd496b376fdaecb03938dd02",
+      "playtime_windows_forever": 808,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 532110,
+      "name": "Rusty Lake: Roots",
+      "playtime_2weeks": 57,
+      "playtime_forever": 316,
+      "img_icon_url": "2719eeb5d6bd45fcb1fda066a4e96b71e7b96056",
+      "playtime_windows_forever": 57,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
