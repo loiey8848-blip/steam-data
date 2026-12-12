@@ -1,36 +1,8 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-11T17:44:48.427928+00:00",
+  "updated_at_utc": "2026-12-12T09:14:12.796596+00:00",
   "owned_games": 1764,
-  "new_games": [
-    {
-      "appid": 1052990,
-      "name": "A Monster's Expedition",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 4767480,
-      "name": "Lords of the Fallen II",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 3558670,
-      "name": "Tomb Raider: Legacy of Atlantis",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    }
-  ],
+  "new_games": [],
   "games": [
     {
       "appid": 3768760,
@@ -1475,10 +1447,10 @@
     {
       "appid": 820540,
       "name": "Bloodroots",
-      "playtime_minutes": 293,
-      "playtime_hours": 4.9,
-      "last_played_unix": 1797010374,
-      "last_played_utc": "2026-12-11T17:32:54+00:00",
+      "playtime_minutes": 663,
+      "playtime_hours": 11.1,
+      "last_played_unix": 1797032596,
+      "last_played_utc": "2026-12-11T23:43:16+00:00",
       "recent": true
     },
     {
@@ -8787,7 +8759,7 @@
       "playtime_hours": 86.2,
       "last_played_unix": 1795828241,
       "last_played_utc": "2026-11-28T01:10:41+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 2627260,
@@ -8823,7 +8795,7 @@
       "playtime_hours": 93.0,
       "last_played_unix": 1795853903,
       "last_played_utc": "2026-11-28T08:18:23+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 485510,
@@ -12698,11 +12670,11 @@
     {
       "appid": 3678970,
       "name": "TBH: Task Bar Hero",
-      "playtime_minutes": 5593,
-      "playtime_hours": 93.2,
-      "last_played_unix": 1795191096,
-      "last_played_utc": "2026-11-20T16:11:36+00:00",
-      "recent": false
+      "playtime_minutes": 6021,
+      "playtime_hours": 100.3,
+      "last_played_unix": 1797065845,
+      "last_played_utc": "2026-12-12T08:57:25+00:00",
+      "recent": true
     },
     {
       "appid": 3070070,
@@ -13319,11 +13291,11 @@
     {
       "appid": 731040,
       "name": "The Invincible",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 466,
+      "playtime_hours": 7.8,
+      "last_played_unix": 1797065845,
+      "last_played_utc": "2026-12-12T08:57:25+00:00",
+      "recent": true
     },
     {
       "appid": 315540,
@@ -15308,10 +15280,10 @@
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_minutes": 5257,
-      "playtime_hours": 87.6,
-      "last_played_unix": 1796660878,
-      "last_played_utc": "2026-12-07T16:27:58+00:00",
+      "playtime_minutes": 5684,
+      "playtime_hours": 94.7,
+      "last_played_unix": 1797065845,
+      "last_played_utc": "2026-12-12T08:57:25+00:00",
       "recent": true
     },
     {

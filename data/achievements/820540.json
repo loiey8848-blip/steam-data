@@ -3,21 +3,21 @@
   "appid": 820540,
   "game": "Bloodroots",
   "total": 33,
-  "unlocked": 17,
-  "percent": 51.5,
-  "updated_at_utc": "2026-12-11T17:42:52.031555+00:00",
+  "unlocked": 33,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-12T09:12:29.015497+00:00",
   "achievements": [
     {
       "apiname": "PerfectVariety",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797022197,
       "name": "The Spice of Life",
       "description": "Kill every enemy in a level with a different weapon"
     },
     {
       "apiname": "PerfectCombo",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797024962,
       "name": "C-C-Combo Maker!",
       "description": "Finish any level in one continuous Combo"
     },
@@ -30,15 +30,15 @@
     },
     {
       "apiname": "PerfectTiming",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797023219,
       "name": "The Politeness of Kings",
       "description": "Get Perfect Timing on half the kills of a level"
     },
     {
       "apiname": "EnemiesSetAflame",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797032592,
       "name": "An Ode to Flint",
       "description": "Set 500 enemies on fire"
     },
@@ -51,29 +51,29 @@
     },
     {
       "apiname": "TotalHatsUnlocked",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797018769,
       "name": "Haberdash-em-up",
       "description": "Unlock all hats"
     },
     {
       "apiname": "CollectiblesFound",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797017021,
       "name": "An American Black Wolf in Tarrytown",
       "description": "Find all hidden wolves"
     },
     {
       "apiname": "LevelOnlyPunches",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797020754,
       "name": "Showoff",
       "description": "Don't use any weapons for a whole level"
     },
     {
       "apiname": "MonumentValleySpeedrun",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797013536,
       "name": "Meep Meep",
       "description": "Finish any level in Act 2 in under 3.5 minutes"
     },
@@ -93,8 +93,8 @@
     },
     {
       "apiname": "FISH_KillCount",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797028207,
       "name": "\"Permission to Come Aboard?\"",
       "description": "Kill 100 enemies with a fish"
     },
@@ -107,8 +107,8 @@
     },
     {
       "apiname": "CARROT_KillCount",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797030070,
       "name": "Took a Wrong Turn at Albuquerque",
       "description": "Kill 100 enemies with a carrot"
     },
@@ -149,22 +149,22 @@
     },
     {
       "apiname": "World2Completed",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797018769,
       "name": "Something to Crow About",
       "description": "Complete Act 3"
     },
     {
       "apiname": "GameCompleted",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797019492,
       "name": "\"Dark and Silent and Complete.\"",
       "description": "Complete Game"
     },
     {
       "apiname": "PerfectScore",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797026044,
       "name": "Honorary Blood Beast",
       "description": "Get a score greater than 1,000,000"
     },
@@ -212,22 +212,22 @@
     },
     {
       "apiname": "HatUnlocked_7_Achieved",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797012454,
       "name": "Courier of the woods",
       "description": "Unlock the Rabbit Hat"
     },
     {
       "apiname": "HatUnlocked_8_Achieved",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797015579,
       "name": "Protector of ponds",
       "description": "Unlock the Frog Hat"
     },
     {
       "apiname": "HatUnlocked_9_Achieved",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797018769,
       "name": "Cleverest bird in the sky",
       "description": "Unlock the Crow Hat"
     },

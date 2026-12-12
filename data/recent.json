@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-11T17:44:48.427928+00:00",
+  "updated_at_utc": "2026-12-12T09:14:12.796596+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 5253,
-      "playtime_forever": 5257,
+      "playtime_2weeks": 5681,
+      "playtime_forever": 5684,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 5257,
+      "playtime_windows_forever": 5684,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -102,17 +102,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3681010,
-      "name": "Nioh 3",
-      "playtime_2weeks": 741,
-      "playtime_forever": 5581,
-      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
-      "playtime_windows_forever": 5581,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 525360,
       "name": "Shio",
       "playtime_2weeks": 724,
@@ -124,12 +113,34 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3287520,
-      "name": "NINJA GAIDEN 2 Black",
-      "playtime_2weeks": 426,
-      "playtime_forever": 5169,
-      "img_icon_url": "c8ae703bf074e1b867fd9d5cbeb5b5939cb3a3c8",
-      "playtime_windows_forever": 5169,
+      "appid": 820540,
+      "name": "Bloodroots",
+      "playtime_2weeks": 663,
+      "playtime_forever": 663,
+      "img_icon_url": "d6867265d54cfb12c45e5e4a089a64f6d82901b3",
+      "playtime_windows_forever": 663,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 731040,
+      "name": "The Invincible",
+      "playtime_2weeks": 466,
+      "playtime_forever": 466,
+      "img_icon_url": "b27694fcee732620a7bd863ea47a5979c349ff6b",
+      "playtime_windows_forever": 466,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3678970,
+      "name": "TBH: Task Bar Hero",
+      "playtime_2weeks": 427,
+      "playtime_forever": 6021,
+      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
+      "playtime_windows_forever": 6021,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -163,17 +174,6 @@
       "playtime_forever": 3484,
       "img_icon_url": "d832ad543e3335f6b75acadedcb0dae460770da4",
       "playtime_windows_forever": 3484,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 820540,
-      "name": "Bloodroots",
-      "playtime_2weeks": 293,
-      "playtime_forever": 293,
-      "img_icon_url": "d6867265d54cfb12c45e5e4a089a64f6d82901b3",
-      "playtime_windows_forever": 293,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -267,9 +267,20 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 3010850,
+      "name": "Gears of War: E-Day",
+      "playtime_2weeks": 79,
+      "playtime_forever": 79,
+      "img_icon_url": "53a324b2edd5bccb96e8e9e6066dad6820e1e809",
+      "playtime_windows_forever": 79,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 365590,
       "name": "Tom Clancy's The Division",
-      "playtime_2weeks": 84,
+      "playtime_2weeks": 73,
       "playtime_forever": 6365,
       "img_icon_url": "93be9eec9ea09ee3cbc0f04de58f1c87a24b18f5",
       "playtime_windows_forever": 333,
@@ -278,12 +289,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3010850,
-      "name": "Gears of War: E-Day",
-      "playtime_2weeks": 79,
-      "playtime_forever": 79,
-      "img_icon_url": "53a324b2edd5bccb96e8e9e6066dad6820e1e809",
-      "playtime_windows_forever": 79,
+      "appid": 1629520,
+      "name": "A Little to the Left",
+      "playtime_2weeks": 65,
+      "playtime_forever": 181,
+      "img_icon_url": "e783c2eadbfd7887a3c75a9f5e8ae60ef7296b90",
+      "playtime_windows_forever": 181,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -306,17 +317,6 @@
       "playtime_forever": 49,
       "img_icon_url": "2ea34baa3c6ac93489044273fc87eedc4c59106f",
       "playtime_windows_forever": 49,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1629520,
-      "name": "A Little to the Left",
-      "playtime_2weeks": 36,
-      "playtime_forever": 152,
-      "img_icon_url": "e783c2eadbfd7887a3c75a9f5e8ae60ef7296b90",
-      "playtime_windows_forever": 152,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
