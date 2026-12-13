@@ -3,9 +3,9 @@
   "appid": 350080,
   "game": "Wolfenstein: The Old Blood ",
   "total": 50,
-  "unlocked": 34,
-  "percent": 68.0,
-  "updated_at_utc": "2026-12-13T01:49:36.383724+00:00",
+  "unlocked": 38,
+  "percent": 76.0,
+  "updated_at_utc": "2026-12-13T15:35:11.604909+00:00",
   "achievements": [
     {
       "apiname": "ach_1",
@@ -44,22 +44,22 @@
     },
     {
       "apiname": "ach_6",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797131145,
       "name": "Hero",
       "description": "Complete game on any difficulty"
     },
     {
       "apiname": "ach_7",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797131145,
       "name": "Super hero",
       "description": "Complete game on I AM DEATH INCARNATE! (or ÜBER)"
     },
     {
       "apiname": "ach_8",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797131145,
       "name": "Über hero",
       "description": "Complete game on ÜBER"
     },
@@ -240,8 +240,8 @@
     },
     {
       "apiname": "ach_34",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797126878,
       "name": "Gold master",
       "description": "Collect 64 gold items"
     },

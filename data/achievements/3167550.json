@@ -3,9 +3,9 @@
   "appid": 3167550,
   "game": "Tiny Pasture",
   "total": 55,
-  "unlocked": 53,
-  "percent": 96.4,
-  "updated_at_utc": "2026-12-13T01:52:29.594033+00:00",
+  "unlocked": 55,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-13T15:38:00.401180+00:00",
   "achievements": [
     {
       "apiname": "ACH_ANIMAL_ADULT_0",
@@ -233,15 +233,15 @@
     },
     {
       "apiname": "ACH_ANIMAL_ALL_COLOR_RAINBOW_12",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797127840,
       "name": "Encyclopedia Collector: Deer",
       "description": "Unlock all deer colors in the encyclopedia and raise them to the highest quality"
     },
     {
       "apiname": "ACH_ANIMAL_ALL_COLOR_RAINBOW_13",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797128150,
       "name": "Encyclopedia Collector: Zombie",
       "description": "Unlock all zombie colors in the encyclopedia and raise them to the highest quality"
     },

@@ -2,10 +2,10 @@
   "steamid": "76561198098784097",
   "appid": 3410180,
   "game": "Overlooting",
-  "total": 32,
-  "unlocked": 32,
+  "total": 33,
+  "unlocked": 33,
   "percent": 100.0,
-  "updated_at_utc": "2026-09-15T06:53:30.202157+00:00",
+  "updated_at_utc": "2026-12-13T15:38:01.056743+00:00",
   "achievements": [
     {
       "apiname": "ACH_CORRUPTION_1",
@@ -230,6 +230,13 @@
       "unlocktime": 1786365724,
       "name": "As above, so below",
       "description": "Beat the game having Occult 5 active."
+    },
+    {
+      "apiname": "ACH_BLADECHANTER_WIN",
+      "achieved": 1,
+      "unlocktime": 1797137120,
+      "name": "Music to my ears",
+      "description": "Beat the game having Bladechanter 5 active."
     }
   ]
 }

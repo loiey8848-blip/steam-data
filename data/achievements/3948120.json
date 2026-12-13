@@ -2,10 +2,10 @@
   "steamid": "76561198098784097",
   "appid": 3948120,
   "game": "Scritchy Scratchy",
-  "total": 34,
-  "unlocked": 34,
+  "total": 38,
+  "unlocked": 38,
   "percent": 100.0,
-  "updated_at_utc": "2026-09-15T06:53:37.464136+00:00",
+  "updated_at_utc": "2026-12-13T15:38:01.484063+00:00",
   "achievements": [
     {
       "apiname": "Take Loan",
@@ -244,6 +244,34 @@
       "unlocktime": 1778053469,
       "name": "Achievement Hunter",
       "description": "Get all achievements in the game"
+    },
+    {
+      "apiname": "Challenge_1",
+      "achieved": 1,
+      "unlocktime": 1797138353,
+      "name": "Challenge Apprentice",
+      "description": "Complete 1 challenge"
+    },
+    {
+      "apiname": "Challenge_5",
+      "achieved": 1,
+      "unlocktime": 1797145837,
+      "name": "Challenge Novice",
+      "description": "Complete 5 challenges"
+    },
+    {
+      "apiname": "Challenge_All",
+      "achieved": 1,
+      "unlocktime": 1797153460,
+      "name": "Challenge Master",
+      "description": "Complete all challenges"
+    },
+    {
+      "apiname": "Beach Ending",
+      "achieved": 1,
+      "unlocktime": 1797154422,
+      "name": "No more gambling",
+      "description": "Find and scratch the Scritchy Scratchy Headquarters"
     }
   ]
 }

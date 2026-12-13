@@ -2,10 +2,10 @@
   "steamid": "76561198098784097",
   "appid": 3372060,
   "game": "Hell Maiden",
-  "total": 72,
-  "unlocked": 72,
+  "total": 91,
+  "unlocked": 91,
   "percent": 100.0,
-  "updated_at_utc": "2026-12-06T12:57:25.051189+00:00",
+  "updated_at_utc": "2026-12-13T15:38:00.804505+00:00",
   "achievements": [
     {
       "apiname": "SoulMagister",
@@ -510,6 +510,139 @@
       "unlocktime": 1795369407,
       "name": "Novice Poet",
       "description": "Exhaust all dialogue interactions with every Poet of Limbo (Lust)."
+    },
+    {
+      "apiname": "ApprenticeScribe",
+      "achieved": 1,
+      "unlocktime": 1797175857,
+      "name": "Apprentice Scribe",
+      "description": "Exhaust all dialogue interactions with every Poet of Limbo (Gluttony)."
+    },
+    {
+      "apiname": "ConquererofGluttony",
+      "achieved": 1,
+      "unlocktime": 1797155618,
+      "name": "Conqueror of Gluttony",
+      "description": "Survive 12 minutes in Circle 3, Gluttony."
+    },
+    {
+      "apiname": "BeastTamer",
+      "achieved": 1,
+      "unlocktime": 1797155870,
+      "name": "Beast Tamer",
+      "description": "Defeat Cerberus."
+    },
+    {
+      "apiname": "BloodstainedMartyr",
+      "achieved": 1,
+      "unlocktime": 1797155993,
+      "name": "Bloodstained Martyr",
+      "description": "Rescue Lucan."
+    },
+    {
+      "apiname": "TabooArtsIII",
+      "achieved": 1,
+      "unlocktime": 1797162085,
+      "name": "Taboo Arts III",
+      "description": "Defeat Cerberus three separate times."
+    },
+    {
+      "apiname": "HellishMasteryIII",
+      "achieved": 1,
+      "unlocktime": 1797160459,
+      "name": "Hellish Mastery III",
+      "description": "Reach a high-score of 125.000 in Circle 3, Gluttony."
+    },
+    {
+      "apiname": "CatachthonionI",
+      "achieved": 1,
+      "unlocktime": 1797156236,
+      "name": "Catachthonion I",
+      "description": "Use Lucan's Catachthonion."
+    },
+    {
+      "apiname": "CatachthonionII",
+      "achieved": 1,
+      "unlocktime": 1797156418,
+      "name": "Catachthonion II",
+      "description": "Use Lucan's Spell."
+    },
+    {
+      "apiname": "CatachthonionIII",
+      "achieved": 1,
+      "unlocktime": 1797160702,
+      "name": "Catachthonion III",
+      "description": "Beat Circle 3, Gluttony, using Lucan's Catachthonion."
+    },
+    {
+      "apiname": "BlazingQuillIV",
+      "achieved": 1,
+      "unlocktime": 1797155870,
+      "name": "Blazing Quill IV",
+      "description": "Beat Circle 3, Gluttony, using Dante's Blazing Quill."
+    },
+    {
+      "apiname": "DogWhisperer",
+      "achieved": 1,
+      "unlocktime": 1797155196,
+      "name": "Dog Whisperer",
+      "description": "Defeat Cerberus in Circle 3, Gluttony."
+    },
+    {
+      "apiname": "GluttonyHunter",
+      "achieved": 1,
+      "unlocktime": 1797163047,
+      "name": "Gluttony Hunter",
+      "description": "Kill 4000 Gluttony enemies."
+    },
+    {
+      "apiname": "EliteKillerIII",
+      "achieved": 1,
+      "unlocktime": 1797167139,
+      "name": "Elite Killer III",
+      "description": "Kill 20 Gluttony Elite enemies in Circle 3, Gluttony."
+    },
+    {
+      "apiname": "GodatchiHunter",
+      "achieved": 1,
+      "unlocktime": 1797164130,
+      "name": "Godatchi Hunter",
+      "description": "Kill 1500 Godatchi enemies."
+    },
+    {
+      "apiname": "BoomerangHunter",
+      "achieved": 1,
+      "unlocktime": 1797165875,
+      "name": "Boomerang Hunter",
+      "description": "Kill 1000 Boomerang Skeleton enemies."
+    },
+    {
+      "apiname": "DevilipHunter",
+      "achieved": 1,
+      "unlocktime": 1797168762,
+      "name": "Devilip Hunter",
+      "description": "Kill 500 Devil Lip enemies."
+    },
+    {
+      "apiname": "HellHoundHunter",
+      "achieved": 1,
+      "unlocktime": 1797172069,
+      "name": "Hell Hound Hunter",
+      "description": "Kill 1500 Hell Hounds enemies."
+    },
+    {
+      "apiname": "EarthSlimeHunter",
+      "achieved": 1,
+      "unlocktime": 1797174172,
+      "name": "Earth Slime Hunter",
+      "description": "Kill 500 Earth Slime enemies."
+    },
+    {
+      "apiname": "AngelHunter",
+      "achieved": 1,
+      "unlocktime": 1797170025,
+      "name": "Angel Hunter",
+      "description": "Watch all of Cerberus' introductory chapters."
     }
   ]
 }
