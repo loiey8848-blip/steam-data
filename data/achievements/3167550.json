@@ -3,9 +3,9 @@
   "appid": 3167550,
   "game": "Tiny Pasture",
   "total": 55,
-  "unlocked": 42,
-  "percent": 76.4,
-  "updated_at_utc": "2026-09-15T06:53:27.114778+00:00",
+  "unlocked": 53,
+  "percent": 96.4,
+  "updated_at_utc": "2026-12-13T01:52:29.594033+00:00",
   "achievements": [
     {
       "apiname": "ACH_ANIMAL_ADULT_0",
@@ -30,8 +30,8 @@
     },
     {
       "apiname": "ACH_ANIMAL_ADULT_3",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797121975,
       "name": "Super Pasture Keeper",
       "description": "Raise a total of 500 animals to adulthood"
     },
@@ -156,22 +156,22 @@
     },
     {
       "apiname": "ACH_ANIMAL_ALL_COLOR_RAINBOW_1",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797113329,
       "name": "Encyclopedia Collector: Alpaca",
       "description": "Unlock all alpaca colors in the encyclopedia and raise them to the highest quality"
     },
     {
       "apiname": "ACH_ANIMAL_ALL_COLOR_RAINBOW_2",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797105224,
       "name": "Encyclopedia Collector: Fox",
       "description": "Unlock all fox colors in the encyclopedia and raise them to the highest quality"
     },
     {
       "apiname": "ACH_ANIMAL_ALL_COLOR_RAINBOW_3",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797109067,
       "name": "Encyclopedia Collector: Parrot",
       "description": "Unlock all parrot colors in the encyclopedia and raise them to the highest quality"
     },
@@ -184,22 +184,22 @@
     },
     {
       "apiname": "ACH_ANIMAL_ALL_COLOR_RAINBOW_5",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797099099,
       "name": "Encyclopedia Collector: Hamster",
       "description": "Unlock all hamster colors in the encyclopedia and raise them to the highest quality"
     },
     {
       "apiname": "ACH_ANIMAL_ALL_COLOR_RAINBOW_6",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797101681,
       "name": "Encyclopedia Collector: Chicken",
       "description": "Unlock all chicken colors in the encyclopedia and raise them to the highest quality"
     },
     {
       "apiname": "ACH_ANIMAL_ALL_COLOR_RAINBOW_7",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797094233,
       "name": "Encyclopedia Collector: Capybara",
       "description": "Unlock all capybara colors in the encyclopedia and raise them to the highest quality"
     },
@@ -212,22 +212,22 @@
     },
     {
       "apiname": "ACH_ANIMAL_ALL_COLOR_RAINBOW_9",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797096336,
       "name": "Encyclopedia Collector: Red Panda",
       "description": "Unlock all red panda colors in the encyclopedia and raise them to the highest quality"
     },
     {
       "apiname": "ACH_ANIMAL_ALL_COLOR_RAINBOW_10",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797125277,
       "name": "Encyclopedia Collector: Ghostie",
       "description": "Unlock all ghostie colors in the encyclopedia and raise them to the highest quality"
     },
     {
       "apiname": "ACH_ANIMAL_ALL_COLOR_RAINBOW_11",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797118012,
       "name": "Encyclopedia Collector: Slime",
       "description": "Unlock all slime colors in the encyclopedia and raise them to the highest quality"
     },
@@ -317,8 +317,8 @@
     },
     {
       "apiname": "ACH_DEPOT_UNLOCK_1",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797092850,
       "name": "Storage Master",
       "description": "Unlock all warehouses in the Pasture"
     },

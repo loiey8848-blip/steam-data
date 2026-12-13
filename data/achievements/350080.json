@@ -1,0 +1,361 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 350080,
+  "game": "Wolfenstein: The Old Blood ",
+  "total": 50,
+  "unlocked": 34,
+  "percent": 68.0,
+  "updated_at_utc": "2026-12-13T01:49:36.383724+00:00",
+  "achievements": [
+    {
+      "apiname": "ach_1",
+      "achieved": 1,
+      "unlocktime": 1797085914,
+      "name": "Undercover",
+      "description": "Infiltrate Castle Wolfenstein"
+    },
+    {
+      "apiname": "ach_2",
+      "achieved": 1,
+      "unlocktime": 1797106066,
+      "name": "Freedom",
+      "description": "Escape Castle Wolfenstein"
+    },
+    {
+      "apiname": "ach_3",
+      "achieved": 1,
+      "unlocktime": 1797110216,
+      "name": "Revenge",
+      "description": "Complete part one"
+    },
+    {
+      "apiname": "ach_4",
+      "achieved": 1,
+      "unlocktime": 1797117129,
+      "name": "Kessler saved",
+      "description": "Choose to save Kessler"
+    },
+    {
+      "apiname": "ach_5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Annette saved",
+      "description": "Choose to save Annette"
+    },
+    {
+      "apiname": "ach_6",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Hero",
+      "description": "Complete game on any difficulty"
+    },
+    {
+      "apiname": "ach_7",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Super hero",
+      "description": "Complete game on I AM DEATH INCARNATE! (or ÜBER)"
+    },
+    {
+      "apiname": "ach_8",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Über hero",
+      "description": "Complete game on ÜBER"
+    },
+    {
+      "apiname": "ach_9",
+      "achieved": 1,
+      "unlocktime": 1797125915,
+      "name": "Die, Grösse, die!",
+      "description": "Complete all nightmare levels"
+    },
+    {
+      "apiname": "ach_10",
+      "achieved": 1,
+      "unlocktime": 1797084889,
+      "name": "German Alps nightmare",
+      "description": "Complete the prologue nightmare"
+    },
+    {
+      "apiname": "ach_11",
+      "achieved": 1,
+      "unlocktime": 1797093019,
+      "name": "Prison nightmare",
+      "description": "Complete the nightmare in chapter 1"
+    },
+    {
+      "apiname": "ach_12",
+      "achieved": 1,
+      "unlocktime": 1797096025,
+      "name": "Docks nightmare",
+      "description": "Complete the nightmare in chapter 2"
+    },
+    {
+      "apiname": "ach_13",
+      "achieved": 1,
+      "unlocktime": 1797100655,
+      "name": "Wolfenstein Keep nightmare",
+      "description": "Complete the nightmare in chapter 3"
+    },
+    {
+      "apiname": "ach_14",
+      "achieved": 1,
+      "unlocktime": 1797108231,
+      "name": "Escape! nightmare",
+      "description": "Complete the nightmare in chapter 4"
+    },
+    {
+      "apiname": "ach_15",
+      "achieved": 1,
+      "unlocktime": 1797113041,
+      "name": "Wulfburg nightmare",
+      "description": "Complete the nightmare in chapter 5"
+    },
+    {
+      "apiname": "ach_16",
+      "achieved": 1,
+      "unlocktime": 1797116046,
+      "name": "Ruins nightmare",
+      "description": "Complete the nightmare in chapter 6"
+    },
+    {
+      "apiname": "ach_17",
+      "achieved": 1,
+      "unlocktime": 1797119111,
+      "name": "Old town nightmare",
+      "description": "Complete the nightmare in chapter 7"
+    },
+    {
+      "apiname": "ach_18",
+      "achieved": 1,
+      "unlocktime": 1797125915,
+      "name": "Guten tag!",
+      "description": "Complete the nightmare boss level"
+    },
+    {
+      "apiname": "ach_19",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Research centre combat master",
+      "description": "Achieve gold medal for this challenge map"
+    },
+    {
+      "apiname": "ach_20",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Prison docks combat master",
+      "description": "Achieve gold medal for this challenge map"
+    },
+    {
+      "apiname": "ach_21",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Keep foyer combat master",
+      "description": "Achieve gold medal for this challenge map"
+    },
+    {
+      "apiname": "ach_22",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Cable car platform combat master",
+      "description": "Achieve gold medal for this challenge map"
+    },
+    {
+      "apiname": "ach_23",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Caves combat master",
+      "description": "Achieve gold medal for this challenge map"
+    },
+    {
+      "apiname": "ach_24",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Paderborn bridge combat master",
+      "description": "Achieve gold medal for this challenge map"
+    },
+    {
+      "apiname": "ach_25",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Wulfburg square combat master",
+      "description": "Achieve gold medal for this challenge map"
+    },
+    {
+      "apiname": "ach_26",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Workshop combat master",
+      "description": "Achieve gold medal for this challenge map"
+    },
+    {
+      "apiname": "ach_27",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Bathhouse combat master",
+      "description": "Achieve gold medal for this challenge map"
+    },
+    {
+      "apiname": "ach_28",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Graveyard combat master",
+      "description": "Achieve gold medal for this challenge map"
+    },
+    {
+      "apiname": "ach_29",
+      "achieved": 1,
+      "unlocktime": 1797108953,
+      "name": "Paperboy",
+      "description": "Collect 5 letters"
+    },
+    {
+      "apiname": "ach_30",
+      "achieved": 1,
+      "unlocktime": 1797123986,
+      "name": "Postman",
+      "description": "Collect all letters"
+    },
+    {
+      "apiname": "ach_31",
+      "achieved": 1,
+      "unlocktime": 1797093802,
+      "name": "All that glitters",
+      "description": "Collect 8 gold items"
+    },
+    {
+      "apiname": "ach_32",
+      "achieved": 1,
+      "unlocktime": 1797096927,
+      "name": "Glittering gold",
+      "description": "Collect 16 gold items"
+    },
+    {
+      "apiname": "ach_33",
+      "achieved": 1,
+      "unlocktime": 1797106908,
+      "name": "The ecstasy of gold",
+      "description": "Collect 32 gold items"
+    },
+    {
+      "apiname": "ach_34",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Gold master",
+      "description": "Collect 64 gold items"
+    },
+    {
+      "apiname": "ach_35",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Eagle Eye",
+      "description": "Unlock the Eagle Eye perk"
+    },
+    {
+      "apiname": "ach_36",
+      "achieved": 1,
+      "unlocktime": 1797087237,
+      "name": "Health upgrade I",
+      "description": "Unlock the Health upgrade I perk"
+    },
+    {
+      "apiname": "ach_37",
+      "achieved": 1,
+      "unlocktime": 1797087902,
+      "name": "Health upgrade II",
+      "description": "Unlock the Health upgrade II perk"
+    },
+    {
+      "apiname": "ach_38",
+      "achieved": 1,
+      "unlocktime": 1797089045,
+      "name": "Health upgrade III",
+      "description": "Unlock the Health upgrade III perk"
+    },
+    {
+      "apiname": "ach_39",
+      "achieved": 1,
+      "unlocktime": 1797098913,
+      "name": "Armor upgrade I",
+      "description": "Unlock the Armor upgrade I perk"
+    },
+    {
+      "apiname": "ach_40",
+      "achieved": 1,
+      "unlocktime": 1797119654,
+      "name": "Armor upgrade II",
+      "description": "Unlock the Armor upgrade II perk"
+    },
+    {
+      "apiname": "ach_41",
+      "achieved": 1,
+      "unlocktime": 1797111298,
+      "name": "Ammunition upgrade",
+      "description": "Unlock the Ammunition upgrade perk"
+    },
+    {
+      "apiname": "ach_42",
+      "achieved": 1,
+      "unlocktime": 1797120616,
+      "name": "Grenade belt",
+      "description": "Unlock the Grenade belt perk"
+    },
+    {
+      "apiname": "ach_43",
+      "achieved": 1,
+      "unlocktime": 1797102940,
+      "name": "Vampire",
+      "description": "Unlock the Vampire perk"
+    },
+    {
+      "apiname": "ach_44",
+      "achieved": 1,
+      "unlocktime": 1797121639,
+      "name": "Kampfpistole ammo storage upgrade",
+      "description": "Unlock the Kampfpistole ammo storage upgrade perk"
+    },
+    {
+      "apiname": "ach_45",
+      "achieved": 1,
+      "unlocktime": 1797098070,
+      "name": "Schockhammer clip upgrade",
+      "description": "Unlock the Schockhammer clip upgrade perk"
+    },
+    {
+      "apiname": "ach_46",
+      "achieved": 1,
+      "unlocktime": 1797103783,
+      "name": "Bombenschuss clip upgrade",
+      "description": "Unlock the Bombenschuss clip upgrade perk"
+    },
+    {
+      "apiname": "ach_47",
+      "achieved": 1,
+      "unlocktime": 1797122241,
+      "name": "Carry heavy machinegun",
+      "description": "Unlock the Carry heavy machinegun perk"
+    },
+    {
+      "apiname": "ach_48",
+      "achieved": 1,
+      "unlocktime": 1797123024,
+      "name": "Reload mash",
+      "description": "Unlock the Reload mash perk"
+    },
+    {
+      "apiname": "ach_49",
+      "achieved": 1,
+      "unlocktime": 1797101618,
+      "name": "Quick turn",
+      "description": "Unlock the Quick turn perk"
+    },
+    {
+      "apiname": "ach_50",
+      "achieved": 1,
+      "unlocktime": 1797113943,
+      "name": "Tough Skin",
+      "description": "Unlock the Tough Skin perk"
+    }
+  ]
+}

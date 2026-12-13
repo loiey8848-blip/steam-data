@@ -3,9 +3,9 @@
   "appid": 731040,
   "game": "The Invincible",
   "total": 29,
-  "unlocked": 22,
-  "percent": 75.9,
-  "updated_at_utc": "2026-12-12T09:12:22.696467+00:00",
+  "unlocked": 29,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-13T01:50:31.139452+00:00",
   "achievements": [
     {
       "apiname": "AchvReachCamp",
@@ -121,8 +121,8 @@
     },
     {
       "apiname": "AchvAssertive",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797079662,
       "name": "On her own",
       "description": ""
     },
@@ -156,22 +156,22 @@
     },
     {
       "apiname": "AchvPutAsleep",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797068977,
       "name": "Strong objection",
       "description": ""
     },
     {
       "apiname": "AchvEvacuate",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797072020,
       "name": "Evacuation",
       "description": ""
     },
     {
       "apiname": "AchvNest",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797067414,
       "name": "Innate curiosity",
       "description": ""
     },
@@ -184,22 +184,22 @@
     },
     {
       "apiname": "AchvBombing",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797070239,
       "name": "Violent solution",
       "description": ""
     },
     {
       "apiname": "AchvDoom",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797083808,
       "name": "The Invincible",
       "description": ""
     },
     {
       "apiname": "AchvLeavesNoManBehind2",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797070722,
       "name": "I leave no man behind (no exceptions)",
       "description": ""
     },

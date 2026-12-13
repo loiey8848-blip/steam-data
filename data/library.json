@@ -1,8 +1,36 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-12T09:14:12.796596+00:00",
-  "owned_games": 1764,
-  "new_games": [],
+  "updated_at_utc": "2026-12-13T01:52:31.027723+00:00",
+  "owned_games": 1767,
+  "new_games": [
+    {
+      "appid": 2418520,
+      "name": "Farm Together 2",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 5467120,
+      "name": "GEARSMITH",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
+      "appid": 2590240,
+      "name": "METRO 2039",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    }
+  ],
   "games": [
     {
       "appid": 3768760,
@@ -4496,6 +4524,15 @@
       "recent": false
     },
     {
+      "appid": 2418520,
+      "name": "Farm Together 2",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
       "appid": 1031270,
       "name": "Farming Life",
       "playtime_minutes": 0,
@@ -5052,6 +5089,15 @@
       "last_played_unix": 1796047522,
       "last_played_utc": "2026-11-30T14:05:22+00:00",
       "recent": true
+    },
+    {
+      "appid": 5467120,
+      "name": "GEARSMITH",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
     },
     {
       "appid": 735290,
@@ -8066,6 +8112,15 @@
       "playtime_hours": 1.7,
       "last_played_unix": 1647188837,
       "last_played_utc": "2022-03-13T16:27:17+00:00",
+      "recent": false
+    },
+    {
+      "appid": 2590240,
+      "name": "METRO 2039",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
       "recent": false
     },
     {
@@ -12670,10 +12725,10 @@
     {
       "appid": 3678970,
       "name": "TBH: Task Bar Hero",
-      "playtime_minutes": 6021,
-      "playtime_hours": 100.3,
-      "last_played_unix": 1797065845,
-      "last_played_utc": "2026-12-12T08:57:25+00:00",
+      "playtime_minutes": 7002,
+      "playtime_hours": 116.7,
+      "last_played_unix": 1797124916,
+      "last_played_utc": "2026-12-13T01:21:56+00:00",
       "recent": true
     },
     {
@@ -13291,10 +13346,10 @@
     {
       "appid": 731040,
       "name": "The Invincible",
-      "playtime_minutes": 466,
-      "playtime_hours": 7.8,
-      "last_played_unix": 1797065845,
-      "last_played_utc": "2026-12-12T08:57:25+00:00",
+      "playtime_minutes": 762,
+      "playtime_hours": 12.7,
+      "last_played_unix": 1797083811,
+      "last_played_utc": "2026-12-12T13:56:51+00:00",
       "recent": true
     },
     {
@@ -14038,11 +14093,11 @@
     {
       "appid": 3167550,
       "name": "Tiny Pasture",
-      "playtime_minutes": 3247,
-      "playtime_hours": 54.1,
-      "last_played_unix": 1776845225,
-      "last_played_utc": "2026-04-22T08:07:05+00:00",
-      "recent": false
+      "playtime_minutes": 3791,
+      "playtime_hours": 63.2,
+      "last_played_unix": 1797125046,
+      "last_played_utc": "2026-12-13T01:24:06+00:00",
+      "recent": true
     },
     {
       "appid": 1286680,
@@ -15280,10 +15335,10 @@
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_minutes": 5684,
-      "playtime_hours": 94.7,
-      "last_played_unix": 1797065845,
-      "last_played_utc": "2026-12-12T08:57:25+00:00",
+      "playtime_minutes": 6666,
+      "playtime_hours": 111.1,
+      "last_played_unix": 1797124916,
+      "last_played_utc": "2026-12-13T01:21:56+00:00",
       "recent": true
     },
     {
@@ -15379,11 +15434,11 @@
     {
       "appid": 350080,
       "name": "Wolfenstein: The Old Blood ",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 644,
+      "playtime_hours": 10.7,
+      "last_played_unix": 1797125044,
+      "last_played_utc": "2026-12-13T01:24:04+00:00",
+      "recent": true
     },
     {
       "appid": 1056960,
