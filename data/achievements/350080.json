@@ -3,9 +3,9 @@
   "appid": 350080,
   "game": "Wolfenstein: The Old Blood ",
   "total": 50,
-  "unlocked": 38,
-  "percent": 76.0,
-  "updated_at_utc": "2026-12-13T15:35:11.604909+00:00",
+  "unlocked": 50,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-14T06:06:45.775680+00:00",
   "achievements": [
     {
       "apiname": "ach_1",
@@ -37,8 +37,8 @@
     },
     {
       "apiname": "ach_5",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797177273,
       "name": "Annette saved",
       "description": "Choose to save Annette"
     },
@@ -135,71 +135,71 @@
     },
     {
       "apiname": "ach_19",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797181262,
       "name": "Research centre combat master",
       "description": "Achieve gold medal for this challenge map"
     },
     {
       "apiname": "ach_20",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797183424,
       "name": "Prison docks combat master",
       "description": "Achieve gold medal for this challenge map"
     },
     {
       "apiname": "ach_21",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797185527,
       "name": "Keep foyer combat master",
       "description": "Achieve gold medal for this challenge map"
     },
     {
       "apiname": "ach_22",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797188229,
       "name": "Cable car platform combat master",
       "description": "Achieve gold medal for this challenge map"
     },
     {
       "apiname": "ach_23",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797193095,
       "name": "Caves combat master",
       "description": "Achieve gold medal for this challenge map"
     },
     {
       "apiname": "ach_24",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797193095,
       "name": "Paderborn bridge combat master",
       "description": "Achieve gold medal for this challenge map"
     },
     {
       "apiname": "ach_25",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797195378,
       "name": "Wulfburg square combat master",
       "description": "Achieve gold medal for this challenge map"
     },
     {
       "apiname": "ach_26",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797198200,
       "name": "Workshop combat master",
       "description": "Achieve gold medal for this challenge map"
     },
     {
       "apiname": "ach_27",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797200783,
       "name": "Bathhouse combat master",
       "description": "Achieve gold medal for this challenge map"
     },
     {
       "apiname": "ach_28",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797204026,
       "name": "Graveyard combat master",
       "description": "Achieve gold medal for this challenge map"
     },
@@ -247,8 +247,8 @@
     },
     {
       "apiname": "ach_35",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797178536,
       "name": "Eagle Eye",
       "description": "Unlock the Eagle Eye perk"
     },

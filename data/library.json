@@ -1,36 +1,8 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-13T15:38:02.586602+00:00",
+  "updated_at_utc": "2026-12-14T06:09:34.557521+00:00",
   "owned_games": 1770,
-  "new_games": [
-    {
-      "appid": 5258340,
-      "name": "One Million Coins",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 5266240,
-      "name": "Potato Please",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    },
-    {
-      "appid": 5472080,
-      "name": "SHRED A BILLION",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    }
-  ],
+  "new_games": [],
   "games": [
     {
       "appid": 3768760,
@@ -2546,10 +2518,10 @@
     {
       "appid": 3321460,
       "name": "Crimson Desert Enhanced",
-      "playtime_minutes": 11054,
-      "playtime_hours": 184.2,
-      "last_played_unix": 1797163609,
-      "last_played_utc": "2026-12-13T12:06:49+00:00",
+      "playtime_minutes": 11065,
+      "playtime_hours": 184.4,
+      "last_played_unix": 1797182258,
+      "last_played_utc": "2026-12-13T17:17:38+00:00",
       "recent": true
     },
     {
@@ -4809,7 +4781,7 @@
       "playtime_hours": 17.5,
       "last_played_unix": 1795977881,
       "last_played_utc": "2026-11-29T18:44:41+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 2720280,
@@ -15461,10 +15433,10 @@
     {
       "appid": 350080,
       "name": "Wolfenstein: The Old Blood ",
-      "playtime_minutes": 712,
-      "playtime_hours": 11.9,
-      "last_played_unix": 1797176010,
-      "last_played_utc": "2026-12-13T15:33:30+00:00",
+      "playtime_minutes": 1174,
+      "playtime_hours": 19.6,
+      "last_played_unix": 1797204030,
+      "last_played_utc": "2026-12-13T23:20:30+00:00",
       "recent": true
     },
     {

@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-13T15:38:02.586602+00:00",
+  "updated_at_utc": "2026-12-14T06:09:34.557521+00:00",
   "games": [
     {
       "appid": 4634570,
@@ -20,17 +20,6 @@
       "playtime_forever": 2235,
       "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
       "playtime_windows_forever": 2235,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2350790,
-      "name": "Moonlighter 2: The Endless Vault",
-      "playtime_2weeks": 1702,
-      "playtime_forever": 2466,
-      "img_icon_url": "d81f04ab67d598bcf786925d7c9295dac67d070f",
-      "playtime_windows_forever": 2466,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -80,6 +69,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 350080,
+      "name": "Wolfenstein: The Old Blood ",
+      "playtime_2weeks": 1174,
+      "playtime_forever": 1174,
+      "img_icon_url": "e45bc4d7a8233546c74f1cbba4e7d7a02bfc53a0",
+      "playtime_windows_forever": 1174,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1598780,
       "name": "Silly Polly Beast",
       "playtime_2weeks": 1120,
@@ -97,6 +97,17 @@
       "playtime_forever": 966,
       "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
       "playtime_windows_forever": 966,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2350790,
+      "name": "Moonlighter 2: The Endless Vault",
+      "playtime_2weeks": 902,
+      "playtime_forever": 2466,
+      "img_icon_url": "d81f04ab67d598bcf786925d7c9295dac67d070f",
+      "playtime_windows_forever": 2466,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -124,17 +135,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 350080,
-      "name": "Wolfenstein: The Old Blood ",
-      "playtime_2weeks": 712,
-      "playtime_forever": 712,
-      "img_icon_url": "e45bc4d7a8233546c74f1cbba4e7d7a02bfc53a0",
-      "playtime_windows_forever": 712,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 820540,
       "name": "Bloodroots",
       "playtime_2weeks": 663,
@@ -152,17 +152,6 @@
       "playtime_forever": 3838,
       "img_icon_url": "f71b6fbdab14f65f2d84e86d382bbfe2f37c242f",
       "playtime_windows_forever": 3838,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 562260,
-      "name": "WAVESHAPER",
-      "playtime_2weeks": 387,
-      "playtime_forever": 387,
-      "img_icon_url": "6b505f92f863977b2c1451a770e7b6f2a6308435",
-      "playtime_windows_forever": 387,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -223,6 +212,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 562260,
+      "name": "WAVESHAPER",
+      "playtime_2weeks": 219,
+      "playtime_forever": 387,
+      "img_icon_url": "6b505f92f863977b2c1451a770e7b6f2a6308435",
+      "playtime_windows_forever": 387,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 2738080,
       "name": "洞石火",
       "playtime_2weeks": 196,
@@ -240,17 +240,6 @@
       "playtime_forever": 170,
       "img_icon_url": "1480aaf1d4064636ed356d75a696de5f1216b730",
       "playtime_windows_forever": 170,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1298140,
-      "name": "Fobia - St. Dinfna Hotel",
-      "playtime_2weeks": 170,
-      "playtime_forever": 1051,
-      "img_icon_url": "ced55561576d98a21322c1f3435ef40337a41e43",
-      "playtime_windows_forever": 1051,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -311,9 +300,20 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1629520,
+      "name": "A Little to the Left",
+      "playtime_2weeks": 65,
+      "playtime_forever": 181,
+      "img_icon_url": "e783c2eadbfd7887a3c75a9f5e8ae60ef7296b90",
+      "playtime_windows_forever": 181,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3010850,
       "name": "Gears of War: E-Day",
-      "playtime_2weeks": 79,
+      "playtime_2weeks": 60,
       "playtime_forever": 79,
       "img_icon_url": "53a324b2edd5bccb96e8e9e6066dad6820e1e809",
       "playtime_windows_forever": 79,
@@ -322,12 +322,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1629520,
-      "name": "A Little to the Left",
-      "playtime_2weeks": 65,
-      "playtime_forever": 181,
-      "img_icon_url": "e783c2eadbfd7887a3c75a9f5e8ae60ef7296b90",
-      "playtime_windows_forever": 181,
+      "appid": 3321460,
+      "name": "Crimson Desert Enhanced",
+      "playtime_2weeks": 57,
+      "playtime_forever": 11065,
+      "img_icon_url": "f260267377759a5fea6b651817c9a413c6b562b0",
+      "playtime_windows_forever": 11065,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -350,17 +350,6 @@
       "playtime_forever": 49,
       "img_icon_url": "2ea34baa3c6ac93489044273fc87eedc4c59106f",
       "playtime_windows_forever": 49,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3321460,
-      "name": "Crimson Desert Enhanced",
-      "playtime_2weeks": 45,
-      "playtime_forever": 11054,
-      "img_icon_url": "f260267377759a5fea6b651817c9a413c6b562b0",
-      "playtime_windows_forever": 11054,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
