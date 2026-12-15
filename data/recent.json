@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-14T06:09:34.557521+00:00",
+  "updated_at_utc": "2026-12-15T04:35:25.319441+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 6719,
-      "playtime_forever": 6722,
+      "playtime_2weeks": 6721,
+      "playtime_forever": 7141,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 6722,
+      "playtime_windows_forever": 7141,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -25,6 +25,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 3678970,
+      "name": "TBH: Task Bar Hero",
+      "playtime_2weeks": 1884,
+      "playtime_forever": 7477,
+      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
+      "playtime_windows_forever": 7477,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 2510710,
       "name": "Kunitsu-Gami: Path of the Goddess",
       "playtime_2weeks": 1476,
@@ -36,23 +47,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3678970,
-      "name": "TBH: Task Bar Hero",
-      "playtime_2weeks": 1465,
-      "playtime_forever": 7058,
-      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
-      "playtime_windows_forever": 7058,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1693980,
       "name": "Dead Space",
       "playtime_2weeks": 1413,
       "playtime_forever": 1901,
       "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
       "playtime_windows_forever": 1901,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 883710,
+      "name": "Resident Evil 2",
+      "playtime_2weeks": 1278,
+      "playtime_forever": 1352,
+      "img_icon_url": "86ef2fdebeced746313994ccf2d7afb1f2887bf0",
+      "playtime_windows_forever": 1352,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -102,17 +113,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2350790,
-      "name": "Moonlighter 2: The Endless Vault",
-      "playtime_2weeks": 902,
-      "playtime_forever": 2466,
-      "img_icon_url": "d81f04ab67d598bcf786925d7c9295dac67d070f",
-      "playtime_windows_forever": 2466,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 731040,
       "name": "The Invincible",
       "playtime_2weeks": 762,
@@ -157,17 +157,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1269640,
-      "name": "Beacon Pines",
-      "playtime_2weeks": 364,
-      "playtime_forever": 364,
-      "img_icon_url": "2cd30244e8b9a1b4d2a300e560e99bcdfc33f6ff",
-      "playtime_windows_forever": 364,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3372060,
       "name": "Hell Maiden",
       "playtime_2weeks": 354,
@@ -201,34 +190,23 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1269640,
+      "name": "Beacon Pines",
+      "playtime_2weeks": 243,
+      "playtime_forever": 364,
+      "img_icon_url": "2cd30244e8b9a1b4d2a300e560e99bcdfc33f6ff",
+      "playtime_windows_forever": 364,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 4209920,
       "name": "不问凡尘",
       "playtime_2weeks": 222,
       "playtime_forever": 222,
       "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
       "playtime_windows_forever": 222,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 562260,
-      "name": "WAVESHAPER",
-      "playtime_2weeks": 219,
-      "playtime_forever": 387,
-      "img_icon_url": "6b505f92f863977b2c1451a770e7b6f2a6308435",
-      "playtime_windows_forever": 387,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2738080,
-      "name": "洞石火",
-      "playtime_2weeks": 196,
-      "playtime_forever": 196,
-      "img_icon_url": "67fa722af555ba91ed1b8326c09837cbef0a50e3",
-      "playtime_windows_forever": 196,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -311,17 +289,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3010850,
-      "name": "Gears of War: E-Day",
-      "playtime_2weeks": 60,
-      "playtime_forever": 79,
-      "img_icon_url": "53a324b2edd5bccb96e8e9e6066dad6820e1e809",
-      "playtime_windows_forever": 79,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3321460,
       "name": "Crimson Desert Enhanced",
       "playtime_2weeks": 57,
@@ -339,17 +306,6 @@
       "playtime_forever": 316,
       "img_icon_url": "2719eeb5d6bd45fcb1fda066a4e96b71e7b96056",
       "playtime_windows_forever": 57,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2069250,
-      "name": "High On Life 2",
-      "playtime_2weeks": 49,
-      "playtime_forever": 49,
-      "img_icon_url": "2ea34baa3c6ac93489044273fc87eedc4c59106f",
-      "playtime_windows_forever": 49,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -399,12 +355,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1691190,
-      "name": "Rogue Waters",
-      "playtime_2weeks": 7,
-      "playtime_forever": 7,
-      "img_icon_url": "878bee5c8a13bf94a11eab4742c02e7f95175d0f",
-      "playtime_windows_forever": 7,
+      "appid": 4115450,
+      "name": "Phantom Blade Zero",
+      "playtime_2weeks": 2,
+      "playtime_forever": 3067,
+      "img_icon_url": "ce420dc458dd3d7af276f48fbaa44a05876760dc",
+      "playtime_windows_forever": 3067,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -427,6 +383,17 @@
       "playtime_forever": 1,
       "img_icon_url": "7f31495046fc23e7b7842e2d089b9621561a658b",
       "playtime_windows_forever": 1,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 952060,
+      "name": "Resident Evil 3",
+      "playtime_2weeks": 1,
+      "playtime_forever": 257,
+      "img_icon_url": "136b7a39787b0d8df93cf3b757c36ae1eb392784",
+      "playtime_windows_forever": 257,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
