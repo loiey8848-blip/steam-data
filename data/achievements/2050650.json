@@ -3,9 +3,9 @@
   "appid": 2050650,
   "game": "Resident Evil 4",
   "total": 46,
-  "unlocked": 36,
-  "percent": 78.3,
-  "updated_at_utc": "2026-12-16T13:17:24.551989+00:00",
+  "unlocked": 44,
+  "percent": 95.7,
+  "updated_at_utc": "2026-12-16T22:05:55.754676+00:00",
   "achievements": [
     {
       "apiname": "1",
@@ -240,22 +240,22 @@
     },
     {
       "apiname": "34",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797440396,
       "name": "Frugalist",
       "description": "Complete the main story without using a recovery item."
     },
     {
       "apiname": "35",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797440396,
       "name": "Minimalist",
       "description": "Complete the main story using only knives and handguns. (Excluding specific battles.)"
     },
     {
       "apiname": "36",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797440396,
       "name": "Silent Stranger",
       "description": "Complete the main story without talking to the Merchant once."
     },
@@ -282,36 +282,36 @@
     },
     {
       "apiname": "40",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797444299,
       "name": "Giant Slayer",
       "description": ""
     },
     {
       "apiname": "41",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797451562,
       "name": "\"It\" Kept You Busy",
       "description": ""
     },
     {
       "apiname": "42",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797455585,
       "name": "Had Enough of Preachers",
       "description": ""
     },
     {
       "apiname": "43",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797455893,
       "name": "Capable Operative",
       "description": "Complete Separate Ways on Standard mode or higher."
     },
     {
       "apiname": "44",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797455893,
       "name": "Skilled Agent",
       "description": "Complete Separate Ways on Hardcore mode or higher."
     },

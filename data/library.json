@@ -1,8 +1,18 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-16T13:18:09.003832+00:00",
-  "owned_games": 1770,
-  "new_games": [],
+  "updated_at_utc": "2026-12-16T22:06:40.673070+00:00",
+  "owned_games": 1771,
+  "new_games": [
+    {
+      "appid": 3216520,
+      "name": "Sandcastle",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    }
+  ],
   "games": [
     {
       "appid": 3768760,
@@ -9659,7 +9669,7 @@
       "playtime_hours": 2.4,
       "last_played_unix": 1796219162,
       "last_played_utc": "2026-12-02T13:46:02+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 1781010,
@@ -10483,10 +10493,10 @@
     {
       "appid": 2050650,
       "name": "Resident Evil 4",
-      "playtime_minutes": 1859,
-      "playtime_hours": 31.0,
-      "last_played_unix": 1797425353,
-      "last_played_utc": "2026-12-16T12:49:13+00:00",
+      "playtime_minutes": 2399,
+      "playtime_hours": 40.0,
+      "last_played_unix": 1797457761,
+      "last_played_utc": "2026-12-16T21:49:21+00:00",
       "recent": true
     },
     {
@@ -10982,6 +10992,15 @@
       "playtime_hours": 3.0,
       "last_played_unix": 1512912139,
       "last_played_utc": "2017-12-10T13:22:19+00:00",
+      "recent": false
+    },
+    {
+      "appid": 3216520,
+      "name": "Sandcastle",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
       "recent": false
     },
     {
