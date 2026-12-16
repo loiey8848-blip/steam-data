@@ -1,14 +1,25 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-16T01:59:32.236958+00:00",
+  "updated_at_utc": "2026-12-16T13:18:09.003832+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 5498,
+      "playtime_2weeks": 4950,
       "playtime_forever": 7202,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 7202,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 883710,
+      "name": "Resident Evil 2",
+      "playtime_2weeks": 2311,
+      "playtime_forever": 2384,
+      "img_icon_url": "86ef2fdebeced746313994ccf2d7afb1f2887bf0",
+      "playtime_windows_forever": 2384,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -20,17 +31,6 @@
       "playtime_forever": 2235,
       "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
       "playtime_windows_forever": 2235,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 883710,
-      "name": "Resident Evil 2",
-      "playtime_2weeks": 1992,
-      "playtime_forever": 2065,
-      "img_icon_url": "86ef2fdebeced746313994ccf2d7afb1f2887bf0",
-      "playtime_windows_forever": 2065,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -58,6 +58,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 952060,
+      "name": "Resident Evil 3",
+      "playtime_2weeks": 1409,
+      "playtime_forever": 1666,
+      "img_icon_url": "136b7a39787b0d8df93cf3b757c36ae1eb392784",
+      "playtime_windows_forever": 1666,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 2361770,
       "name": "SHINOBI: Art of Vengeance",
       "playtime_2weeks": 1268,
@@ -80,23 +91,23 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2050650,
+      "name": "Resident Evil 4",
+      "playtime_2weeks": 1136,
+      "playtime_forever": 1859,
+      "img_icon_url": "817358b8013c55831ea10d031ef9c0b151110826",
+      "playtime_windows_forever": 1859,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1598780,
       "name": "Silly Polly Beast",
       "playtime_2weeks": 1120,
       "playtime_forever": 1198,
       "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
       "playtime_windows_forever": 1198,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 952060,
-      "name": "Resident Evil 3",
-      "playtime_2weeks": 1090,
-      "playtime_forever": 1347,
-      "img_icon_url": "136b7a39787b0d8df93cf3b757c36ae1eb392784",
-      "playtime_windows_forever": 1347,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -146,34 +157,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2050650,
-      "name": "Resident Evil 4",
-      "playtime_2weeks": 647,
-      "playtime_forever": 1370,
-      "img_icon_url": "817358b8013c55831ea10d031ef9c0b151110826",
-      "playtime_windows_forever": 1370,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3167550,
       "name": "Tiny Pasture",
       "playtime_2weeks": 590,
       "playtime_forever": 3838,
       "img_icon_url": "f71b6fbdab14f65f2d84e86d382bbfe2f37c242f",
       "playtime_windows_forever": 3838,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2510710,
-      "name": "Kunitsu-Gami: Path of the Goddess",
-      "playtime_2weeks": 506,
-      "playtime_forever": 1916,
-      "img_icon_url": "eed34c4514638511aac4fae06d34db86cbf81b55",
-      "playtime_windows_forever": 1916,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -245,17 +234,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1049280,
-      "name": "Pilgrims",
-      "playtime_2weeks": 142,
-      "playtime_forever": 142,
-      "img_icon_url": "1f63c69bbaf23f612d86a507286448a143da7236",
-      "playtime_windows_forever": 142,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 4934370,
       "name": "TV Archive: Tidy Up Together",
       "playtime_2weeks": 128,
@@ -291,10 +269,10 @@
     {
       "appid": 3321460,
       "name": "Crimson Desert Enhanced",
-      "playtime_2weeks": 62,
-      "playtime_forever": 11071,
+      "playtime_2weeks": 63,
+      "playtime_forever": 11072,
       "img_icon_url": "f260267377759a5fea6b651817c9a413c6b562b0",
-      "playtime_windows_forever": 11071,
+      "playtime_windows_forever": 11072,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -306,6 +284,17 @@
       "playtime_forever": 316,
       "img_icon_url": "2719eeb5d6bd45fcb1fda066a4e96b71e7b96056",
       "playtime_windows_forever": 57,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3498700,
+      "name": "Appulse",
+      "playtime_2weeks": 55,
+      "playtime_forever": 55,
+      "img_icon_url": "0ec551e6e9d3706a3b56bf707851f76cfc6a2642",
+      "playtime_windows_forever": 55,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -344,22 +333,22 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4253570,
-      "name": "Reshine",
-      "playtime_2weeks": 15,
-      "playtime_forever": 15,
-      "img_icon_url": "9abe117e38f9abc011c0b33087646be4b30681cf",
-      "playtime_windows_forever": 15,
+      "appid": 1049280,
+      "name": "Pilgrims",
+      "playtime_2weeks": 31,
+      "playtime_forever": 142,
+      "img_icon_url": "1f63c69bbaf23f612d86a507286448a143da7236",
+      "playtime_windows_forever": 142,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1150440,
-      "name": "Aliens: Dark Descent",
+      "appid": 4253570,
+      "name": "Reshine",
       "playtime_2weeks": 15,
       "playtime_forever": 15,
-      "img_icon_url": "97e41160b136c61d7eca33ed195bf53c3158d839",
+      "img_icon_url": "9abe117e38f9abc011c0b33087646be4b30681cf",
       "playtime_windows_forever": 15,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,

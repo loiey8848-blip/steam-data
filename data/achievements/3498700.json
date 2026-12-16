@@ -1,0 +1,319 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 3498700,
+  "game": "Appulse",
+  "total": 44,
+  "unlocked": 3,
+  "percent": 6.8,
+  "updated_at_utc": "2026-12-16T13:18:06.662426+00:00",
+  "achievements": [
+    {
+      "apiname": "achievement_kill_centiped",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Supply Chain Downsized",
+      "description": "Defeat Scaler."
+    },
+    {
+      "apiname": "achievement_kill_crab",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Crustacean Event Liquidated",
+      "description": "Defeat Epsilon."
+    },
+    {
+      "apiname": "achievement_kill_omega",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Hostile Takeover Completed",
+      "description": "Defeat Omega."
+    },
+    {
+      "apiname": "achievement_kill_arachnid",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Arachnophobia Overcame",
+      "description": "Defeat Arachnid."
+    },
+    {
+      "apiname": "achievement_reach_score_total",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Billion-Dollar Valuation",
+      "description": "Reach 1,000,000,000 total score."
+    },
+    {
+      "apiname": "achievement_kill_enemies_total",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Bot Slayer",
+      "description": "Destroy 25,000 enemies in total."
+    },
+    {
+      "apiname": "achievement_expedition_wave_rank_SSS",
+      "achieved": 1,
+      "unlocktime": 1797417351,
+      "name": "Mastery Achieved",
+      "description": "Earn the SSS wave rank at the end of an expedition."
+    },
+    {
+      "apiname": "achievement_stay_in_rain_score",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Total Control",
+      "description": "Stay in a score rain for 10 seconds or longer."
+    },
+    {
+      "apiname": "achievement_reach_very_high_score_expedition",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Reached C-Level",
+      "description": "Reach an expedition score of 50,000,000."
+    },
+    {
+      "apiname": "achievement_win_mothership_03",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Expedition 01: Rubicon",
+      "description": "Win an expedition with the Rubicon mothership."
+    },
+    {
+      "apiname": "achievement_win_mothership_02",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Expedition 02: Eclipse",
+      "description": "Win an expedition with the Eclipse mothership."
+    },
+    {
+      "apiname": "achievement_win_mothership_01",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Expedition 04: Svalinn",
+      "description": "Win an expedition with the Svalinn mothership."
+    },
+    {
+      "apiname": "achievement_finish_tutorial",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Training Complete",
+      "description": "Finish the tutorial."
+    },
+    {
+      "apiname": "achievement_no_drain",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "No Need for a Printer",
+      "description": "Win an expedition without letting T1-LT fall into the drain."
+    },
+    {
+      "apiname": "achievement_special_quest_mothership_03",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Initiate Missile Barrage",
+      "description": "Complete the special mission of the Rubicon mothership."
+    },
+    {
+      "apiname": "achievement_special_quest_mothership_02",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Deploy Lightning Tower",
+      "description": "Complete the special mission of the Eclipse mothership."
+    },
+    {
+      "apiname": "achievement_special_quest_mothership_01",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Operate Tactical Turret",
+      "description": "Complete the special mission of the Svalinn mothership."
+    },
+    {
+      "apiname": "achievement_unlock_all_shuttles",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fleet Monopoly",
+      "description": "Buy all shuttles."
+    },
+    {
+      "apiname": "achievement_unlock_all_abilities",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Disruptive Tactics",
+      "description": "Buy all special abilities."
+    },
+    {
+      "apiname": "achievement_unlock_all_weapons",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Aggressive Negotiations",
+      "description": "Buy all weapons."
+    },
+    {
+      "apiname": "achievement_unlock_everything",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Stock Market Ownership",
+      "description": "Buy everything from the skill tree."
+    },
+    {
+      "apiname": "achievement_highlight_quest_completed",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Employee of the Month",
+      "description": "Complete the highlighted mission 15 times."
+    },
+    {
+      "apiname": "achievement_big_jackpot",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Massive Leverage",
+      "description": "Manage to reach a jackpot multiplier of x15."
+    },
+    {
+      "apiname": "achievement_score_capsule_lvl4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Emerald Nugget",
+      "description": "Destroy a level 4 Score Capsule."
+    },
+    {
+      "apiname": "achievement_reach_high_score_expedition",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Promoted to Manager",
+      "description": "Reach an expedition score of 20,000,000."
+    },
+    {
+      "apiname": "achievement_reach_medium_score_expedition",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Earned Seniority",
+      "description": "Reach an expedition score of 10,000,000."
+    },
+    {
+      "apiname": "achievement_reach_small_score_expedition",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Hired by the Company",
+      "description": "Reach an expedition score of 5,000,000."
+    },
+    {
+      "apiname": "achievement_win_mothership_04",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Expedition 03: Banshee",
+      "description": "Win an expedition with the Banshee mothership."
+    },
+    {
+      "apiname": "achievement_special_quest_mothership_04",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Harvest Overflowing Energy",
+      "description": "Complete the special mission of the Banshee mothership."
+    },
+    {
+      "apiname": "achievement_reach_mega_score_expedition",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "CEO Takeover",
+      "description": "Reach an expedition score of 100,000,000."
+    },
+    {
+      "apiname": "achievement_equip_colt",
+      "achieved": 1,
+      "unlocktime": 1797413641,
+      "name": "Gunslinger",
+      "description": "Equip the Colt once."
+    },
+    {
+      "apiname": "achievement_equip_smg",
+      "achieved": 1,
+      "unlocktime": 1797416024,
+      "name": "Blaster",
+      "description": "Equip the SMG once."
+    },
+    {
+      "apiname": "achievement_equip_shotgun",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Close and Personal",
+      "description": "Equip the Shotgun once."
+    },
+    {
+      "apiname": "achievement_use_nudge_total",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Tilted",
+      "description": "Use the nudge 40 times in total."
+    },
+    {
+      "apiname": "achievement_special_quest_missile_in_run",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Itano Circus",
+      "description": "Activate the Missile Turret of the Rubicon ship 3 times in a single run."
+    },
+    {
+      "apiname": "achievement_complete_capsule_quest",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Collectomania",
+      "description": "Collect all Score Capsules from a mothership."
+    },
+    {
+      "apiname": "achievement_pick_recoil_up_in_single_run",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Controlled Recoil",
+      "description": "Pick up the Recoil Up card three times in a single run."
+    },
+    {
+      "apiname": "achievement_pick_ammo_up_in_single_run",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Bullet Heaven",
+      "description": "Pick up the Ammo Up card three times in a single run."
+    },
+    {
+      "apiname": "achievement_use_ability_in_run",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "One Ball Army",
+      "description": "Use your special ability 12 times in a single run."
+    },
+    {
+      "apiname": "achievement_healing_orbs",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Healing Orbs",
+      "description": "Pick up 50 Healing Orbs in total."
+    },
+    {
+      "apiname": "achievement_alive_balls",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "What am I going to do with all these balls?",
+      "description": "Have at least 6 balls at the same time on your mothership."
+    },
+    {
+      "apiname": "achievement_no_damage_during_wave",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Target Performance Achieved",
+      "description": "Finish a wave without losing a single Core Health Point."
+    },
+    {
+      "apiname": "achievement_multiball_triggered_in_total",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Multiball Mania",
+      "description": "Trigger 10 Multiball in total."
+    },
+    {
+      "apiname": "achievement_shots_during_wave",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Gun Control",
+      "description": "Finish a wave without firing a single time with your weapon."
+    }
+  ]
+}

@@ -3,9 +3,9 @@
   "appid": 2050650,
   "game": "Resident Evil 4",
   "total": 46,
-  "unlocked": 31,
-  "percent": 67.4,
-  "updated_at_utc": "2026-12-16T01:58:46.942465+00:00",
+  "unlocked": 36,
+  "percent": 78.3,
+  "updated_at_utc": "2026-12-16T13:17:24.551989+00:00",
   "achievements": [
     {
       "apiname": "1",
@@ -177,8 +177,8 @@
     },
     {
       "apiname": "25",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797411785,
       "name": "Gun Fanatic",
       "description": "Obtain all weapons."
     },
@@ -205,8 +205,8 @@
     },
     {
       "apiname": "29",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797404282,
       "name": "Mission Accomplished S+",
       "description": "Complete the main story on Standard mode with an S+ rank."
     },
@@ -219,22 +219,22 @@
     },
     {
       "apiname": "31",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797404282,
       "name": "S+ Rank Investigator",
       "description": "Complete the main story on Hardcore mode with an S+ rank."
     },
     {
       "apiname": "32",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797404282,
       "name": "Peerless Agent",
       "description": ""
     },
     {
       "apiname": "33",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797404282,
       "name": "Sprinter",
       "description": "Complete the main story within 8 hours."
     },
