@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-15T04:35:25.319441+00:00",
+  "updated_at_utc": "2026-12-16T01:59:32.236958+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 6721,
-      "playtime_forever": 7141,
+      "playtime_2weeks": 5498,
+      "playtime_forever": 7202,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 7141,
+      "playtime_windows_forever": 7202,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -25,23 +25,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3678970,
-      "name": "TBH: Task Bar Hero",
-      "playtime_2weeks": 1884,
-      "playtime_forever": 7477,
-      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
-      "playtime_windows_forever": 7477,
+      "appid": 883710,
+      "name": "Resident Evil 2",
+      "playtime_2weeks": 1992,
+      "playtime_forever": 2065,
+      "img_icon_url": "86ef2fdebeced746313994ccf2d7afb1f2887bf0",
+      "playtime_windows_forever": 2065,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2510710,
-      "name": "Kunitsu-Gami: Path of the Goddess",
-      "playtime_2weeks": 1476,
-      "playtime_forever": 1916,
-      "img_icon_url": "eed34c4514638511aac4fae06d34db86cbf81b55",
-      "playtime_windows_forever": 1916,
+      "appid": 3678970,
+      "name": "TBH: Task Bar Hero",
+      "playtime_2weeks": 1944,
+      "playtime_forever": 7538,
+      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
+      "playtime_windows_forever": 7538,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -53,17 +53,6 @@
       "playtime_forever": 1901,
       "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
       "playtime_windows_forever": 1901,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 883710,
-      "name": "Resident Evil 2",
-      "playtime_2weeks": 1278,
-      "playtime_forever": 1352,
-      "img_icon_url": "86ef2fdebeced746313994ccf2d7afb1f2887bf0",
-      "playtime_windows_forever": 1352,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -97,6 +86,17 @@
       "playtime_forever": 1198,
       "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
       "playtime_windows_forever": 1198,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 952060,
+      "name": "Resident Evil 3",
+      "playtime_2weeks": 1090,
+      "playtime_forever": 1347,
+      "img_icon_url": "136b7a39787b0d8df93cf3b757c36ae1eb392784",
+      "playtime_windows_forever": 1347,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -146,12 +146,34 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2050650,
+      "name": "Resident Evil 4",
+      "playtime_2weeks": 647,
+      "playtime_forever": 1370,
+      "img_icon_url": "817358b8013c55831ea10d031ef9c0b151110826",
+      "playtime_windows_forever": 1370,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3167550,
       "name": "Tiny Pasture",
       "playtime_2weeks": 590,
       "playtime_forever": 3838,
       "img_icon_url": "f71b6fbdab14f65f2d84e86d382bbfe2f37c242f",
       "playtime_windows_forever": 3838,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2510710,
+      "name": "Kunitsu-Gami: Path of the Goddess",
+      "playtime_2weeks": 506,
+      "playtime_forever": 1916,
+      "img_icon_url": "eed34c4514638511aac4fae06d34db86cbf81b55",
+      "playtime_windows_forever": 1916,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -185,17 +207,6 @@
       "playtime_forever": 1117,
       "img_icon_url": "dbc0f0af8d59826ff370f613098192e11609e8f4",
       "playtime_windows_forever": 1117,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1269640,
-      "name": "Beacon Pines",
-      "playtime_2weeks": 243,
-      "playtime_forever": 364,
-      "img_icon_url": "2cd30244e8b9a1b4d2a300e560e99bcdfc33f6ff",
-      "playtime_windows_forever": 364,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -278,23 +289,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1629520,
-      "name": "A Little to the Left",
-      "playtime_2weeks": 65,
-      "playtime_forever": 181,
-      "img_icon_url": "e783c2eadbfd7887a3c75a9f5e8ae60ef7296b90",
-      "playtime_windows_forever": 181,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3321460,
       "name": "Crimson Desert Enhanced",
-      "playtime_2weeks": 57,
-      "playtime_forever": 11065,
+      "playtime_2weeks": 62,
+      "playtime_forever": 11071,
       "img_icon_url": "f260267377759a5fea6b651817c9a413c6b562b0",
-      "playtime_windows_forever": 11065,
+      "playtime_windows_forever": 11071,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -306,6 +306,28 @@
       "playtime_forever": 316,
       "img_icon_url": "2719eeb5d6bd45fcb1fda066a4e96b71e7b96056",
       "playtime_windows_forever": 57,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 5467120,
+      "name": "GEARSMITH",
+      "playtime_2weeks": 53,
+      "playtime_forever": 53,
+      "img_icon_url": "b9b771f3be95f60e2e5b6a3a829a152f6a5ab79c",
+      "playtime_windows_forever": 53,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1629520,
+      "name": "A Little to the Left",
+      "playtime_2weeks": 43,
+      "playtime_forever": 181,
+      "img_icon_url": "e783c2eadbfd7887a3c75a9f5e8ae60ef7296b90",
+      "playtime_windows_forever": 181,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -383,17 +405,6 @@
       "playtime_forever": 1,
       "img_icon_url": "7f31495046fc23e7b7842e2d089b9621561a658b",
       "playtime_windows_forever": 1,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 952060,
-      "name": "Resident Evil 3",
-      "playtime_2weeks": 1,
-      "playtime_forever": 257,
-      "img_icon_url": "136b7a39787b0d8df93cf3b757c36ae1eb392784",
-      "playtime_windows_forever": 257,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

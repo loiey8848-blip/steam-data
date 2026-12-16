@@ -3,9 +3,9 @@
   "appid": 883710,
   "game": "Resident Evil 2",
   "total": 44,
-  "unlocked": 43,
-  "percent": 97.7,
-  "updated_at_utc": "2026-12-15T04:33:47.114515+00:00",
+  "unlocked": 44,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-16T01:57:59.286872+00:00",
   "achievements": [
     {
       "apiname": "NEW_ACHIEVEMENT_1_1",
@@ -296,8 +296,8 @@
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_42",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797309656,
       "name": "Hell of a Sheriff",
       "description": ""
     },

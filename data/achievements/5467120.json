@@ -1,0 +1,179 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 5467120,
+  "game": "GEARSMITH",
+  "total": 24,
+  "unlocked": 7,
+  "percent": 29.2,
+  "updated_at_utc": "2026-12-16T01:59:32.158584+00:00",
+  "achievements": [
+    {
+      "apiname": "FIRST_DEATH",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "First Fall",
+      "description": "Fall once on an expedition."
+    },
+    {
+      "apiname": "FIRST_VICTORY",
+      "achieved": 1,
+      "unlocktime": 1797312894,
+      "name": "First Clear",
+      "description": "Clear all four regions and take the last exit."
+    },
+    {
+      "apiname": "BOSS_BUTCHER",
+      "achieved": 1,
+      "unlocktime": 1797312254,
+      "name": "The Pit Butcher Falls",
+      "description": "Defeat the Pit Butcher, the boss of the Glenburg Cellar."
+    },
+    {
+      "apiname": "BOSS_WARLORD",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Grove Warlord Falls",
+      "description": "Defeat the Grove Warlord, the boss of the Urga Woods."
+    },
+    {
+      "apiname": "BOSS_DIGGER",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Abyss Mother Falls",
+      "description": "Defeat the Abyss Mother, the boss of the Vess Isles."
+    },
+    {
+      "apiname": "BOSS_CARAVAN",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Caravan Master Falls",
+      "description": "Defeat the Caravan Master, the boss of the Red Sand Road."
+    },
+    {
+      "apiname": "CLEAR_NIGHTMARE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Clear on Nightmare",
+      "description": "Clear a run on Nightmare or higher."
+    },
+    {
+      "apiname": "PURE_LINE",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "One Weapon Kind",
+      "description": "Clear a run holding only one kind of weapon."
+    },
+    {
+      "apiname": "DUAL_LINES",
+      "achieved": 1,
+      "unlocktime": 1797312894,
+      "name": "Two Weapon Kinds",
+      "description": "Clear a run with two kinds of weapon, each in hand for at least 30% of the fighting."
+    },
+    {
+      "apiname": "SWIFT_CLEAR",
+      "achieved": 1,
+      "unlocktime": 1797312894,
+      "name": "Clear in an Hour",
+      "description": "Clear a run in 60 minutes of play or less."
+    },
+    {
+      "apiname": "FORGE_PLUS_10",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Forged to +10",
+      "description": "Enhance an item to +10."
+    },
+    {
+      "apiname": "FORGE_100",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Forge 100 Times",
+      "description": "Enhance 100 times in total at the forge and the smith."
+    },
+    {
+      "apiname": "FIRST_LEGEND",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "First Legendary",
+      "description": "Pick up a legendary item."
+    },
+    {
+      "apiname": "SHOWCASE_FIRST",
+      "achieved": 1,
+      "unlocktime": 1797312894,
+      "name": "On the Wall",
+      "description": "Hang an item on the showcase wall in the hub."
+    },
+    {
+      "apiname": "FATE_PULLS_50",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fifty Pulls",
+      "description": "Pull the fate forge's lever 50 times in total."
+    },
+    {
+      "apiname": "KILLS_100",
+      "achieved": 1,
+      "unlocktime": 1797312255,
+      "name": "100 Monsters",
+      "description": "Defeat 100 monsters in total (elites and bosses count)."
+    },
+    {
+      "apiname": "KILLS_1000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "1000 Monsters",
+      "description": "Defeat 1000 monsters in total (elites and bosses count)."
+    },
+    {
+      "apiname": "ELITES_25",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "25 Elites",
+      "description": "Defeat 25 elite monsters in total."
+    },
+    {
+      "apiname": "BOSSES_10",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "10 Boss Kills",
+      "description": "Defeat bosses 10 times in total."
+    },
+    {
+      "apiname": "DODGE_500",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "500 Dodges",
+      "description": "Dodge 500 times in total."
+    },
+    {
+      "apiname": "EMBERS_1000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "30 Embers",
+      "description": "Earn 30 embers in total."
+    },
+    {
+      "apiname": "GOLD_RUN_2000",
+      "achieved": 1,
+      "unlocktime": 1797312894,
+      "name": "2000 Gold in One Run",
+      "description": "Earn 2000 gold in a single run."
+    },
+    {
+      "apiname": "ARTIFACTS_5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Five Artifacts",
+      "description": ""
+    },
+    {
+      "apiname": "BREAKOUT",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Two Crests",
+      "description": "Have two crests at 6 at the same time in a run."
+    }
+  ]
+}

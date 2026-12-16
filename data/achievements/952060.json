@@ -3,9 +3,9 @@
   "appid": 952060,
   "game": "Resident Evil 3",
   "total": 32,
-  "unlocked": 20,
-  "percent": 62.5,
-  "updated_at_utc": "2026-12-15T04:33:47.687312+00:00",
+  "unlocked": 32,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-16T01:57:59.729758+00:00",
   "achievements": [
     {
       "apiname": "NEW_ACHIEVEMENT_1_1",
@@ -37,8 +37,8 @@
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_5",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797343523,
       "name": "Dominator",
       "description": ""
     },
@@ -79,8 +79,8 @@
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_11",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797319200,
       "name": "Power Stones",
       "description": "Place all jewels in the clock tower monument."
     },
@@ -100,8 +100,8 @@
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_14",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797343523,
       "name": "Jill Valentine",
       "description": ""
     },
@@ -121,8 +121,8 @@
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_17",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797329108,
       "name": "Electric Slide",
       "description": "Gather all the fuses in the warehouse within 5 minutes."
     },
@@ -156,29 +156,29 @@
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_22",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797332113,
       "name": "Bookworm",
       "description": "Read all story files."
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_23",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797330970,
       "name": "Goodbye, Charlie!",
       "description": ""
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_24",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797326703,
       "name": "Kendo's Armory",
       "description": "Collect all weapons in the campaign."
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_25",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797327665,
       "name": "RE: Master of Unlocking",
       "description": "Unlock all safes, lockers, strongboxes, and pickable locks."
     },
@@ -198,22 +198,22 @@
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_28",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797335088,
       "name": "Conqueror",
       "description": ""
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_29",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797343523,
       "name": "Sensational Work!",
       "description": "Complete the game with an S rank."
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_30",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797335088,
       "name": "Minimalist",
       "description": "Complete the game without opening the item box."
     },
@@ -226,8 +226,8 @@
     },
     {
       "apiname": "NEW_ACHIEVEMENT_1_32",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797343523,
       "name": "Sprinter",
       "description": "Complete the game in under 2 hours of play time."
     }

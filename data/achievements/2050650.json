@@ -3,9 +3,9 @@
   "appid": 2050650,
   "game": "Resident Evil 4",
   "total": 46,
-  "unlocked": 14,
-  "percent": 30.4,
-  "updated_at_utc": "2026-09-15T06:52:26.361773+00:00",
+  "unlocked": 31,
+  "percent": 67.4,
+  "updated_at_utc": "2026-12-16T01:58:46.942465+00:00",
   "achievements": [
     {
       "apiname": "1",
@@ -93,29 +93,29 @@
     },
     {
       "apiname": "13",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797346810,
       "name": "Shield Your Eyes",
       "description": "Defeat 3 enemies at once with a flash grenade."
     },
     {
       "apiname": "14",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797355396,
       "name": "Never Heard It Coming",
       "description": "Defeat a Garrador using only knives."
     },
     {
       "apiname": "15",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797371342,
       "name": "Two Bugs, One Stone",
       "description": "Kill 2 parasites inside a Regenerador with a single bullet."
     },
     {
       "apiname": "16",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797368100,
       "name": "You Talk Too Much!",
       "description": ""
     },
@@ -128,50 +128,50 @@
     },
     {
       "apiname": "18",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797364372,
       "name": "Hope You Like Thrill Rides!",
       "description": "Make it through both minecart sections in the underground tunnel without taking any damage."
     },
     {
       "apiname": "19",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797367435,
       "name": "Capacity Compliance",
       "description": "Reach the top of the clock tower without the lift stopping once."
     },
     {
       "apiname": "20",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797379877,
       "name": "Smooth Escape",
       "description": "Escape on the water scooter without taking any damage."
     },
     {
       "apiname": "21",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797362090,
       "name": "Astute Appraiser",
       "description": "Sell a single treasure for at least 100000 ptas."
     },
     {
       "apiname": "22",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797353293,
       "name": "Bandit",
       "description": "Obtain all treasures indicated on the village treasure map in a single playthrough."
     },
     {
       "apiname": "23",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797367677,
       "name": "Burglar",
       "description": "Obtain all treasures indicated on the castle treasure map in a single playthrough."
     },
     {
       "apiname": "24",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797379152,
       "name": "Raider",
       "description": "Obtain all treasures indicated on the island treasure map in a single playthrough."
     },
@@ -184,22 +184,22 @@
     },
     {
       "apiname": "26",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797377350,
       "name": "Jack of All Trades",
       "description": "Complete all requests from the Merchant."
     },
     {
       "apiname": "27",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797379695,
       "name": "Revolution Wind-up",
       "description": "Destroy all Clockwork Castellans."
     },
     {
       "apiname": "28",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797380065,
       "name": "Promising Agent",
       "description": "Complete the main story on Standard mode or higher."
     },
@@ -212,8 +212,8 @@
     },
     {
       "apiname": "30",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797380065,
       "name": "Proficient Agent",
       "description": "Complete the main story on Hardcore mode or higher."
     },
@@ -268,15 +268,15 @@
     },
     {
       "apiname": "38",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797374227,
       "name": "Real Deadeye",
       "description": "Earn an S rank in all games at the shooting range."
     },
     {
       "apiname": "39",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797372965,
       "name": "Trick Shot",
       "description": "Shoot through and destroy 5 targets at the shooting range with a single shot."
     },

@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-15T04:35:25.319441+00:00",
+  "updated_at_utc": "2026-12-16T01:59:32.236958+00:00",
   "owned_games": 1770,
   "new_games": [],
   "games": [
@@ -1055,7 +1055,7 @@
       "playtime_hours": 6.1,
       "last_played_unix": 1796114119,
       "last_played_utc": "2026-12-01T08:35:19+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 1309620,
@@ -2518,10 +2518,10 @@
     {
       "appid": 3321460,
       "name": "Crimson Desert Enhanced",
-      "playtime_minutes": 11065,
-      "playtime_hours": 184.4,
-      "last_played_unix": 1797182258,
-      "last_played_utc": "2026-12-13T17:17:38+00:00",
+      "playtime_minutes": 11071,
+      "playtime_hours": 184.5,
+      "last_played_unix": 1797315397,
+      "last_played_utc": "2026-12-15T06:16:37+00:00",
       "recent": true
     },
     {
@@ -5065,11 +5065,11 @@
     {
       "appid": 5467120,
       "name": "GEARSMITH",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 53,
+      "playtime_hours": 0.9,
+      "last_played_unix": 1797313701,
+      "last_played_utc": "2026-12-15T05:48:21+00:00",
+      "recent": true
     },
     {
       "appid": 735290,
@@ -10483,11 +10483,11 @@
     {
       "appid": 2050650,
       "name": "Resident Evil 4",
-      "playtime_minutes": 722,
-      "playtime_hours": 12.0,
-      "last_played_unix": 1679747580,
-      "last_played_utc": "2023-03-25T12:33:00+00:00",
-      "recent": false
+      "playtime_minutes": 1370,
+      "playtime_hours": 22.8,
+      "last_played_unix": 1797384586,
+      "last_played_utc": "2026-12-16T01:29:46+00:00",
+      "recent": true
     },
     {
       "appid": 3764200,
@@ -12724,10 +12724,10 @@
     {
       "appid": 3678970,
       "name": "TBH: Task Bar Hero",
-      "playtime_minutes": 7477,
-      "playtime_hours": 124.6,
-      "last_played_unix": 1797257760,
-      "last_played_utc": "2026-12-14T14:16:00+00:00",
+      "playtime_minutes": 7538,
+      "playtime_hours": 125.6,
+      "last_played_unix": 1797313866,
+      "last_played_utc": "2026-12-15T05:51:06+00:00",
       "recent": true
     },
     {
@@ -15334,10 +15334,10 @@
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_minutes": 7141,
-      "playtime_hours": 119.0,
-      "last_played_unix": 1797257760,
-      "last_played_utc": "2026-12-14T14:16:00+00:00",
+      "playtime_minutes": 7202,
+      "playtime_hours": 120.0,
+      "last_played_unix": 1797313879,
+      "last_played_utc": "2026-12-15T05:51:19+00:00",
       "recent": true
     },
     {

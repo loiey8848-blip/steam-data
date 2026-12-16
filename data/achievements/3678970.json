@@ -3,9 +3,9 @@
   "appid": 3678970,
   "game": "TBH: Task Bar Hero",
   "total": 80,
-  "unlocked": 79,
-  "percent": 98.8,
-  "updated_at_utc": "2026-12-15T04:35:22.795666+00:00",
+  "unlocked": 80,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-16T01:59:30.333340+00:00",
   "achievements": [
     {
       "apiname": "STEAM_ACHIEVEMENT_100001",
@@ -541,8 +541,8 @@
     },
     {
       "apiname": "STEAM_ACHIEVEMENT_124005",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797313860,
       "name": "Reliquary Complete",
       "description": "Fill all 8 slots of a Reliquary with Relics."
     },
