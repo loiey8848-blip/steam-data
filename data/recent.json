@@ -1,11 +1,11 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-17T12:29:55.976003+00:00",
+  "updated_at_utc": "2026-12-17T18:54:04.454928+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 4227,
+      "playtime_2weeks": 3854,
       "playtime_forever": 7202,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 7202,
@@ -113,17 +113,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2361770,
-      "name": "SHINOBI: Art of Vengeance",
-      "playtime_2weeks": 804,
-      "playtime_forever": 1359,
-      "img_icon_url": "21449d2e4fb596a80389e1cb76da106b5250d801",
-      "playtime_windows_forever": 1359,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 731040,
       "name": "The Invincible",
       "playtime_2weeks": 762,
@@ -168,6 +157,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2361770,
+      "name": "SHINOBI: Art of Vengeance",
+      "playtime_2weeks": 432,
+      "playtime_forever": 1359,
+      "img_icon_url": "21449d2e4fb596a80389e1cb76da106b5250d801",
+      "playtime_windows_forever": 1359,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3372060,
       "name": "Hell Maiden",
       "playtime_2weeks": 354,
@@ -203,10 +203,10 @@
     {
       "appid": 3681010,
       "name": "Nioh 3",
-      "playtime_2weeks": 203,
-      "playtime_forever": 5785,
+      "playtime_2weeks": 261,
+      "playtime_forever": 5843,
       "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
-      "playtime_windows_forever": 5785,
+      "playtime_windows_forever": 5843,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
