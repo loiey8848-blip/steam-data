@@ -1,18 +1,8 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-16T22:06:40.673070+00:00",
+  "updated_at_utc": "2026-12-17T04:49:45.783080+00:00",
   "owned_games": 1771,
-  "new_games": [
-    {
-      "appid": 3216520,
-      "name": "Sandcastle",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    }
-  ],
+  "new_games": [],
   "games": [
     {
       "appid": 3768760,
@@ -2276,11 +2266,11 @@
     {
       "appid": 1597580,
       "name": "Clid the Snail",
-      "playtime_minutes": 25,
-      "playtime_hours": 0.4,
-      "last_played_unix": 1795921987,
-      "last_played_utc": "2026-11-29T03:13:07+00:00",
-      "recent": false
+      "playtime_minutes": 32,
+      "playtime_hours": 0.5,
+      "last_played_unix": 1797481445,
+      "last_played_utc": "2026-12-17T04:24:05+00:00",
+      "recent": true
     },
     {
       "appid": 1551980,
@@ -8828,11 +8818,11 @@
     {
       "appid": 3681010,
       "name": "Nioh 3",
-      "playtime_minutes": 5581,
-      "playtime_hours": 93.0,
-      "last_played_unix": 1795853903,
-      "last_played_utc": "2026-11-28T08:18:23+00:00",
-      "recent": false
+      "playtime_minutes": 5598,
+      "playtime_hours": 93.3,
+      "last_played_unix": 1797482416,
+      "last_played_utc": "2026-12-17T04:40:16+00:00",
+      "recent": true
     },
     {
       "appid": 485510,
@@ -10493,10 +10483,10 @@
     {
       "appid": 2050650,
       "name": "Resident Evil 4",
-      "playtime_minutes": 2399,
-      "playtime_hours": 40.0,
-      "last_played_unix": 1797457761,
-      "last_played_utc": "2026-12-16T21:49:21+00:00",
+      "playtime_minutes": 2538,
+      "playtime_hours": 42.3,
+      "last_played_unix": 1797466105,
+      "last_played_utc": "2026-12-17T00:08:25+00:00",
       "recent": true
     },
     {

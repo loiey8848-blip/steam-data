@@ -1,11 +1,11 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-16T22:06:40.673070+00:00",
+  "updated_at_utc": "2026-12-17T04:49:45.783080+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 4800,
+      "playtime_2weeks": 4686,
       "playtime_forever": 7202,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 7202,
@@ -49,10 +49,10 @@
     {
       "appid": 2050650,
       "name": "Resident Evil 4",
-      "playtime_2weeks": 1676,
-      "playtime_forever": 2399,
+      "playtime_2weeks": 1815,
+      "playtime_forever": 2538,
       "img_icon_url": "817358b8013c55831ea10d031ef9c0b151110826",
-      "playtime_windows_forever": 2399,
+      "playtime_windows_forever": 2538,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -80,23 +80,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2361770,
-      "name": "SHINOBI: Art of Vengeance",
-      "playtime_2weeks": 1213,
-      "playtime_forever": 1359,
-      "img_icon_url": "21449d2e4fb596a80389e1cb76da106b5250d801",
-      "playtime_windows_forever": 1359,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 350080,
       "name": "Wolfenstein: The Old Blood ",
       "playtime_2weeks": 1174,
       "playtime_forever": 1174,
       "img_icon_url": "e45bc4d7a8233546c74f1cbba4e7d7a02bfc53a0",
       "playtime_windows_forever": 1174,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2361770,
+      "name": "SHINOBI: Art of Vengeance",
+      "playtime_2weeks": 1144,
+      "playtime_forever": 1359,
+      "img_icon_url": "21449d2e4fb596a80389e1cb76da106b5250d801",
+      "playtime_windows_forever": 1359,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -115,7 +115,7 @@
     {
       "appid": 1790930,
       "name": "Crisol: Theater of Idols",
-      "playtime_2weeks": 966,
+      "playtime_2weeks": 920,
       "playtime_forever": 966,
       "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
       "playtime_windows_forever": 966,
@@ -333,6 +333,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 3681010,
+      "name": "Nioh 3",
+      "playtime_2weeks": 16,
+      "playtime_forever": 5598,
+      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
+      "playtime_windows_forever": 5598,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 4253570,
       "name": "Reshine",
       "playtime_2weeks": 15,
@@ -350,6 +361,17 @@
       "playtime_forever": 808,
       "img_icon_url": "506b6d41af26db80cd496b376fdaecb03938dd02",
       "playtime_windows_forever": 808,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1597580,
+      "name": "Clid the Snail",
+      "playtime_2weeks": 6,
+      "playtime_forever": 32,
+      "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
+      "playtime_windows_forever": 32,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

@@ -3,9 +3,9 @@
   "appid": 2050650,
   "game": "Resident Evil 4",
   "total": 46,
-  "unlocked": 44,
-  "percent": 95.7,
-  "updated_at_utc": "2026-12-16T22:05:55.754676+00:00",
+  "unlocked": 46,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-17T04:49:01.007143+00:00",
   "achievements": [
     {
       "apiname": "1",
@@ -317,15 +317,15 @@
     },
     {
       "apiname": "45",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797466105,
       "name": "The Perfect Mission",
       "description": ""
     },
     {
       "apiname": "46",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797466105,
       "name": "Ada the \"S+\"py",
       "description": ""
     }
