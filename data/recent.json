@@ -1,11 +1,11 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-17T04:49:45.783080+00:00",
+  "updated_at_utc": "2026-12-17T12:29:55.976003+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 4686,
+      "playtime_2weeks": 4227,
       "playtime_forever": 7202,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 7202,
@@ -91,17 +91,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2361770,
-      "name": "SHINOBI: Art of Vengeance",
-      "playtime_2weeks": 1144,
-      "playtime_forever": 1359,
-      "img_icon_url": "21449d2e4fb596a80389e1cb76da106b5250d801",
-      "playtime_windows_forever": 1359,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1598780,
       "name": "Silly Polly Beast",
       "playtime_2weeks": 1120,
@@ -119,6 +108,17 @@
       "playtime_forever": 966,
       "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
       "playtime_windows_forever": 966,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2361770,
+      "name": "SHINOBI: Art of Vengeance",
+      "playtime_2weeks": 804,
+      "playtime_forever": 1359,
+      "img_icon_url": "21449d2e4fb596a80389e1cb76da106b5250d801",
+      "playtime_windows_forever": 1359,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -201,12 +201,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4209920,
-      "name": "不问凡尘",
-      "playtime_2weeks": 222,
-      "playtime_forever": 222,
-      "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
-      "playtime_windows_forever": 222,
+      "appid": 3681010,
+      "name": "Nioh 3",
+      "playtime_2weeks": 203,
+      "playtime_forever": 5785,
+      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
+      "playtime_windows_forever": 5785,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -229,6 +229,17 @@
       "playtime_forever": 433,
       "img_icon_url": "36da615f72a4cf76cd309a4ef9ae3b171ccd24ef",
       "playtime_windows_forever": 157,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 4209920,
+      "name": "不问凡尘",
+      "playtime_2weeks": 156,
+      "playtime_forever": 222,
+      "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
+      "playtime_windows_forever": 222,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -328,17 +339,6 @@
       "playtime_forever": 774,
       "img_icon_url": "f7193da1da8ce064c50f5e047111d7a7a3c11251",
       "playtime_windows_forever": 774,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3681010,
-      "name": "Nioh 3",
-      "playtime_2weeks": 16,
-      "playtime_forever": 5598,
-      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
-      "playtime_windows_forever": 5598,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

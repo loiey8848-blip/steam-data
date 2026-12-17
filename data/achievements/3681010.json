@@ -2,10 +2,10 @@
   "steamid": "76561198098784097",
   "appid": 3681010,
   "game": "Nioh 3",
-  "total": 64,
-  "unlocked": 64,
-  "percent": 100.0,
-  "updated_at_utc": "2026-12-17T04:49:43.870907+00:00",
+  "total": 76,
+  "unlocked": 67,
+  "percent": 88.2,
+  "updated_at_utc": "2026-12-17T12:29:54.475114+00:00",
   "achievements": [
     {
       "apiname": "ACH_000",
@@ -453,6 +453,90 @@
       "achieved": 1,
       "unlocktime": 1795845531,
       "name": "Keian's Enlightenment",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_064",
+      "achieved": 1,
+      "unlocktime": 1797489184,
+      "name": "Light of Hope",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_065",
+      "achieved": 1,
+      "unlocktime": 1797498884,
+      "name": "Blue-Eyed Samurai",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_066",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Despair and Determination",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_067",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "An Ancient Evil Dwells",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_068",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The End of Ambition",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_069",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Answering to the People of Shimabara",
+      "description": "Completed all Myths in Bloody Insurrection."
+    },
+    {
+      "apiname": "ACH_070",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Friend of the Shimabara Nigitama",
+      "description": "Guided all Kodama home and petted all Chijiko and Scampusses in Bloody Insurrection."
+    },
+    {
+      "apiname": "ACH_071",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "New Warrior of the West",
+      "description": "Defeated all masters in Bloody Insurrection."
+    },
+    {
+      "apiname": "ACH_072",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "One Who Invites Carnage",
+      "description": "Stepped into the Battlefield of Carnage."
+    },
+    {
+      "apiname": "ACH_073",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "One Who Hungers for Battle",
+      "description": "Traversed the fourth floor of the Battlefield of Carnage."
+    },
+    {
+      "apiname": "ACH_074",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A Sister’s Duty",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_075",
+      "achieved": 1,
+      "unlocktime": 1797501201,
+      "name": "Hot Spring Enthusiast",
       "description": ""
     }
   ]
