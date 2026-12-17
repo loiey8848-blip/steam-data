@@ -1,11 +1,11 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-17T18:54:04.454928+00:00",
+  "updated_at_utc": "2026-12-17T23:24:46.043529+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 3854,
+      "playtime_2weeks": 3584,
       "playtime_forever": 7202,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 7202,
@@ -157,17 +157,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2361770,
-      "name": "SHINOBI: Art of Vengeance",
-      "playtime_2weeks": 432,
-      "playtime_forever": 1359,
-      "img_icon_url": "21449d2e4fb596a80389e1cb76da106b5250d801",
-      "playtime_windows_forever": 1359,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3372060,
       "name": "Hell Maiden",
       "playtime_2weeks": 354,
@@ -218,6 +207,17 @@
       "playtime_forever": 170,
       "img_icon_url": "1480aaf1d4064636ed356d75a696de5f1216b730",
       "playtime_windows_forever": 170,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2361770,
+      "name": "SHINOBI: Art of Vengeance",
+      "playtime_2weeks": 161,
+      "playtime_forever": 1359,
+      "img_icon_url": "21449d2e4fb596a80389e1cb76da106b5250d801",
+      "playtime_windows_forever": 1359,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
