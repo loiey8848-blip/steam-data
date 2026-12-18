@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-18T12:04:42.289016+00:00",
+  "updated_at_utc": "2026-12-18T18:42:52.110451+00:00",
   "games": [
     {
       "appid": 4634570,
@@ -102,23 +102,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1598780,
-      "name": "Silly Polly Beast",
-      "playtime_2weeks": 876,
-      "playtime_forever": 1198,
-      "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
-      "playtime_windows_forever": 1198,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 731040,
       "name": "The Invincible",
       "playtime_2weeks": 762,
       "playtime_forever": 762,
       "img_icon_url": "b27694fcee732620a7bd863ea47a5979c349ff6b",
       "playtime_windows_forever": 762,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1598780,
+      "name": "Silly Polly Beast",
+      "playtime_2weeks": 755,
+      "playtime_forever": 1198,
+      "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
+      "playtime_windows_forever": 1198,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -159,10 +159,10 @@
     {
       "appid": 3681010,
       "name": "Nioh 3",
-      "playtime_2weeks": 457,
-      "playtime_forever": 6039,
+      "playtime_2weeks": 517,
+      "playtime_forever": 6098,
       "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
-      "playtime_windows_forever": 6039,
+      "playtime_windows_forever": 6098,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -245,17 +245,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 907470,
-      "name": "Iris.Fall",
-      "playtime_2weeks": 95,
-      "playtime_forever": 95,
-      "img_icon_url": "16d78c6fd9ddb9572843204bd49eb3ad98fa74e7",
-      "playtime_windows_forever": 95,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3321460,
       "name": "Crimson Desert Enhanced",
       "playtime_2weeks": 63,
@@ -300,6 +289,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 907470,
+      "name": "Iris.Fall",
+      "playtime_2weeks": 50,
+      "playtime_forever": 95,
+      "img_icon_url": "16d78c6fd9ddb9572843204bd49eb3ad98fa74e7",
+      "playtime_windows_forever": 95,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1629520,
       "name": "A Little to the Left",
       "playtime_2weeks": 43,
@@ -324,7 +324,7 @@
     {
       "appid": 4253570,
       "name": "Reshine",
-      "playtime_2weeks": 15,
+      "playtime_2weeks": 14,
       "playtime_forever": 15,
       "img_icon_url": "9abe117e38f9abc011c0b33087646be4b30681cf",
       "playtime_windows_forever": 15,
