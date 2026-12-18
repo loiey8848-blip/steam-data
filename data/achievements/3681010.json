@@ -3,9 +3,9 @@
   "appid": 3681010,
   "game": "Nioh 3",
   "total": 76,
-  "unlocked": 67,
-  "percent": 88.2,
-  "updated_at_utc": "2026-12-18T04:06:35.842672+00:00",
+  "unlocked": 68,
+  "percent": 89.5,
+  "updated_at_utc": "2026-12-18T12:04:40.857317+00:00",
   "achievements": [
     {
       "apiname": "ACH_000",
@@ -471,8 +471,8 @@
     },
     {
       "apiname": "ACH_066",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797571887,
       "name": "Despair and Determination",
       "description": ""
     },
