@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-18T18:42:52.110451+00:00",
+  "updated_at_utc": "2026-12-19T04:02:01.600794+00:00",
   "games": [
     {
       "appid": 4634570,
@@ -93,7 +93,7 @@
     {
       "appid": 1790930,
       "name": "Crisol: Theater of Idols",
-      "playtime_2weeks": 920,
+      "playtime_2weeks": 883,
       "playtime_forever": 966,
       "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
       "playtime_windows_forever": 966,
@@ -115,7 +115,7 @@
     {
       "appid": 1598780,
       "name": "Silly Polly Beast",
-      "playtime_2weeks": 755,
+      "playtime_2weeks": 754,
       "playtime_forever": 1198,
       "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
       "playtime_windows_forever": 1198,
@@ -168,6 +168,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1597580,
+      "name": "Clid the Snail",
+      "playtime_2weeks": 439,
+      "playtime_forever": 465,
+      "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
+      "playtime_windows_forever": 465,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3372060,
       "name": "Hell Maiden",
       "playtime_2weeks": 354,
@@ -196,17 +207,6 @@
       "playtime_forever": 1117,
       "img_icon_url": "dbc0f0af8d59826ff370f613098192e11609e8f4",
       "playtime_windows_forever": 1117,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1182620,
-      "name": "Impostor Factory",
-      "playtime_2weeks": 170,
-      "playtime_forever": 170,
-      "img_icon_url": "1480aaf1d4064636ed356d75a696de5f1216b730",
-      "playtime_windows_forever": 170,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -256,6 +256,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2918090,
+      "name": "Fear The Timeloop",
+      "playtime_2weeks": 59,
+      "playtime_forever": 59,
+      "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
+      "playtime_windows_forever": 59,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 532110,
       "name": "Rusty Lake: Roots",
       "playtime_2weeks": 57,
@@ -284,17 +295,6 @@
       "playtime_forever": 53,
       "img_icon_url": "b9b771f3be95f60e2e5b6a3a829a152f6a5ab79c",
       "playtime_windows_forever": 53,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 907470,
-      "name": "Iris.Fall",
-      "playtime_2weeks": 50,
-      "playtime_forever": 95,
-      "img_icon_url": "16d78c6fd9ddb9572843204bd49eb3ad98fa74e7",
-      "playtime_windows_forever": 95,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -344,34 +344,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1597580,
-      "name": "Clid the Snail",
-      "playtime_2weeks": 6,
-      "playtime_forever": 32,
-      "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
-      "playtime_windows_forever": 32,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 4115450,
       "name": "Phantom Blade Zero",
       "playtime_2weeks": 2,
       "playtime_forever": 3067,
       "img_icon_url": "ce420dc458dd3d7af276f48fbaa44a05876760dc",
       "playtime_windows_forever": 3067,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 337340,
-      "name": "Finding Paradise",
-      "playtime_2weeks": 1,
-      "playtime_forever": 1,
-      "img_icon_url": "a73f4efe629814dee218036dfc08e293dea41137",
-      "playtime_windows_forever": 1,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

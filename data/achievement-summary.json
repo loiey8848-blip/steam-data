@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-18T18:42:52.110451+00:00",
+  "updated_at_utc": "2026-12-19T04:02:01.600794+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -1720,7 +1720,7 @@
     },
     {
       "appid": 8870,
-      "name": "BioShock Infinite: Legacy Edition",
+      "name": "BioShock Infinite",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -3065,14 +3065,14 @@
     {
       "appid": 1597580,
       "name": "Clid the Snail",
-      "playtime_minutes": 32,
-      "playtime_hours": 0.5,
-      "last_played_unix": 1797481445,
-      "last_played_utc": "2026-12-17T04:24:05+00:00",
+      "playtime_minutes": 465,
+      "playtime_hours": 7.8,
+      "last_played_unix": 1797649036,
+      "last_played_utc": "2026-12-19T02:57:16+00:00",
       "recent": true,
-      "achievements_unlocked": 1,
+      "achievements_unlocked": 27,
       "achievements_total": 27,
-      "achievement_percent": 3.7
+      "achievement_percent": 100.0
     },
     {
       "appid": 1551980,
@@ -6101,14 +6101,14 @@
     {
       "appid": 2918090,
       "name": "Fear The Timeloop",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false,
-      "achievements_unlocked": null,
-      "achievements_total": null,
-      "achievement_percent": null
+      "playtime_minutes": 59,
+      "playtime_hours": 1.0,
+      "last_played_unix": 1797652708,
+      "last_played_utc": "2026-12-19T03:58:28+00:00",
+      "recent": true,
+      "achievements_unlocked": 3,
+      "achievements_total": 37,
+      "achievement_percent": 8.1
     },
     {
       "appid": 282100,
@@ -6249,7 +6249,7 @@
       "playtime_hours": 0.0,
       "last_played_unix": 1796413638,
       "last_played_utc": "2026-12-04T19:47:18+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 0,
       "achievements_total": 1,
       "achievement_percent": 0.0
@@ -8601,7 +8601,7 @@
       "playtime_hours": 2.8,
       "last_played_unix": 1796439777,
       "last_played_utc": "2026-12-05T03:02:57+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 1,
       "achievements_total": 1,
       "achievement_percent": 100.0
@@ -8925,7 +8925,7 @@
       "playtime_hours": 1.6,
       "last_played_unix": 1796428025,
       "last_played_utc": "2026-12-04T23:47:05+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 22,
       "achievements_total": 22,
       "achievement_percent": 100.0
