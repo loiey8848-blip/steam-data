@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-19T10:00:24.483534+00:00",
+  "updated_at_utc": "2026-12-19T15:27:57.455830+00:00",
   "games": [
     {
       "appid": 4634570,
@@ -157,17 +157,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1598780,
-      "name": "Silly Polly Beast",
-      "playtime_2weeks": 545,
-      "playtime_forever": 1198,
-      "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
-      "playtime_windows_forever": 1198,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1597580,
       "name": "Clid the Snail",
       "playtime_2weeks": 439,
@@ -207,6 +196,17 @@
       "playtime_forever": 1117,
       "img_icon_url": "dbc0f0af8d59826ff370f613098192e11609e8f4",
       "playtime_windows_forever": 1117,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1598780,
+      "name": "Silly Polly Beast",
+      "playtime_2weeks": 228,
+      "playtime_forever": 1198,
+      "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
+      "playtime_windows_forever": 1198,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -258,10 +258,10 @@
     {
       "appid": 2918090,
       "name": "Fear The Timeloop",
-      "playtime_2weeks": 59,
-      "playtime_forever": 59,
+      "playtime_2weeks": 60,
+      "playtime_forever": 60,
       "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
-      "playtime_windows_forever": 59,
+      "playtime_windows_forever": 60,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
