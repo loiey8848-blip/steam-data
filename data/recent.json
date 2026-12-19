@@ -1,11 +1,11 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-19T19:34:48.467689+00:00",
+  "updated_at_utc": "2026-12-19T22:50:51.733857+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 3172,
+      "playtime_2weeks": 2976,
       "playtime_forever": 7202,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 7202,
@@ -102,23 +102,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1790930,
-      "name": "Crisol: Theater of Idols",
-      "playtime_2weeks": 737,
-      "playtime_forever": 966,
-      "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
-      "playtime_windows_forever": 966,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 525360,
       "name": "Shio",
       "playtime_2weeks": 724,
       "playtime_forever": 724,
       "img_icon_url": "4ca53edcfde503f7afe6b43465ea2e5168ca2bd4",
       "playtime_windows_forever": 724,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3681010,
+      "name": "Nioh 3",
+      "playtime_2weeks": 699,
+      "playtime_forever": 6281,
+      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
+      "playtime_windows_forever": 6281,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -146,12 +146,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3681010,
-      "name": "Nioh 3",
-      "playtime_2weeks": 584,
-      "playtime_forever": 6166,
-      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
-      "playtime_windows_forever": 6166,
+      "appid": 1790930,
+      "name": "Crisol: Theater of Idols",
+      "playtime_2weeks": 541,
+      "playtime_forever": 966,
+      "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
+      "playtime_windows_forever": 966,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
