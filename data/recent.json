@@ -1,11 +1,11 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-19T15:27:57.455830+00:00",
+  "updated_at_utc": "2026-12-19T19:34:48.467689+00:00",
   "games": [
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 3196,
+      "playtime_2weeks": 3172,
       "playtime_forever": 7202,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 7202,
@@ -91,23 +91,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1790930,
-      "name": "Crisol: Theater of Idols",
-      "playtime_2weeks": 858,
-      "playtime_forever": 966,
-      "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
-      "playtime_windows_forever": 966,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 731040,
       "name": "The Invincible",
       "playtime_2weeks": 762,
       "playtime_forever": 762,
       "img_icon_url": "b27694fcee732620a7bd863ea47a5979c349ff6b",
       "playtime_windows_forever": 762,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1790930,
+      "name": "Crisol: Theater of Idols",
+      "playtime_2weeks": 737,
+      "playtime_forever": 966,
+      "img_icon_url": "2972933447efa08930370c9dbbf632fed73a80d1",
+      "playtime_windows_forever": 966,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -245,23 +245,23 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2918090,
+      "name": "Fear The Timeloop",
+      "playtime_2weeks": 114,
+      "playtime_forever": 114,
+      "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
+      "playtime_windows_forever": 114,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3321460,
       "name": "Crimson Desert Enhanced",
       "playtime_2weeks": 63,
       "playtime_forever": 11072,
       "img_icon_url": "f260267377759a5fea6b651817c9a413c6b562b0",
       "playtime_windows_forever": 11072,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2918090,
-      "name": "Fear The Timeloop",
-      "playtime_2weeks": 60,
-      "playtime_forever": 60,
-      "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
-      "playtime_windows_forever": 60,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

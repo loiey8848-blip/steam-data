@@ -1,11 +1,11 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-19T15:27:57.455830+00:00",
-  "owned_games": 1780,
+  "updated_at_utc": "2026-12-19T19:34:48.467689+00:00",
+  "owned_games": 1781,
   "new_games": [
     {
-      "appid": 5711280,
-      "name": "Vampire Party",
+      "appid": 2715880,
+      "name": "Farmer's Diary",
       "playtime_minutes": 0,
       "playtime_hours": 0.0,
       "last_played_unix": 0,
@@ -4569,6 +4569,15 @@
       "recent": false
     },
     {
+      "appid": 2715880,
+      "name": "Farmer's Diary",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
       "appid": 1031270,
       "name": "Farming Life",
       "playtime_minutes": 0,
@@ -4589,10 +4598,10 @@
     {
       "appid": 2918090,
       "name": "Fear The Timeloop",
-      "playtime_minutes": 60,
-      "playtime_hours": 1.0,
-      "last_played_unix": 1797687085,
-      "last_played_utc": "2026-12-19T13:31:25+00:00",
+      "playtime_minutes": 114,
+      "playtime_hours": 1.9,
+      "last_played_unix": 1797707941,
+      "last_played_utc": "2026-12-19T19:19:01+00:00",
       "recent": true
     },
     {
@@ -8884,8 +8893,8 @@
       "name": "Nioh 3",
       "playtime_minutes": 6166,
       "playtime_hours": 102.8,
-      "last_played_unix": 1797672085,
-      "last_played_utc": "2026-12-19T09:21:25+00:00",
+      "last_played_unix": 1797708196,
+      "last_played_utc": "2026-12-19T19:23:16+00:00",
       "recent": true
     },
     {

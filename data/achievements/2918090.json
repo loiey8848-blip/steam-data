@@ -3,9 +3,9 @@
   "appid": 2918090,
   "game": "Fear The Timeloop",
   "total": 37,
-  "unlocked": 3,
-  "percent": 8.1,
-  "updated_at_utc": "2026-12-19T15:27:39.149154+00:00",
+  "unlocked": 6,
+  "percent": 16.2,
+  "updated_at_utc": "2026-12-19T19:34:30.005302+00:00",
   "achievements": [
     {
       "apiname": "CHAPTER_1_COMPLETE",
@@ -16,8 +16,8 @@
     },
     {
       "apiname": "CHAPTER_2_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797706214,
       "name": "Beginning of the Nightmare",
       "description": ""
     },
@@ -163,8 +163,8 @@
     },
     {
       "apiname": "CULTISTS",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797705251,
       "name": "Who Are You?",
       "description": ""
     },
@@ -198,8 +198,8 @@
     },
     {
       "apiname": "TRAPS",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797707357,
       "name": "What Luck!",
       "description": "Trigger a trap but survive."
     },

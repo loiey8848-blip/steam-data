@@ -3,9 +3,9 @@
   "appid": 3681010,
   "game": "Nioh 3",
   "total": 76,
-  "unlocked": 69,
-  "percent": 90.8,
-  "updated_at_utc": "2026-12-19T15:27:55.565676+00:00",
+  "unlocked": 70,
+  "percent": 92.1,
+  "updated_at_utc": "2026-12-19T19:34:46.772134+00:00",
   "achievements": [
     {
       "apiname": "ACH_000",
@@ -485,8 +485,8 @@
     },
     {
       "apiname": "ACH_068",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797708332,
       "name": "The End of Ambition",
       "description": ""
     },
