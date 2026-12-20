@@ -3,9 +3,9 @@
   "appid": 2918090,
   "game": "Fear The Timeloop",
   "total": 37,
-  "unlocked": 6,
-  "percent": 16.2,
-  "updated_at_utc": "2026-12-20T03:50:12.646328+00:00",
+  "unlocked": 19,
+  "percent": 51.4,
+  "updated_at_utc": "2026-12-20T09:59:05.459959+00:00",
   "achievements": [
     {
       "apiname": "CHAPTER_1_COMPLETE",
@@ -23,29 +23,29 @@
     },
     {
       "apiname": "CHAPTER_3_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797741638,
       "name": "The Guilt, Lust And Anger",
       "description": ""
     },
     {
       "apiname": "CHAPTER_4_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797750516,
       "name": "A New Friend",
       "description": ""
     },
     {
       "apiname": "CHAPTER_5_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797753101,
       "name": "Release from Guilt",
       "description": ""
     },
     {
       "apiname": "CHAPTER_6_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797759058,
       "name": "The Admirer",
       "description": ""
     },
@@ -135,15 +135,15 @@
     },
     {
       "apiname": "SECOND_LIFE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797756349,
       "name": "What Was That?",
       "description": "Use the “Second Life” ability for the first time."
     },
     {
       "apiname": "CRAFT_HANDGUN",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797760080,
       "name": "Craftsman",
       "description": "Find all the parts of the old gun and put them together."
     },
@@ -156,8 +156,8 @@
     },
     {
       "apiname": "CRIME_AND_PUNISHMENT",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797747391,
       "name": "Reflections",
       "description": "Listen to Cooper’s monologue about the tragedy."
     },
@@ -170,15 +170,15 @@
     },
     {
       "apiname": "NURSE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797749253,
       "name": "You'll Never Learn",
       "description": ""
     },
     {
       "apiname": "CLOWN",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797755387,
       "name": "The Joke Didn't Land",
       "description": ""
     },
@@ -205,8 +205,8 @@
     },
     {
       "apiname": "FEED_THE_MOUTH",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797757192,
       "name": "And What Next?",
       "description": ""
     },
@@ -233,15 +233,15 @@
     },
     {
       "apiname": "BOOM_STICK",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797757975,
       "name": "Boom-Stick!",
       "description": ""
     },
     {
       "apiname": "PHONE_CALL",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797753704,
       "name": "Call from a Friend",
       "description": ""
     },
@@ -254,8 +254,8 @@
     },
     {
       "apiname": "LOLLIPOPS",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797751419,
       "name": "Lollipops",
       "description": "Collect all the lollipops and receive a reward for your efforts."
     },
