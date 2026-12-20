@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-20T15:37:58.098690+00:00",
+  "updated_at_utc": "2026-12-20T19:51:43.379236+00:00",
   "games": [
     {
       "appid": 883710,
@@ -16,7 +16,7 @@
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 1992,
+      "playtime_2weeks": 1956,
       "playtime_forever": 7202,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 7202,
@@ -27,7 +27,7 @@
     {
       "appid": 1196590,
       "name": "Resident Evil Village",
-      "playtime_2weeks": 1985,
+      "playtime_2weeks": 1951,
       "playtime_forever": 2235,
       "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
       "playtime_windows_forever": 2235,
@@ -124,6 +124,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2918090,
+      "name": "Fear The Timeloop",
+      "playtime_2weeks": 696,
+      "playtime_forever": 696,
+      "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
+      "playtime_windows_forever": 696,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 820540,
       "name": "Bloodroots",
       "playtime_2weeks": 663,
@@ -141,17 +152,6 @@
       "playtime_forever": 3838,
       "img_icon_url": "f71b6fbdab14f65f2d84e86d382bbfe2f37c242f",
       "playtime_windows_forever": 3838,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2918090,
-      "name": "Fear The Timeloop",
-      "playtime_2weeks": 533,
-      "playtime_forever": 520,
-      "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
-      "playtime_windows_forever": 520,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
