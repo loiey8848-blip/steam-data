@@ -3,9 +3,9 @@
   "appid": 2918090,
   "game": "Fear The Timeloop",
   "total": 37,
-  "unlocked": 19,
-  "percent": 51.4,
-  "updated_at_utc": "2026-12-20T09:59:05.459959+00:00",
+  "unlocked": 34,
+  "percent": 91.9,
+  "updated_at_utc": "2026-12-20T15:37:40.474640+00:00",
   "achievements": [
     {
       "apiname": "CHAPTER_1_COMPLETE",
@@ -51,22 +51,22 @@
     },
     {
       "apiname": "CHAPTER_7_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797762905,
       "name": "Don't Look Back In Anger",
       "description": ""
     },
     {
       "apiname": "CHAPTER_8_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797769227,
       "name": "Rescue Mission",
       "description": ""
     },
     {
       "apiname": "CHAPTER_9_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797780833,
       "name": "End of the Nightmare",
       "description": ""
     },
@@ -79,8 +79,8 @@
     },
     {
       "apiname": "ALL_COLLECTIBLES_FIND",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797779983,
       "name": "Omniscient",
       "description": "Read all of the files."
     },
@@ -93,15 +93,15 @@
     },
     {
       "apiname": "ALL_ABILLITIES_FIND",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797768325,
       "name": "I Need All Of Them",
       "description": "Find all abilities."
     },
     {
       "apiname": "GOOD_ENDING",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797780765,
       "name": "Demons Of The James Cooper",
       "description": ""
     },
@@ -121,15 +121,15 @@
     },
     {
       "apiname": "ALL_RADIO",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797769710,
       "name": "Reporter",
       "description": "Report all oddities to Rose."
     },
     {
       "apiname": "MAX_INVENTORY",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797765976,
       "name": "Full Pockets",
       "description": "Reach the maximum number of inventory size."
     },
@@ -149,8 +149,8 @@
     },
     {
       "apiname": "EXPLORER",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797766939,
       "name": "The Explorer",
       "description": ""
     },
@@ -184,15 +184,15 @@
     },
     {
       "apiname": "ADDITIVE_WEAPONS",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797767482,
       "name": "The Collector",
       "description": "Find all the extra weapons."
     },
     {
       "apiname": "EXCHANGE_MACHINE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797764591,
       "name": "The Exchanger",
       "description": ""
     },
@@ -212,15 +212,15 @@
     },
     {
       "apiname": "COOPER_SHOW",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797763868,
       "name": "The Life of Sheriff Cooper",
       "description": ""
     },
     {
       "apiname": "FAST_PAINKILLERS",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797764894,
       "name": "Super Fast",
       "description": "Reach maximum speed using the painkillers."
     },
@@ -247,8 +247,8 @@
     },
     {
       "apiname": "BIGGY_ARMOR",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797761763,
       "name": "Sweaty?",
       "description": ""
     },
@@ -261,8 +261,8 @@
     },
     {
       "apiname": "TIMELOOP",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797780833,
       "name": "Fear the Timeloop",
       "description": "Complete the game on the highest difficulty level."
     }

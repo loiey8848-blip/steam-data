@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-20T09:59:23.589565+00:00",
+  "updated_at_utc": "2026-12-20T15:37:58.098690+00:00",
   "games": [
     {
       "appid": 883710,
@@ -16,7 +16,7 @@
     {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 2310,
+      "playtime_2weeks": 1992,
       "playtime_forever": 7202,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 7202,
@@ -27,7 +27,7 @@
     {
       "appid": 1196590,
       "name": "Resident Evil Village",
-      "playtime_2weeks": 2126,
+      "playtime_2weeks": 1985,
       "playtime_forever": 2235,
       "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
       "playtime_windows_forever": 2235,
@@ -146,6 +146,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2918090,
+      "name": "Fear The Timeloop",
+      "playtime_2weeks": 533,
+      "playtime_forever": 520,
+      "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
+      "playtime_windows_forever": 520,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1597580,
       "name": "Clid the Snail",
       "playtime_2weeks": 439,
@@ -168,17 +179,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2918090,
-      "name": "Fear The Timeloop",
-      "playtime_2weeks": 347,
-      "playtime_forever": 347,
-      "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
-      "playtime_windows_forever": 347,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 2101960,
       "name": "Cronos: The New Dawn",
       "playtime_2weeks": 300,
@@ -196,17 +196,6 @@
       "playtime_forever": 1117,
       "img_icon_url": "dbc0f0af8d59826ff370f613098192e11609e8f4",
       "playtime_windows_forever": 1117,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1598780,
-      "name": "Silly Polly Beast",
-      "playtime_2weeks": 166,
-      "playtime_forever": 1198,
-      "img_icon_url": "983d92508118703b60c6f9a6424beb9545bffbda",
-      "playtime_windows_forever": 1198,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
