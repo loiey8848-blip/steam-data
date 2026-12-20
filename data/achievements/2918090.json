@@ -3,9 +3,9 @@
   "appid": 2918090,
   "game": "Fear The Timeloop",
   "total": 37,
-  "unlocked": 34,
-  "percent": 91.9,
-  "updated_at_utc": "2026-12-20T19:51:24.913295+00:00",
+  "unlocked": 36,
+  "percent": 97.3,
+  "updated_at_utc": "2026-12-20T23:08:27.211222+00:00",
   "achievements": [
     {
       "apiname": "CHAPTER_1_COMPLETE",
@@ -72,8 +72,8 @@
     },
     {
       "apiname": "GAME_HARD_COMPLETE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797806297,
       "name": "Seasoned Sheriff",
       "description": "Complete the game on Hardcore mode."
     },
@@ -107,8 +107,8 @@
     },
     {
       "apiname": "BAD_ENDING",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797806297,
       "name": "Divine Comedy",
       "description": ""
     },
