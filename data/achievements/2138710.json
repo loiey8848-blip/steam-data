@@ -1,0 +1,438 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 2138710,
+  "game": "Sifu",
+  "total": 61,
+  "unlocked": 12,
+  "percent": 19.7,
+  "updated_at_utc": "2026-12-21T04:10:40.642796+00:00",
+  "achievements": [
+    {
+      "apiname": "SifuPlatinum",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fist of the Immortal",
+      "description": "All achievements unlocked! Thank you for playing."
+    },
+    {
+      "apiname": "Prologue",
+      "achieved": 1,
+      "unlocktime": 1797816832,
+      "name": "The Old Grandmaster",
+      "description": ""
+    },
+    {
+      "apiname": "Vengeance_H1",
+      "achieved": 1,
+      "unlocktime": 1797821889,
+      "name": "The Assault",
+      "description": ""
+    },
+    {
+      "apiname": "Vengeance_H2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Hateful Pole Fighter",
+      "description": ""
+    },
+    {
+      "apiname": "Vengeance_H3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A Lady's Blood in the Snow",
+      "description": ""
+    },
+    {
+      "apiname": "Vengeance_H4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Lady Wing Chun",
+      "description": ""
+    },
+    {
+      "apiname": "Vengeance_H5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Furious Fists",
+      "description": ""
+    },
+    {
+      "apiname": "Wude_H1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Muk Yan Master",
+      "description": ""
+    },
+    {
+      "apiname": "Wude_H2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Tiger on Fire",
+      "description": ""
+    },
+    {
+      "apiname": "Wude_H3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Source of Flying Daggers",
+      "description": ""
+    },
+    {
+      "apiname": "Wude_H4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Iron Money",
+      "description": ""
+    },
+    {
+      "apiname": "Wude_H5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Legendary Talismans of Wuxing",
+      "description": ""
+    },
+    {
+      "apiname": "MidAge",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Scareless",
+      "description": "Beat the game while being 50 years old or less."
+    },
+    {
+      "apiname": "LowAge",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Prodigal Child",
+      "description": "Beat the game while being 25 years old or less."
+    },
+    {
+      "apiname": "DeathlessBoss_Trophy",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Kill Nil",
+      "description": "Beat any boss without dying."
+    },
+    {
+      "apiname": "Detective_H1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Detective Story",
+      "description": "Complete the Squats' detective board."
+    },
+    {
+      "apiname": "Detective_H2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Drunken Fighter",
+      "description": "Complete the Club's detective board."
+    },
+    {
+      "apiname": "Detective_H3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Martial Artist",
+      "description": "Complete the Museum's detective board."
+    },
+    {
+      "apiname": "Detective_H4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Knowledge Greed",
+      "description": "Complete the Tower's detective board."
+    },
+    {
+      "apiname": "Detective_H5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Healing Memory",
+      "description": "Complete the Sanctuary's detective board."
+    },
+    {
+      "apiname": "Traversal_Trophy",
+      "achieved": 1,
+      "unlocktime": 1797818219,
+      "name": "Stuntmaster",
+      "description": "Climbing and going across the environment allows you to control the flow of the fight."
+    },
+    {
+      "apiname": "ThrowAI_Trophy",
+      "achieved": 1,
+      "unlocktime": 1797819062,
+      "name": "Dance of the Praying Mantis",
+      "description": "Throwing enemies around makes handling big groups easier. (Ignored in training mode.)"
+    },
+    {
+      "apiname": "ThrowEE_Trophy",
+      "achieved": 1,
+      "unlocktime": 1797822912,
+      "name": "Street Fighting",
+      "description": "Anything can be a weapon, so keep using your environment to your advantage. All is fair in such fights! (Ignored in training mode.)"
+    },
+    {
+      "apiname": "AnySkill_Trophy",
+      "achieved": 1,
+      "unlocktime": 1797817677,
+      "name": "Life is your teacher",
+      "description": "Unlock your first skill."
+    },
+    {
+      "apiname": "PermaSkill_Trophy",
+      "achieved": 1,
+      "unlocktime": 1797825920,
+      "name": "State of constant learning",
+      "description": "Permanently unlock a skill for the first time."
+    },
+    {
+      "apiname": "ShrineMind",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Qi Gong: Mind",
+      "description": "Receive the highest XP-based shrine reward for the first time."
+    },
+    {
+      "apiname": "ShrineSpirit",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Qi Gong: Breath",
+      "description": "Receive the highest score-based shrine reward for the first time."
+    },
+    {
+      "apiname": "ShrineBody",
+      "achieved": 1,
+      "unlocktime": 1797820327,
+      "name": "Qi Gong: Essence",
+      "description": "Receive the highest age-based shrine reward for the first time."
+    },
+    {
+      "apiname": "Takedown_Trophy",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The 36th Chamber of Kung-Fu",
+      "description": "Bare handed or with a weapon, standing up, against a wall, a ledge, or on the ground... Perform each takedown type at least once."
+    },
+    {
+      "apiname": "FocusAttack_Trophy",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Master of the Phoenix Eye Fist",
+      "description": "Use each Focus Attack at least once. (Ignored in introduction level.)"
+    },
+    {
+      "apiname": "ComboMid",
+      "achieved": 1,
+      "unlocktime": 1797824657,
+      "name": "I know Kung-Fu",
+      "description": "Reach a level score of 10 000."
+    },
+    {
+      "apiname": "ComboHigh",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Ferocity, speed, strength, accuracy",
+      "description": "Reach a level score of 20 000."
+    },
+    {
+      "apiname": "ReachMaxAge",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Old Child",
+      "description": "Reach your oldest appearance. Will you still have enough strength left to reach your goal?"
+    },
+    {
+      "apiname": "BladeOneShot",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Sword Stained With Blood",
+      "description": "Successfully use a blade weapon's one-shot attack on an enemy. (Ignored in training mode.)"
+    },
+    {
+      "apiname": "TimedTakedown",
+      "achieved": 1,
+      "unlocktime": 1797819784,
+      "name": "Lightning Hands",
+      "description": "Perform 3 takedowns within 12 seconds. (Ignored in introduction level.)"
+    },
+    {
+      "apiname": "WideStrike",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Kung-Fu Tussle",
+      "description": "Hit 3 enemies in a single strike. (Ignored in introduction level.)"
+    },
+    {
+      "apiname": "Calbot_Trophy",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Path of the Prospect",
+      "description": ""
+    },
+    {
+      "apiname": "CustomTrophy_H1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Rumble in the Hangar",
+      "description": "In the Squats, clear the hangar in less than 1 minute 20 seconds after being detected by the main group."
+    },
+    {
+      "apiname": "CustomTrophy_H2",
+      "achieved": 1,
+      "unlocktime": 1797823755,
+      "name": "The Pit Protector",
+      "description": "In the Club's pit, beat the Juggernaut before any other enemy is beaten."
+    },
+    {
+      "apiname": "CustomTrophy_H3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Be like water my friend",
+      "description": "In the Museum, throw an enemy into the fountain from a higher floor."
+    },
+    {
+      "apiname": "CustomTrophy_H4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Take damage to save time",
+      "description": "In the Tower's caves, drop from a high point to get deeper faster."
+    },
+    {
+      "apiname": "CustomTrophy_H5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Warriors from the Mountain",
+      "description": "In the Sanctuary, throw an enemy into the mountains."
+    },
+    {
+      "apiname": "PhotoMode_Trophy",
+      "achieved": 1,
+      "unlocktime": 1797817014,
+      "name": "Come Snap With Me",
+      "description": "Give the Photo Mode a shot!"
+    },
+    {
+      "apiname": "Arena_UnlockPack",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Project Arena",
+      "description": "Unlock a new arena pack."
+    },
+    {
+      "apiname": "Arena_3Stamps",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Diligence as a goal",
+      "description": "Get 3 stamps in any arena challenge."
+    },
+    {
+      "apiname": "Arena_25Challenges",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Bloody Sport",
+      "description": "Clear 25 different arena challenges."
+    },
+    {
+      "apiname": "Arena_45Challenges",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Martial Hub",
+      "description": "Clear 45 different arena challenges."
+    },
+    {
+      "apiname": "Arena_GoldManhunt",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Deadly Venom",
+      "description": ""
+    },
+    {
+      "apiname": "Arena_GoldCapture",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Secure, Protect, Leave",
+      "description": ""
+    },
+    {
+      "apiname": "Arena_GoldSurvival",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The best strikes are the ones we avoid",
+      "description": ""
+    },
+    {
+      "apiname": "Arena_GoldTimePerf",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A Touch of Acumen",
+      "description": ""
+    },
+    {
+      "apiname": "Arena_TigerAll",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Crouching Tiger",
+      "description": "Clear all tiger arena challenges."
+    },
+    {
+      "apiname": "Arena_DragonAll",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Hidden Dragon",
+      "description": "Clear all dragon arena challenges."
+    },
+    {
+      "apiname": "Arena_HighStamps",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Skill and an even stronger will",
+      "description": "Collect 240 stamps in arenas."
+    },
+    {
+      "apiname": "Arena_HeliportAllOut",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Master of the Flying Assassins",
+      "description": "Clear any challenge of the Heliport arena by throwing all enemies out."
+    },
+    {
+      "apiname": "Arena_SnowballKill",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Here Cometh the Iceman",
+      "description": "Finish the target with a snowball in the \"Cyclone\" arena challenge."
+    },
+    {
+      "apiname": "Arena_LakeKill",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fighter in the Pond",
+      "description": "Throw the Disciple in the lake in the \"Bellowing Mountains\" arena challenge."
+    },
+    {
+      "apiname": "Arena_Car",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Bonus Stage",
+      "description": ""
+    },
+    {
+      "apiname": "Arena_Music",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Beatmaker",
+      "description": ""
+    },
+    {
+      "apiname": "Arena_CustomMode",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fight the way you practice",
+      "description": "Clear an arena challenge with the Custom Mode enabled."
+    },
+    {
+      "apiname": "Arena_Randomizer",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A Bit Of Everything, Simultaneously",
+      "description": "Attempt to clear any level with the Modifiers Randomizer enabled."
+    }
+  ]
+}
