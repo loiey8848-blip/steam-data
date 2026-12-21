@@ -3,9 +3,9 @@
   "appid": 2138710,
   "game": "Sifu",
   "total": 61,
-  "unlocked": 34,
-  "percent": 55.7,
-  "updated_at_utc": "2026-12-21T14:23:19.201453+00:00",
+  "unlocked": 36,
+  "percent": 59.0,
+  "updated_at_utc": "2026-12-21T22:53:50.539669+00:00",
   "achievements": [
     {
       "apiname": "SifuPlatinum",
@@ -128,8 +128,8 @@
     },
     {
       "apiname": "Detective_H3",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797864034,
       "name": "Martial Artist",
       "description": "Complete the Museum's detective board."
     },
@@ -212,8 +212,8 @@
     },
     {
       "apiname": "FocusAttack_Trophy",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797865478,
       "name": "Master of the Phoenix Eye Fist",
       "description": "Use each Focus Attack at least once. (Ignored in introduction level.)"
     },
