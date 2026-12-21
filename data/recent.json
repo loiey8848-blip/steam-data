@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-21T04:11:12.595524+00:00",
+  "updated_at_utc": "2026-12-21T14:23:50.858602+00:00",
   "games": [
     {
       "appid": 883710,
@@ -25,17 +25,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1196590,
-      "name": "Resident Evil Village",
-      "playtime_2weeks": 1951,
-      "playtime_forever": 2235,
-      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
-      "playtime_windows_forever": 2235,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3678970,
       "name": "TBH: Task Bar Hero",
       "playtime_2weeks": 1944,
@@ -53,6 +42,17 @@
       "playtime_forever": 2538,
       "img_icon_url": "817358b8013c55831ea10d031ef9c0b151110826",
       "playtime_windows_forever": 2538,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1196590,
+      "name": "Resident Evil Village",
+      "playtime_2weeks": 1751,
+      "playtime_forever": 2235,
+      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
+      "playtime_windows_forever": 2235,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -97,6 +97,17 @@
       "playtime_forever": 937,
       "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
       "playtime_windows_forever": 937,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2138710,
+      "name": "Sifu",
+      "playtime_2weeks": 769,
+      "playtime_forever": 769,
+      "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
+      "playtime_windows_forever": 769,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -190,17 +201,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2101960,
-      "name": "Cronos: The New Dawn",
-      "playtime_2weeks": 201,
-      "playtime_forever": 3484,
-      "img_icon_url": "d832ad543e3335f6b75acadedcb0dae460770da4",
-      "playtime_windows_forever": 3484,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 744190,
       "name": "Rusty Lake Paradise",
       "playtime_2weeks": 157,
@@ -218,17 +218,6 @@
       "playtime_forever": 222,
       "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
       "playtime_windows_forever": 222,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2138710,
-      "name": "Sifu",
-      "playtime_2weeks": 150,
-      "playtime_forever": 150,
-      "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
-      "playtime_windows_forever": 150,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
