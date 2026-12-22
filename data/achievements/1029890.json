@@ -3,9 +3,9 @@
   "appid": 1029890,
   "game": "Layers of Fear 2",
   "total": 32,
-  "unlocked": 9,
-  "percent": 28.1,
-  "updated_at_utc": "2026-12-22T13:34:08.523177+00:00",
+  "unlocked": 26,
+  "percent": 81.2,
+  "updated_at_utc": "2026-12-22T20:15:23.736345+00:00",
   "achievements": [
     {
       "apiname": "find_one_poster",
@@ -16,8 +16,8 @@
     },
     {
       "apiname": "collect_all_posters",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797961248,
       "name": "Body of Work",
       "description": "Bring all the movie posters to your cabin"
     },
@@ -44,8 +44,8 @@
     },
     {
       "apiname": "hear_all_interviews",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797961611,
       "name": "Full Scoop",
       "description": "Listen to all the phonograph interviews"
     },
@@ -58,8 +58,8 @@
     },
     {
       "apiname": "ending_brother",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797960946,
       "name": "Flame",
       "description": ""
     },
@@ -79,43 +79,43 @@
     },
     {
       "apiname": "ch1_disobey",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797963959,
       "name": "Go Off Script",
       "description": "Ignore direction during the first key scene"
     },
     {
       "apiname": "ch2_obey",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797947769,
       "name": "Trust Your Instincts",
       "description": "Follow direction during the second key scene"
     },
     {
       "apiname": "ch2_disobey",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797966421,
       "name": "Show Restraint",
       "description": "Ignore direction during the second key scene"
     },
     {
       "apiname": "ch3_obey",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797952401,
       "name": "Find Your Inner Voice",
       "description": "Follow his direction during the third key scene"
     },
     {
       "apiname": "ch3_disobey",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797968764,
       "name": "Let Go of Your Fear",
       "description": "Follow her direction during the third key scene"
     },
     {
       "apiname": "ch4_obey",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797957041,
       "name": "Go With the Flow",
       "description": "Follow direction during the fourth key scene"
     },
@@ -142,8 +142,8 @@
     },
     {
       "apiname": "save_all_rats",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797957883,
       "name": "Se7en Seas",
       "description": "Save all the lost souls"
     },
@@ -156,15 +156,15 @@
     },
     {
       "apiname": "spy_all_items",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797961794,
       "name": "Fisher King",
       "description": "Spot everything through the spyglass"
     },
     {
       "apiname": "decrypt_one_myth",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797961916,
       "name": "You Can't Handle the Truth",
       "description": "Decrypt a mysterious item"
     },
@@ -184,22 +184,22 @@
     },
     {
       "apiname": "we_dont_talk_about_it",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797948492,
       "name": "We Don't Talk About It",
       "description": ""
     },
     {
       "apiname": "closed_casket",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797956018,
       "name": "Closed Casket",
       "description": "Seal the Formless Man in a coffin"
     },
     {
       "apiname": "beautiful_mind",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797946626,
       "name": "A Beautiful Mind",
       "description": "Complete the clock puzzle without a single mistake"
     },
@@ -212,8 +212,8 @@
     },
     {
       "apiname": "rocket_science",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797951138,
       "name": "Rocket Science",
       "description": "Journey through space without hitting a single obstacle"
     },
@@ -226,8 +226,8 @@
     },
     {
       "apiname": "repair_restore_rebuild",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797950235,
       "name": "Repair, Restore, Rebuild",
       "description": "Rebuild what was once broken. At least try."
     }
