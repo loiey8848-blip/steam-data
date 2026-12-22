@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-21T22:54:21.976542+00:00",
+  "updated_at_utc": "2026-12-22T05:44:28.721668+00:00",
   "games": [
     {
       "appid": 883710,
@@ -49,7 +49,7 @@
     {
       "appid": 1196590,
       "name": "Resident Evil Village",
-      "playtime_2weeks": 1662,
+      "playtime_2weeks": 1475,
       "playtime_forever": 2235,
       "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
       "playtime_windows_forever": 2235,
@@ -91,23 +91,23 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2138710,
+      "name": "Sifu",
+      "playtime_2weeks": 946,
+      "playtime_forever": 946,
+      "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
+      "playtime_windows_forever": 946,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 2918090,
       "name": "Fear The Timeloop",
       "playtime_2weeks": 937,
       "playtime_forever": 937,
       "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
       "playtime_windows_forever": 937,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2138710,
-      "name": "Sifu",
-      "playtime_2weeks": 865,
-      "playtime_forever": 865,
-      "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
-      "playtime_windows_forever": 865,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -218,6 +218,17 @@
       "playtime_forever": 222,
       "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
       "playtime_windows_forever": 222,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2868840,
+      "name": "Slay the Spire 2",
+      "playtime_2weeks": 129,
+      "playtime_forever": 130,
+      "img_icon_url": "f92b09dab91f1d1738f72fe0dd9be18dcc2901f9",
+      "playtime_windows_forever": 130,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

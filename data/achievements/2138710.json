@@ -3,9 +3,9 @@
   "appid": 2138710,
   "game": "Sifu",
   "total": 61,
-  "unlocked": 36,
-  "percent": 59.0,
-  "updated_at_utc": "2026-12-21T22:53:50.539669+00:00",
+  "unlocked": 39,
+  "percent": 63.9,
+  "updated_at_utc": "2026-12-22T05:43:58.081650+00:00",
   "achievements": [
     {
       "apiname": "SifuPlatinum",
@@ -86,15 +86,15 @@
     },
     {
       "apiname": "Wude_H5",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797909523,
       "name": "Legendary Talismans of Wuxing",
       "description": ""
     },
     {
       "apiname": "MidAge",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797909523,
       "name": "Scareless",
       "description": "Beat the game while being 50 years old or less."
     },
@@ -142,8 +142,8 @@
     },
     {
       "apiname": "Detective_H5",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797909523,
       "name": "Healing Memory",
       "description": "Complete the Sanctuary's detective board."
     },
