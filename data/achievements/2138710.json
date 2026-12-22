@@ -3,14 +3,14 @@
   "appid": 2138710,
   "game": "Sifu",
   "total": 61,
-  "unlocked": 39,
-  "percent": 63.9,
-  "updated_at_utc": "2026-12-22T05:43:58.081650+00:00",
+  "unlocked": 43,
+  "percent": 70.5,
+  "updated_at_utc": "2026-12-22T13:35:07.116023+00:00",
   "achievements": [
     {
       "apiname": "SifuPlatinum",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797932193,
       "name": "Fist of the Immortal",
       "description": "All achievements unlocked! Thank you for playing."
     },
@@ -100,8 +100,8 @@
     },
     {
       "apiname": "LowAge",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797932193,
       "name": "Prodigal Child",
       "description": "Beat the game while being 25 years old or less."
     },
@@ -205,8 +205,8 @@
     },
     {
       "apiname": "Takedown_Trophy",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797925523,
       "name": "The 36th Chamber of Kung-Fu",
       "description": "Bare handed or with a weapon, standing up, against a wall, a ledge, or on the ground... Perform each takedown type at least once."
     },
@@ -226,8 +226,8 @@
     },
     {
       "apiname": "ComboHigh",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797921380,
       "name": "Ferocity, speed, strength, accuracy",
       "description": "Reach a level score of 20 000."
     },

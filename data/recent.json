@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-22T05:44:28.721668+00:00",
+  "updated_at_utc": "2026-12-22T13:35:36.713632+00:00",
   "games": [
     {
       "appid": 883710,
@@ -47,17 +47,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1196590,
-      "name": "Resident Evil Village",
-      "playtime_2weeks": 1475,
-      "playtime_forever": 2235,
-      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
-      "playtime_windows_forever": 2235,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1693980,
       "name": "Dead Space",
       "playtime_2weeks": 1413,
@@ -93,10 +82,21 @@
     {
       "appid": 2138710,
       "name": "Sifu",
-      "playtime_2weeks": 946,
-      "playtime_forever": 946,
+      "playtime_2weeks": 1148,
+      "playtime_forever": 1148,
       "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
-      "playtime_windows_forever": 946,
+      "playtime_windows_forever": 1148,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1196590,
+      "name": "Resident Evil Village",
+      "playtime_2weeks": 1004,
+      "playtime_forever": 2235,
+      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
+      "playtime_windows_forever": 2235,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -225,10 +225,10 @@
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "playtime_2weeks": 129,
-      "playtime_forever": 130,
+      "playtime_2weeks": 150,
+      "playtime_forever": 151,
       "img_icon_url": "f92b09dab91f1d1738f72fe0dd9be18dcc2901f9",
-      "playtime_windows_forever": 130,
+      "playtime_windows_forever": 151,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -240,6 +240,17 @@
       "playtime_forever": 319,
       "img_icon_url": "0ed54f72d51f8090bb2ab0f6467bd85ca25ddefc",
       "playtime_windows_forever": 127,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1029890,
+      "name": "Layers of Fear 2",
+      "playtime_2weeks": 90,
+      "playtime_forever": 90,
+      "img_icon_url": "a535260f9f79693395ebc351a4ef14cd51480171",
+      "playtime_windows_forever": 90,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
