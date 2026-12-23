@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-23T02:01:15.472147+00:00",
+  "updated_at_utc": "2026-12-23T08:38:38.690114+00:00",
   "games": [
     {
       "appid": 883710,
@@ -190,12 +190,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1196590,
-      "name": "Resident Evil Village",
-      "playtime_2weeks": 322,
-      "playtime_forever": 2235,
-      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
-      "playtime_windows_forever": 2235,
+      "appid": 1880330,
+      "name": "Sanfu",
+      "playtime_2weeks": 299,
+      "playtime_forever": 299,
+      "img_icon_url": "092ce01de61a9489f43f37a83ff707ddfb2341ef",
+      "playtime_windows_forever": 299,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -289,6 +289,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 262060,
+      "name": "Darkest Dungeon®",
+      "playtime_2weeks": 54,
+      "playtime_forever": 197,
+      "img_icon_url": "af219e7f9ed0506cb0954aabb7f24a45e38d28e4",
+      "playtime_windows_forever": 195,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 2,
+      "playtime_deck_forever": 2
+    },
+    {
       "appid": 5467120,
       "name": "GEARSMITH",
       "playtime_2weeks": 53,
@@ -317,6 +328,17 @@
       "playtime_forever": 774,
       "img_icon_url": "f7193da1da8ce064c50f5e047111d7a7a3c11251",
       "playtime_windows_forever": 774,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1045720,
+      "name": "The Coma 2: Vicious Sisters",
+      "playtime_2weeks": 30,
+      "playtime_forever": 30,
+      "img_icon_url": "ba2c9c81efc2c2fca63d08bdef97f6f4f1d6e3d2",
+      "playtime_windows_forever": 30,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

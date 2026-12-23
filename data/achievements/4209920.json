@@ -2,10 +2,10 @@
   "steamid": "76561198098784097",
   "appid": 4209920,
   "game": "不问凡尘",
-  "total": 96,
+  "total": 102,
   "unlocked": 24,
-  "percent": 25.0,
-  "updated_at_utc": "2026-12-23T02:01:14.580169+00:00",
+  "percent": 23.5,
+  "updated_at_utc": "2026-12-23T08:38:38.022992+00:00",
   "achievements": [
     {
       "apiname": "ACH020",
@@ -678,6 +678,48 @@
       "unlocktime": 0,
       "name": "十八摸Ⅳ",
       "description": "完成10位不同入住小重天仙友的全部18个触摸视频反馈。"
+    },
+    {
+      "apiname": "ACH124",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "灵宠初契",
+      "description": "与1只灵宠结契。"
+    },
+    {
+      "apiname": "ACH125",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "灵契成群",
+      "description": "与3只灵宠结契。"
+    },
+    {
+      "apiname": "ACH126",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "群灵相随",
+      "description": "与5只灵宠结契。"
+    },
+    {
+      "apiname": "ACH127",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "十灵同契",
+      "description": "与10只灵宠结契。"
+    },
+    {
+      "apiname": "ACH128",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "灵宠凝丹",
+      "description": "培养1只战宠达到凝丹等阶。"
+    },
+    {
+      "apiname": "ACH129",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "灵宠化形",
+      "description": "培养1只战宠达到化形等阶。"
     }
   ]
 }

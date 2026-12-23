@@ -1,8 +1,18 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-23T02:01:15.472147+00:00",
-  "owned_games": 1781,
-  "new_games": [],
+  "updated_at_utc": "2026-12-23T08:38:38.690114+00:00",
+  "owned_games": 1782,
+  "new_games": [
+    {
+      "appid": 5460910,
+      "name": "Mayday Airways",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    }
+  ],
   "games": [
     {
       "appid": 3768760,
@@ -2806,11 +2816,11 @@
     {
       "appid": 262060,
       "name": "Darkest Dungeon®",
-      "playtime_minutes": 143,
-      "playtime_hours": 2.4,
-      "last_played_unix": 1698757594,
-      "last_played_utc": "2023-10-31T13:06:34+00:00",
-      "recent": false
+      "playtime_minutes": 197,
+      "playtime_hours": 3.3,
+      "last_played_unix": 1798000513,
+      "last_played_utc": "2026-12-23T04:35:13+00:00",
+      "recent": true
     },
     {
       "appid": 50620,
@@ -7979,6 +7989,15 @@
       "recent": false
     },
     {
+      "appid": 5460910,
+      "name": "Mayday Airways",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false
+    },
+    {
       "appid": 450190,
       "name": "Maze Lord",
       "playtime_minutes": 275,
@@ -11059,11 +11078,11 @@
     {
       "appid": 1880330,
       "name": "Sanfu",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 299,
+      "playtime_hours": 5.0,
+      "last_played_unix": 1798010236,
+      "last_played_utc": "2026-12-23T07:17:16+00:00",
+      "recent": true
     },
     {
       "appid": 820240,
@@ -13021,11 +13040,11 @@
     {
       "appid": 1045720,
       "name": "The Coma 2: Vicious Sisters",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 30,
+      "playtime_hours": 0.5,
+      "last_played_unix": 1798013753,
+      "last_played_utc": "2026-12-23T08:15:53+00:00",
+      "recent": true
     },
     {
       "appid": 1781890,

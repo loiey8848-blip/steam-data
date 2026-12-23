@@ -1,0 +1,74 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 1880330,
+  "game": "Sanfu",
+  "total": 9,
+  "unlocked": 9,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-23T08:37:54.146715+00:00",
+  "achievements": [
+    {
+      "apiname": "a_1",
+      "achieved": 1,
+      "unlocktime": 1797993733,
+      "name": "桃色秘事",
+      "description": "通关序章"
+    },
+    {
+      "apiname": "a_2",
+      "achieved": 1,
+      "unlocktime": 1797996316,
+      "name": "墙中佛",
+      "description": "通关第一章"
+    },
+    {
+      "apiname": "a_3",
+      "achieved": 1,
+      "unlocktime": 1798002413,
+      "name": "妙法莲华",
+      "description": "通关第二章"
+    },
+    {
+      "apiname": "a_4",
+      "achieved": 1,
+      "unlocktime": 1798003435,
+      "name": "秘密点播台",
+      "description": "通关点播台章"
+    },
+    {
+      "apiname": "a_5",
+      "achieved": 1,
+      "unlocktime": 1798005718,
+      "name": "文艺汇演",
+      "description": "通关第三章上"
+    },
+    {
+      "apiname": "a_6",
+      "achieved": 1,
+      "unlocktime": 1798007580,
+      "name": "二桃杀三士",
+      "description": "通关第三章下"
+    },
+    {
+      "apiname": "a_7",
+      "achieved": 1,
+      "unlocktime": 1798009266,
+      "name": "镜花水月",
+      "description": "通关终章"
+    },
+    {
+      "apiname": "a_8",
+      "achieved": 1,
+      "unlocktime": 1798009929,
+      "name": "假作真时真亦假",
+      "description": ""
+    },
+    {
+      "apiname": "a_9",
+      "achieved": 1,
+      "unlocktime": 1798010232,
+      "name": "缘生缘灭",
+      "description": ""
+    }
+  ]
+}
