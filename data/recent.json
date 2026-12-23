@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-23T08:38:38.690114+00:00",
+  "updated_at_utc": "2026-12-23T17:05:12.690543+00:00",
   "games": [
     {
       "appid": 883710,
@@ -47,17 +47,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1693980,
-      "name": "Dead Space",
-      "playtime_2weeks": 1413,
-      "playtime_forever": 1901,
-      "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
-      "playtime_windows_forever": 1901,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 952060,
       "name": "Resident Evil 3",
       "playtime_2weeks": 1409,
@@ -86,6 +75,17 @@
       "playtime_forever": 1148,
       "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
       "playtime_windows_forever": 1148,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1693980,
+      "name": "Dead Space",
+      "playtime_2weeks": 1033,
+      "playtime_forever": 1901,
+      "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
+      "playtime_windows_forever": 1901,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -168,6 +168,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1045720,
+      "name": "The Coma 2: Vicious Sisters",
+      "playtime_2weeks": 524,
+      "playtime_forever": 524,
+      "img_icon_url": "ba2c9c81efc2c2fca63d08bdef97f6f4f1d6e3d2",
+      "playtime_windows_forever": 524,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1597580,
       "name": "Clid the Snail",
       "playtime_2weeks": 439,
@@ -234,23 +245,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4209920,
-      "name": "不问凡尘",
-      "playtime_2weeks": 156,
-      "playtime_forever": 222,
-      "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
-      "playtime_windows_forever": 222,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 435120,
       "name": "Rusty Lake Hotel",
       "playtime_2weeks": 127,
       "playtime_forever": 319,
       "img_icon_url": "0ed54f72d51f8090bb2ab0f6467bd85ca25ddefc",
       "playtime_windows_forever": 127,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 4209920,
+      "name": "不问凡尘",
+      "playtime_2weeks": 109,
+      "playtime_forever": 222,
+      "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
+      "playtime_windows_forever": 222,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -311,17 +322,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1629520,
-      "name": "A Little to the Left",
-      "playtime_2weeks": 43,
-      "playtime_forever": 181,
-      "img_icon_url": "e783c2eadbfd7887a3c75a9f5e8ae60ef7296b90",
-      "playtime_windows_forever": 181,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3410180,
       "name": "Overlooting",
       "playtime_2weeks": 42,
@@ -333,12 +333,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1045720,
-      "name": "The Coma 2: Vicious Sisters",
-      "playtime_2weeks": 30,
-      "playtime_forever": 30,
-      "img_icon_url": "ba2c9c81efc2c2fca63d08bdef97f6f4f1d6e3d2",
-      "playtime_windows_forever": 30,
+      "appid": 1629520,
+      "name": "A Little to the Left",
+      "playtime_2weeks": 28,
+      "playtime_forever": 181,
+      "img_icon_url": "e783c2eadbfd7887a3c75a9f5e8ae60ef7296b90",
+      "playtime_windows_forever": 181,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -350,17 +350,6 @@
       "playtime_forever": 15,
       "img_icon_url": "9abe117e38f9abc011c0b33087646be4b30681cf",
       "playtime_windows_forever": 15,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2459550,
-      "name": "Emberward",
-      "playtime_2weeks": 9,
-      "playtime_forever": 808,
-      "img_icon_url": "506b6d41af26db80cd496b376fdaecb03938dd02",
-      "playtime_windows_forever": 808,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
