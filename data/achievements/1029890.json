@@ -3,9 +3,9 @@
   "appid": 1029890,
   "game": "Layers of Fear 2",
   "total": 32,
-  "unlocked": 26,
-  "percent": 81.2,
-  "updated_at_utc": "2026-12-22T20:15:23.736345+00:00",
+  "unlocked": 32,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-23T01:59:43.543289+00:00",
   "achievements": [
     {
       "apiname": "find_one_poster",
@@ -30,8 +30,8 @@
     },
     {
       "apiname": "view_all_photos",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797973455,
       "name": "A Mosaic of Misery",
       "description": "View all the photo slides in your cabin"
     },
@@ -51,8 +51,8 @@
     },
     {
       "apiname": "ending_sister",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797972909,
       "name": "Forever",
       "description": ""
     },
@@ -65,8 +65,8 @@
     },
     {
       "apiname": "ending_madness",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797981803,
       "name": "Formless",
       "description": ""
     },
@@ -121,22 +121,22 @@
     },
     {
       "apiname": "ch4_disobey",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797970987,
       "name": "Go Against the Grain",
       "description": "Ignore direction during the fourth key scene"
     },
     {
       "apiname": "collect_all_myths",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797973212,
       "name": "We Are Not Alone",
       "description": "Bring all the mysterious items to your cabin"
     },
     {
       "apiname": "see_every_ending",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1797981803,
       "name": "Rule of Three",
       "description": ""
     },

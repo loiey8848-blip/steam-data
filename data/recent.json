@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-22T20:16:51.782685+00:00",
+  "updated_at_utc": "2026-12-23T02:01:15.472147+00:00",
   "games": [
     {
       "appid": 883710,
@@ -135,6 +135,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1029890,
+      "name": "Layers of Fear 2",
+      "playtime_2weeks": 687,
+      "playtime_forever": 687,
+      "img_icon_url": "a535260f9f79693395ebc351a4ef14cd51480171",
+      "playtime_windows_forever": 687,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 820540,
       "name": "Bloodroots",
       "playtime_2weeks": 663,
@@ -146,34 +157,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1196590,
-      "name": "Resident Evil Village",
-      "playtime_2weeks": 645,
-      "playtime_forever": 2235,
-      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
-      "playtime_windows_forever": 2235,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3167550,
       "name": "Tiny Pasture",
       "playtime_2weeks": 590,
       "playtime_forever": 3838,
       "img_icon_url": "f71b6fbdab14f65f2d84e86d382bbfe2f37c242f",
       "playtime_windows_forever": 3838,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1029890,
-      "name": "Layers of Fear 2",
-      "playtime_2weeks": 480,
-      "playtime_forever": 480,
-      "img_icon_url": "a535260f9f79693395ebc351a4ef14cd51480171",
-      "playtime_windows_forever": 480,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -196,6 +185,17 @@
       "playtime_forever": 851,
       "img_icon_url": "7e0e360b65bd59eb7ac9a25e78c6ac715a05d243",
       "playtime_windows_forever": 851,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1196590,
+      "name": "Resident Evil Village",
+      "playtime_2weeks": 322,
+      "playtime_forever": 2235,
+      "img_icon_url": "d97fb0681f9517c65a9d7ba9dd7e63f775375645",
+      "playtime_windows_forever": 2235,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
