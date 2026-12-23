@@ -3,9 +3,9 @@
   "appid": 1045720,
   "game": "The Coma 2: Vicious Sisters",
   "total": 35,
-  "unlocked": 32,
-  "percent": 91.4,
-  "updated_at_utc": "2026-12-23T17:03:40.524465+00:00",
+  "unlocked": 35,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-23T22:38:28.081255+00:00",
   "achievements": [
     {
       "apiname": "Achievement_1",
@@ -177,8 +177,8 @@
     },
     {
       "apiname": "Achievement_25",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798053002,
       "name": "The Great Sacrifice",
       "description": ""
     },
@@ -198,15 +198,15 @@
     },
     {
       "apiname": "Achievement_28",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798047597,
       "name": "Just a Flesh Wound",
       "description": ""
     },
     {
       "apiname": "Achievement_29",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798050960,
       "name": "I'm Invincible!",
       "description": ""
     },

@@ -1,0 +1,221 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 1623940,
+  "game": "Bramble: The Mountain King",
+  "total": 30,
+  "unlocked": 21,
+  "percent": 70.0,
+  "updated_at_utc": "2026-12-23T22:39:12.757810+00:00",
+  "achievements": [
+    {
+      "apiname": "BEATBUTCHER",
+      "achieved": 1,
+      "unlocktime": 1798055843,
+      "name": "Butcher",
+      "description": ""
+    },
+    {
+      "apiname": "BEATNAECKEN",
+      "achieved": 1,
+      "unlocktime": 1798059041,
+      "name": "Näcken",
+      "description": ""
+    },
+    {
+      "apiname": "BEATCROWANDAH",
+      "achieved": 1,
+      "unlocktime": 1798061751,
+      "name": "Kärrhäxan",
+      "description": ""
+    },
+    {
+      "apiname": "BEATSKOGSRA",
+      "achieved": 1,
+      "unlocktime": 1798063499,
+      "name": "Skogsrået",
+      "description": ""
+    },
+    {
+      "apiname": "BEATPESTA",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Pesta",
+      "description": ""
+    },
+    {
+      "apiname": "BEATREAM3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Bramble",
+      "description": "Free yourself from Bramble"
+    },
+    {
+      "apiname": "BEATKING",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Mountain King",
+      "description": ""
+    },
+    {
+      "apiname": "COMPLETEGAME",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Home Again",
+      "description": "Complete the game"
+    },
+    {
+      "apiname": "JUMPEDONMUSHROOMS",
+      "achieved": 1,
+      "unlocktime": 1798054338,
+      "name": "Bouncy",
+      "description": ""
+    },
+    {
+      "apiname": "COLLECTOR",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Collector",
+      "description": "Find all wooden figurines"
+    },
+    {
+      "apiname": "BOOKREAD",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Book worm",
+      "description": "Find all story books"
+    },
+    {
+      "apiname": "SKOGSRA100STABS",
+      "achieved": 1,
+      "unlocktime": 1798063376,
+      "name": "Murderer",
+      "description": ""
+    },
+    {
+      "apiname": "PUSHEDGNOMEINMEAT",
+      "achieved": 1,
+      "unlocktime": 1798057111,
+      "name": "Bait",
+      "description": "Sacrifice the gnome"
+    },
+    {
+      "apiname": "APPLEINGOAL",
+      "achieved": 1,
+      "unlocktime": 1798053673,
+      "name": "Goal!",
+      "description": "Kick an apple into the goal"
+    },
+    {
+      "apiname": "SAVEDALLGNOMES",
+      "achieved": 1,
+      "unlocktime": 1798056386,
+      "name": "Savior",
+      "description": "Complete the path of traps without any gnome casualties"
+    },
+    {
+      "apiname": "BREWEDPOTION",
+      "achieved": 1,
+      "unlocktime": 1798060848,
+      "name": "Witchcraft",
+      "description": "Brew a potion. Bring out the scales!"
+    },
+    {
+      "apiname": "PINECONEOUTOFCAVE",
+      "achieved": 1,
+      "unlocktime": 1798056688,
+      "name": "Evicted",
+      "description": "Kick the pinecone folk out of the cave"
+    },
+    {
+      "apiname": "FINDSISTERFIG",
+      "achieved": 1,
+      "unlocktime": 1798053976,
+      "name": "Lillemor Figurine",
+      "description": "Find the Lillemor wooden figurine"
+    },
+    {
+      "apiname": "FINDGNOMEFIG",
+      "achieved": 1,
+      "unlocktime": 1798054821,
+      "name": "Gnome Figurine",
+      "description": "Find the gnome wooden figurine"
+    },
+    {
+      "apiname": "FINDTRICKSTERFIG",
+      "achieved": 1,
+      "unlocktime": 1798057293,
+      "name": "Troll Figurine",
+      "description": "Find the troll wooden figurine"
+    },
+    {
+      "apiname": "FINDLEMUSFIG",
+      "achieved": 1,
+      "unlocktime": 1798058198,
+      "name": "Lemus Figurine",
+      "description": "Find the Lemus wooden figurine"
+    },
+    {
+      "apiname": "FINDNAECKENFIG",
+      "achieved": 1,
+      "unlocktime": 1798057656,
+      "name": "Näcken Figurine",
+      "description": "Find the Näcken wooden figurine"
+    },
+    {
+      "apiname": "FINDTUVAFIG",
+      "achieved": 1,
+      "unlocktime": 1798059463,
+      "name": "Tuva Figurine",
+      "description": "Find the Tuva wooden figurine"
+    },
+    {
+      "apiname": "FINDCROWANDAHFIG",
+      "achieved": 1,
+      "unlocktime": 1798060126,
+      "name": "Kärrhäxan Figurine",
+      "description": "Find the Kärrhäxan wooden figurine"
+    },
+    {
+      "apiname": "FINDGUBBEFIG",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Lyktgubben Figurine",
+      "description": "Find the Lyktgubben wooden figurine"
+    },
+    {
+      "apiname": "FINDSKOGSRAFIG",
+      "achieved": 1,
+      "unlocktime": 1798064341,
+      "name": "Skogsrået Figurine",
+      "description": "Find the Skogsrå wooden figurine"
+    },
+    {
+      "apiname": "FINDPESTAFIG",
+      "achieved": 1,
+      "unlocktime": 1798064884,
+      "name": "Pesta Figurine",
+      "description": "Find the Pesta wooden figurine"
+    },
+    {
+      "apiname": "FINDNILSFIG",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "King Nils Figurine",
+      "description": "Find the King Nils wooden figurine"
+    },
+    {
+      "apiname": "IRONMAN",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Survivor",
+      "description": "Complete a playthrough without dying or restarting levels"
+    },
+    {
+      "apiname": "PROPERFUNERAL",
+      "achieved": 1,
+      "unlocktime": 1798061933,
+      "name": "Proper burial",
+      "description": ""
+    }
+  ]
+}

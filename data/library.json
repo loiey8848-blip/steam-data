@@ -1,18 +1,8 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-23T17:05:12.690543+00:00",
+  "updated_at_utc": "2026-12-23T22:39:56.730876+00:00",
   "owned_games": 1783,
-  "new_games": [
-    {
-      "appid": 4078430,
-      "name": "STAR WARS: Galactic Racer™",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
-    }
-  ],
+  "new_games": [],
   "games": [
     {
       "appid": 3768760,
@@ -1673,11 +1663,11 @@
     {
       "appid": 1623940,
       "name": "Bramble: The Mountain King",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 180,
+      "playtime_hours": 3.0,
+      "last_played_unix": 1798063923,
+      "last_played_utc": "2026-12-23T22:12:03+00:00",
+      "recent": true
     },
     {
       "appid": 943370,
@@ -13049,10 +13039,10 @@
     {
       "appid": 1045720,
       "name": "The Coma 2: Vicious Sisters",
-      "playtime_minutes": 524,
-      "playtime_hours": 8.7,
-      "last_played_unix": 1798043649,
-      "last_played_utc": "2026-12-23T16:34:09+00:00",
+      "playtime_minutes": 680,
+      "playtime_hours": 11.3,
+      "last_played_unix": 1798053006,
+      "last_played_utc": "2026-12-23T19:10:06+00:00",
       "recent": true
     },
     {
