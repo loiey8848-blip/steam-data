@@ -1,0 +1,354 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 413150,
+  "game": "Stardew Valley",
+  "total": 49,
+  "unlocked": 1,
+  "percent": 2.0,
+  "updated_at_utc": "2026-12-24T19:48:01.807279+00:00",
+  "achievements": [
+    {
+      "apiname": "a0",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Greenhorn",
+      "description": "Earn 15,000g"
+    },
+    {
+      "apiname": "1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Cowpoke",
+      "description": "Earn 50,000g"
+    },
+    {
+      "apiname": "2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Homesteader",
+      "description": "Earn 250,000g"
+    },
+    {
+      "apiname": "3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Millionaire",
+      "description": "Earn 1,000,000g"
+    },
+    {
+      "apiname": "4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Legend",
+      "description": ""
+    },
+    {
+      "apiname": "5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A Complete Collection",
+      "description": "Complete the museum collection."
+    },
+    {
+      "apiname": "6",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A New Friend",
+      "description": "Reach a 5-heart friend level with someone."
+    },
+    {
+      "apiname": "7",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Best Friends",
+      "description": "Reach a 10-heart friend level with someone."
+    },
+    {
+      "apiname": "9",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Beloved Farmer",
+      "description": "Reach a 10-heart friend level with 8 people."
+    },
+    {
+      "apiname": "11",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Cliques",
+      "description": "Reach a 5-heart friend level with 4 people."
+    },
+    {
+      "apiname": "12",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Networking",
+      "description": "Reach a 5-heart friend level with 10 people."
+    },
+    {
+      "apiname": "13",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Popular",
+      "description": "Reach a 5-heart friend level with 20 people."
+    },
+    {
+      "apiname": "15",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Cook",
+      "description": "Cook 10 different recipes."
+    },
+    {
+      "apiname": "16",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Sous Chef",
+      "description": "Cook 25 different recipes."
+    },
+    {
+      "apiname": "17",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Gourmet Chef",
+      "description": "Cook every recipe."
+    },
+    {
+      "apiname": "18",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Moving Up",
+      "description": "Upgrade your house."
+    },
+    {
+      "apiname": "19",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Living Large",
+      "description": "Upgrade your house to the maximum size."
+    },
+    {
+      "apiname": "20",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "D.I.Y.",
+      "description": "Craft 15 different items."
+    },
+    {
+      "apiname": "21",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Artisan",
+      "description": "Craft 30 different items."
+    },
+    {
+      "apiname": "22",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Craft Master",
+      "description": "Craft every item."
+    },
+    {
+      "apiname": "24",
+      "achieved": 1,
+      "unlocktime": 1798127222,
+      "name": "Fisherman",
+      "description": "Catch 10 different fish."
+    },
+    {
+      "apiname": "25",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Ol' Mariner",
+      "description": "Catch 24 different fish."
+    },
+    {
+      "apiname": "26",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Master Angler",
+      "description": "Catch every fish."
+    },
+    {
+      "apiname": "27",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Mother Catch",
+      "description": "Catch 100 fish."
+    },
+    {
+      "apiname": "28",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Treasure Trove",
+      "description": "Donate 40 different items to the museum."
+    },
+    {
+      "apiname": "29",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Gofer",
+      "description": "Complete 10 'Help Wanted' requests."
+    },
+    {
+      "apiname": "30",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A Big Help",
+      "description": "Complete 40 'Help Wanted' requests."
+    },
+    {
+      "apiname": "31",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Polyculture",
+      "description": "Ship 15 of each crop."
+    },
+    {
+      "apiname": "32",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Monoculture",
+      "description": "Ship 300 of one crop."
+    },
+    {
+      "apiname": "34",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Full Shipment",
+      "description": "Ship every item."
+    },
+    {
+      "apiname": "Achievement_PrairieKing",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Prairie King",
+      "description": "Beat 'Journey Of The Prairie King'."
+    },
+    {
+      "apiname": "Achievement_TheBottom",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Bottom",
+      "description": "Reach the lowest level of the mines."
+    },
+    {
+      "apiname": "Achievement_LocalLegend",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Local Legend",
+      "description": "Restore the Pelican Town Community Center."
+    },
+    {
+      "apiname": "Achievement_Joja",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Joja Co. Member Of The Year",
+      "description": "Become a Joja Co. member and purchase all the community development perks. "
+    },
+    {
+      "apiname": "Achievement_Stardrop",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Mystery Of The Stardrops",
+      "description": "Find every stardrop."
+    },
+    {
+      "apiname": "Achievement_FectorsChallenge",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fector's Challenge",
+      "description": ""
+    },
+    {
+      "apiname": "Achievement_FullHouse",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Full House",
+      "description": "Get married and have two kids."
+    },
+    {
+      "apiname": "Achievement_SingularTalent",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Singular Talent",
+      "description": "Reach level 10 in a skill."
+    },
+    {
+      "apiname": "Achievement_MasterOfTheFiveWays",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Master Of The Five Ways",
+      "description": "Reach level 10 in every skill."
+    },
+    {
+      "apiname": "Achievement_KeeperOfTheMysticRings",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Protector Of The Valley",
+      "description": "Complete all of the Adventure Guild Monster Slayer goals."
+    },
+    {
+      "apiname": "35",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Well-Read",
+      "description": "Read every book."
+    },
+    {
+      "apiname": "36",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Two Thumbs Up",
+      "description": "See a movie."
+    },
+    {
+      "apiname": "37",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Blue Ribbon",
+      "description": "Get 1st place in the Stardew Valley Fair competition."
+    },
+    {
+      "apiname": "38",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "An Unforgettable Soup",
+      "description": "Delight the Governor."
+    },
+    {
+      "apiname": "39",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Good Neighbors",
+      "description": "Help your forest neighbors grow their family."
+    },
+    {
+      "apiname": "41",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Danger In The Deep",
+      "description": "Reach the bottom of the 'dangerous' mines."
+    },
+    {
+      "apiname": "42",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Infinite Power",
+      "description": "Obtain the most powerful weapon."
+    },
+    {
+      "apiname": "44",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Perfection",
+      "description": "Reach the summit."
+    },
+    {
+      "apiname": "40",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A Distant Shore",
+      "description": "Reach Ginger Island."
+    }
+  ]
+}

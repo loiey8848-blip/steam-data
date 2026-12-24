@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-24T13:21:35.917361+00:00",
+  "updated_at_utc": "2026-12-24T19:50:25.132071+00:00",
   "games": [
     {
       "appid": 883710,
@@ -190,6 +190,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 282140,
+      "name": "SOMA",
+      "playtime_2weeks": 412,
+      "playtime_forever": 412,
+      "img_icon_url": "018a23ae2cd618b302731b91fcef5954c22d615c",
+      "playtime_windows_forever": 412,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3372060,
       "name": "Hell Maiden",
       "playtime_2weeks": 354,
@@ -207,17 +218,6 @@
       "playtime_forever": 299,
       "img_icon_url": "092ce01de61a9489f43f37a83ff707ddfb2341ef",
       "playtime_windows_forever": 299,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 282140,
-      "name": "SOMA",
-      "playtime_2weeks": 292,
-      "playtime_forever": 292,
-      "img_icon_url": "018a23ae2cd618b302731b91fcef5954c22d615c",
-      "playtime_windows_forever": 292,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -256,23 +256,34 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 744190,
-      "name": "Rusty Lake Paradise",
-      "playtime_2weeks": 157,
-      "playtime_forever": 433,
-      "img_icon_url": "36da615f72a4cf76cd309a4ef9ae3b171ccd24ef",
-      "playtime_windows_forever": 157,
+      "appid": 435120,
+      "name": "Rusty Lake Hotel",
+      "playtime_2weeks": 123,
+      "playtime_forever": 319,
+      "img_icon_url": "0ed54f72d51f8090bb2ab0f6467bd85ca25ddefc",
+      "playtime_windows_forever": 127,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
     },
     {
-      "appid": 435120,
-      "name": "Rusty Lake Hotel",
-      "playtime_2weeks": 127,
-      "playtime_forever": 319,
-      "img_icon_url": "0ed54f72d51f8090bb2ab0f6467bd85ca25ddefc",
-      "playtime_windows_forever": 127,
+      "appid": 2622380,
+      "name": "ELDEN RING NIGHTREIGN",
+      "playtime_2weeks": 100,
+      "playtime_forever": 2018,
+      "img_icon_url": "c59f3732d379c9667450b174353d69d5bcea95a5",
+      "playtime_windows_forever": 2018,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 413150,
+      "name": "Stardew Valley",
+      "playtime_2weeks": 65,
+      "playtime_forever": 65,
+      "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
+      "playtime_windows_forever": 65,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -328,17 +339,6 @@
       "playtime_forever": 53,
       "img_icon_url": "b9b771f3be95f60e2e5b6a3a829a152f6a5ab79c",
       "playtime_windows_forever": 53,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1693980,
-      "name": "Dead Space",
-      "playtime_2weeks": 49,
-      "playtime_forever": 1901,
-      "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
-      "playtime_windows_forever": 1901,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
