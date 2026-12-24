@@ -1,0 +1,81 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 282140,
+  "game": "SOMA",
+  "total": 10,
+  "unlocked": 6,
+  "percent": 60.0,
+  "updated_at_utc": "2026-12-24T13:18:26.581858+00:00",
+  "achievements": [
+    {
+      "apiname": "CathCall",
+      "achieved": 1,
+      "unlocktime": 1798095706,
+      "name": "Answering the Call",
+      "description": ""
+    },
+    {
+      "apiname": "ChasedCath",
+      "achieved": 1,
+      "unlocktime": 1798098589,
+      "name": "Chasing Catherine",
+      "description": ""
+    },
+    {
+      "apiname": "Stranded",
+      "achieved": 1,
+      "unlocktime": 1798105962,
+      "name": "Stranded",
+      "description": ""
+    },
+    {
+      "apiname": "Dunbat",
+      "achieved": 1,
+      "unlocktime": 1798108305,
+      "name": "The DUNBAT",
+      "description": ""
+    },
+    {
+      "apiname": "PlanB",
+      "achieved": 1,
+      "unlocktime": 1798112147,
+      "name": "Plan B",
+      "description": ""
+    },
+    {
+      "apiname": "Dream",
+      "achieved": 1,
+      "unlocktime": 1798115085,
+      "name": "Killed the Dream I Dreamed",
+      "description": ""
+    },
+    {
+      "apiname": "NewYou",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A New You",
+      "description": ""
+    },
+    {
+      "apiname": "LastHuman",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Endangered Species",
+      "description": ""
+    },
+    {
+      "apiname": "Expressway",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Your Expressway to the Stars",
+      "description": ""
+    },
+    {
+      "apiname": "TheEnd",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The End",
+      "description": ""
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-24T05:02:51.164064+00:00",
+  "updated_at_utc": "2026-12-24T13:21:35.917361+00:00",
   "games": [
     {
       "appid": 883710,
@@ -179,17 +179,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1693980,
-      "name": "Dead Space",
-      "playtime_2weeks": 486,
-      "playtime_forever": 1901,
-      "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
-      "playtime_windows_forever": 1901,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1597580,
       "name": "Clid the Snail",
       "playtime_2weeks": 439,
@@ -223,6 +212,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 282140,
+      "name": "SOMA",
+      "playtime_2weeks": 292,
+      "playtime_forever": 292,
+      "img_icon_url": "018a23ae2cd618b302731b91fcef5954c22d615c",
+      "playtime_windows_forever": 292,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3948120,
       "name": "Scritchy Scratchy",
       "playtime_2weeks": 286,
@@ -236,10 +236,21 @@
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "playtime_2weeks": 185,
-      "playtime_forever": 186,
+      "playtime_2weeks": 249,
+      "playtime_forever": 250,
       "img_icon_url": "f92b09dab91f1d1738f72fe0dd9be18dcc2901f9",
-      "playtime_windows_forever": 186,
+      "playtime_windows_forever": 250,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2379780,
+      "name": "Balatro",
+      "playtime_2weeks": 175,
+      "playtime_forever": 175,
+      "img_icon_url": "b6018068070ab0e23561694c11f7950dd6f4c752",
+      "playtime_windows_forever": 175,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -262,17 +273,6 @@
       "playtime_forever": 319,
       "img_icon_url": "0ed54f72d51f8090bb2ab0f6467bd85ca25ddefc",
       "playtime_windows_forever": 127,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2379780,
-      "name": "Balatro",
-      "playtime_2weeks": 120,
-      "playtime_forever": 120,
-      "img_icon_url": "b6018068070ab0e23561694c11f7950dd6f4c752",
-      "playtime_windows_forever": 120,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -328,6 +328,17 @@
       "playtime_forever": 53,
       "img_icon_url": "b9b771f3be95f60e2e5b6a3a829a152f6a5ab79c",
       "playtime_windows_forever": 53,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1693980,
+      "name": "Dead Space",
+      "playtime_2weeks": 49,
+      "playtime_forever": 1901,
+      "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
+      "playtime_windows_forever": 1901,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

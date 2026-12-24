@@ -1,18 +1,8 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-24T05:02:51.164064+00:00",
+  "updated_at_utc": "2026-12-24T13:21:35.917361+00:00",
   "owned_games": 1784,
-  "new_games": [
-    {
-      "appid": 2379780,
-      "name": "Balatro",
-      "playtime_minutes": 120,
-      "playtime_hours": 2.0,
-      "last_played_unix": 1798088317,
-      "last_played_utc": "2026-12-24T04:58:37+00:00",
-      "recent": true
-    }
-  ],
+  "new_games": [],
   "games": [
     {
       "appid": 3768760,
@@ -881,10 +871,10 @@
     {
       "appid": 2379780,
       "name": "Balatro",
-      "playtime_minutes": 120,
-      "playtime_hours": 2.0,
-      "last_played_unix": 1798088317,
-      "last_played_utc": "2026-12-24T04:58:37+00:00",
+      "playtime_minutes": 175,
+      "playtime_hours": 2.9,
+      "last_played_unix": 1798116620,
+      "last_played_utc": "2026-12-24T12:50:20+00:00",
       "recent": true
     },
     {
@@ -3952,8 +3942,8 @@
       "name": "ELDEN RING NIGHTREIGN",
       "playtime_minutes": 1918,
       "playtime_hours": 32.0,
-      "last_played_unix": 1794068692,
-      "last_played_utc": "2026-11-07T16:24:52+00:00",
+      "last_played_unix": 1798117000,
+      "last_played_utc": "2026-12-24T12:56:40+00:00",
       "recent": false
     },
     {
@@ -11753,10 +11743,10 @@
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "playtime_minutes": 186,
-      "playtime_hours": 3.1,
-      "last_played_unix": 1797955859,
-      "last_played_utc": "2026-12-22T16:10:59+00:00",
+      "playtime_minutes": 250,
+      "playtime_hours": 4.2,
+      "last_played_unix": 1798114361,
+      "last_played_utc": "2026-12-24T12:12:41+00:00",
       "recent": true
     },
     {
@@ -11933,11 +11923,11 @@
     {
       "appid": 282140,
       "name": "SOMA",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false
+      "playtime_minutes": 292,
+      "playtime_hours": 4.9,
+      "last_played_unix": 1798115438,
+      "last_played_utc": "2026-12-24T12:30:38+00:00",
+      "recent": true
     },
     {
       "appid": 1435670,

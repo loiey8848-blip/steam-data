@@ -3,9 +3,9 @@
   "appid": 2379780,
   "game": "Balatro",
   "total": 31,
-  "unlocked": 6,
-  "percent": 19.4,
-  "updated_at_utc": "2026-12-24T05:02:21.137664+00:00",
+  "unlocked": 7,
+  "percent": 22.6,
+  "updated_at_utc": "2026-12-24T13:21:04.908200+00:00",
   "achievements": [
     {
       "apiname": "BAL_01",
@@ -30,8 +30,8 @@
     },
     {
       "apiname": "BAL_04",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798089340,
       "name": "Low Stakes",
       "description": "Win a run on at least Red Stake difficulty"
     },
