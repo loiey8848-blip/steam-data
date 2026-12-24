@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-24T19:50:25.132071+00:00",
+  "updated_at_utc": "2026-12-24T23:58:19.517429+00:00",
   "games": [
     {
       "appid": 883710,
@@ -102,17 +102,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 525360,
-      "name": "Shio",
-      "playtime_2weeks": 724,
-      "playtime_forever": 724,
-      "img_icon_url": "4ca53edcfde503f7afe6b43465ea2e5168ca2bd4",
-      "playtime_windows_forever": 724,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3681010,
       "name": "Nioh 3",
       "playtime_2weeks": 699,
@@ -157,6 +146,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 525360,
+      "name": "Shio",
+      "playtime_2weeks": 661,
+      "playtime_forever": 724,
+      "img_icon_url": "4ca53edcfde503f7afe6b43465ea2e5168ca2bd4",
+      "playtime_windows_forever": 724,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3167550,
       "name": "Tiny Pasture",
       "playtime_2weeks": 590,
@@ -179,23 +179,23 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 282140,
+      "name": "SOMA",
+      "playtime_2weeks": 472,
+      "playtime_forever": 472,
+      "img_icon_url": "018a23ae2cd618b302731b91fcef5954c22d615c",
+      "playtime_windows_forever": 472,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1597580,
       "name": "Clid the Snail",
       "playtime_2weeks": 439,
       "playtime_forever": 465,
       "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
       "playtime_windows_forever": 465,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 282140,
-      "name": "SOMA",
-      "playtime_2weeks": 412,
-      "playtime_forever": 412,
-      "img_icon_url": "018a23ae2cd618b302731b91fcef5954c22d615c",
-      "playtime_windows_forever": 412,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -256,17 +256,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 435120,
-      "name": "Rusty Lake Hotel",
-      "playtime_2weeks": 123,
-      "playtime_forever": 319,
-      "img_icon_url": "0ed54f72d51f8090bb2ab0f6467bd85ca25ddefc",
-      "playtime_windows_forever": 127,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 2622380,
       "name": "ELDEN RING NIGHTREIGN",
       "playtime_2weeks": 100,
@@ -295,17 +284,6 @@
       "playtime_forever": 11072,
       "img_icon_url": "f260267377759a5fea6b651817c9a413c6b562b0",
       "playtime_windows_forever": 11072,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 532110,
-      "name": "Rusty Lake: Roots",
-      "playtime_2weeks": 57,
-      "playtime_forever": 316,
-      "img_icon_url": "2719eeb5d6bd45fcb1fda066a4e96b71e7b96056",
-      "playtime_windows_forever": 57,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

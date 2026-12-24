@@ -3,9 +3,9 @@
   "appid": 282140,
   "game": "SOMA",
   "total": 10,
-  "unlocked": 7,
-  "percent": 70.0,
-  "updated_at_utc": "2026-12-24T19:47:23.301216+00:00",
+  "unlocked": 10,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-24T23:55:13.060590+00:00",
   "achievements": [
     {
       "apiname": "CathCall",
@@ -58,22 +58,22 @@
     },
     {
       "apiname": "LastHuman",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798141847,
       "name": "Endangered Species",
       "description": ""
     },
     {
       "apiname": "Expressway",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798143710,
       "name": "Your Expressway to the Stars",
       "description": ""
     },
     {
       "apiname": "TheEnd",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798144792,
       "name": "The End",
       "description": ""
     }
