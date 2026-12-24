@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-23T22:39:56.730876+00:00",
+  "updated_at_utc": "2026-12-24T05:02:51.164064+00:00",
   "games": [
     {
       "appid": 883710,
@@ -102,17 +102,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1693980,
-      "name": "Dead Space",
-      "playtime_2weeks": 734,
-      "playtime_forever": 1901,
-      "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
-      "playtime_windows_forever": 1901,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 525360,
       "name": "Shio",
       "playtime_2weeks": 724,
@@ -179,6 +168,28 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1623940,
+      "name": "Bramble: The Mountain King",
+      "playtime_2weeks": 508,
+      "playtime_forever": 508,
+      "img_icon_url": "334e35ae8c0cbd295d82e72cf9a7d31b14291a9f",
+      "playtime_windows_forever": 508,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1693980,
+      "name": "Dead Space",
+      "playtime_2weeks": 486,
+      "playtime_forever": 1901,
+      "img_icon_url": "3368d467f4f60f9f07ec4c206a22184fae060be2",
+      "playtime_windows_forever": 1901,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1597580,
       "name": "Clid the Snail",
       "playtime_2weeks": 439,
@@ -234,17 +245,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1623940,
-      "name": "Bramble: The Mountain King",
-      "playtime_2weeks": 180,
-      "playtime_forever": 180,
-      "img_icon_url": "334e35ae8c0cbd295d82e72cf9a7d31b14291a9f",
-      "playtime_windows_forever": 180,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 744190,
       "name": "Rusty Lake Paradise",
       "playtime_2weeks": 157,
@@ -267,12 +267,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4209920,
-      "name": "不问凡尘",
-      "playtime_2weeks": 109,
-      "playtime_forever": 222,
-      "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
-      "playtime_windows_forever": 222,
+      "appid": 2379780,
+      "name": "Balatro",
+      "playtime_2weeks": 120,
+      "playtime_forever": 120,
+      "img_icon_url": "b6018068070ab0e23561694c11f7950dd6f4c752",
+      "playtime_windows_forever": 120,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

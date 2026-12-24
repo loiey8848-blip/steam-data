@@ -1,0 +1,228 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 2379780,
+  "game": "Balatro",
+  "total": 31,
+  "unlocked": 6,
+  "percent": 19.4,
+  "updated_at_utc": "2026-12-24T05:02:21.137664+00:00",
+  "achievements": [
+    {
+      "apiname": "BAL_01",
+      "achieved": 1,
+      "unlocktime": 1798082349,
+      "name": "Ante Up!",
+      "description": "Reach Ante 4"
+    },
+    {
+      "apiname": "BAL_02",
+      "achieved": 1,
+      "unlocktime": 1798083938,
+      "name": "Ante Upper!",
+      "description": "Reach Ante 8"
+    },
+    {
+      "apiname": "BAL_03",
+      "achieved": 1,
+      "unlocktime": 1798084098,
+      "name": "Heads Up",
+      "description": "Win a Run"
+    },
+    {
+      "apiname": "BAL_04",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Low Stakes",
+      "description": "Win a run on at least Red Stake difficulty"
+    },
+    {
+      "apiname": "BAL_05",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Mid Stakes",
+      "description": "Win a run on at least Black Stake difficulty"
+    },
+    {
+      "apiname": "BAL_06",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "High Stakes",
+      "description": "Win a run on at least Gold Stake difficulty"
+    },
+    {
+      "apiname": "BAL_07",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Card Player",
+      "description": "Play at least 2500 Cards"
+    },
+    {
+      "apiname": "BAL_08",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Card Discarder",
+      "description": "Discard at least 2500 Cards"
+    },
+    {
+      "apiname": "BAL_09",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Nest Egg",
+      "description": "Have $400 or more during a single run"
+    },
+    {
+      "apiname": "BAL_10",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Flushed",
+      "description": "Play a Flush with 5 Wild Cards"
+    },
+    {
+      "apiname": "BAL_11",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Speedrunner",
+      "description": "Win a run in 12 or fewer rounds"
+    },
+    {
+      "apiname": "BAL_12",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "ROI",
+      "description": "Buy 5 Vouchers by the end of Ante 4"
+    },
+    {
+      "apiname": "BAL_13",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Shattered",
+      "description": "Break 2 Glass Cards in a single hand"
+    },
+    {
+      "apiname": "BAL_14",
+      "achieved": 1,
+      "unlocktime": 1798082229,
+      "name": "Royale",
+      "description": "Play a Royal Flush"
+    },
+    {
+      "apiname": "BAL_15",
+      "achieved": 1,
+      "unlocktime": 1798087300,
+      "name": "Retrograde",
+      "description": "Get any poker hand to level 10"
+    },
+    {
+      "apiname": "BAL_16",
+      "achieved": 1,
+      "unlocktime": 1798082469,
+      "name": "10K",
+      "description": "Score 10,000 Chips in a single hand"
+    },
+    {
+      "apiname": "BAL_17",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "1,000K",
+      "description": "Score 1,000,000 Chips in a single hand"
+    },
+    {
+      "apiname": "BAL_18",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "100,000K",
+      "description": "Score 100,000,000 Chips in a single hand"
+    },
+    {
+      "apiname": "BAL_19",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Tiny Hands",
+      "description": "Thin your deck down to 20 or fewer cards"
+    },
+    {
+      "apiname": "BAL_20",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Big Hands",
+      "description": "Have 80 or more cards in your deck"
+    },
+    {
+      "apiname": "BAL_21",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "You Get What You Get",
+      "description": "Win a run without rerolling the shop"
+    },
+    {
+      "apiname": "BAL_22",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Rule Bender",
+      "description": "Complete any challenge run"
+    },
+    {
+      "apiname": "BAL_23",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Rule Breaker",
+      "description": "Complete every challenge run"
+    },
+    {
+      "apiname": "BAL_24",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Legendary",
+      "description": "Discover a Legendary Joker"
+    },
+    {
+      "apiname": "BAL_25",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Astronomy",
+      "description": "Discover every Planet card"
+    },
+    {
+      "apiname": "BAL_26",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Cartomancy",
+      "description": "Discover every Tarot card"
+    },
+    {
+      "apiname": "BAL_27",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Clairvoyance",
+      "description": "Discover every Spectral card"
+    },
+    {
+      "apiname": "BAL_28",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Extreme Couponer",
+      "description": "Discover every Voucher"
+    },
+    {
+      "apiname": "BAL_29",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Completionist",
+      "description": "Discover 100% of your collection"
+    },
+    {
+      "apiname": "BAL_30",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Completionist+",
+      "description": "Win with every deck on Gold Stake difficulty"
+    },
+    {
+      "apiname": "BAL_31",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Completionist++",
+      "description": "Earn a Gold Sticker on every Joker"
+    }
+  ]
+}

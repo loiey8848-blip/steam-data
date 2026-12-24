@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-23T22:39:56.730876+00:00",
+  "updated_at_utc": "2026-12-24T05:02:51.164064+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -1155,6 +1155,18 @@
       "achievement_percent": 100.0
     },
     {
+      "appid": 2379780,
+      "name": "Balatro",
+      "playtime_minutes": 120,
+      "playtime_hours": 2.0,
+      "last_played_unix": 1798088317,
+      "last_played_utc": "2026-12-24T04:58:37+00:00",
+      "recent": true,
+      "achievements_unlocked": 6,
+      "achievements_total": 31,
+      "achievement_percent": 19.4
+    },
+    {
       "appid": 1086940,
       "name": "Baldur's Gate 3",
       "playtime_minutes": 65,
@@ -2213,14 +2225,14 @@
     {
       "appid": 1623940,
       "name": "Bramble: The Mountain King",
-      "playtime_minutes": 180,
-      "playtime_hours": 3.0,
-      "last_played_unix": 1798063923,
-      "last_played_utc": "2026-12-23T22:12:03+00:00",
+      "playtime_minutes": 508,
+      "playtime_hours": 8.5,
+      "last_played_unix": 1798083623,
+      "last_played_utc": "2026-12-24T03:40:23+00:00",
       "recent": true,
-      "achievements_unlocked": 21,
+      "achievements_unlocked": 30,
       "achievements_total": 30,
-      "achievement_percent": 70.0
+      "achievement_percent": 100.0
     },
     {
       "appid": 943370,
@@ -20769,7 +20781,7 @@
       "playtime_hours": 3.7,
       "last_played_unix": 1796875920,
       "last_played_utc": "2026-12-10T04:12:00+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 24,
       "achievements_total": 102,
       "achievement_percent": 23.5

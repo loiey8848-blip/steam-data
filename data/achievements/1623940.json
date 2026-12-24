@@ -3,9 +3,9 @@
   "appid": 1623940,
   "game": "Bramble: The Mountain King",
   "total": 30,
-  "unlocked": 21,
-  "percent": 70.0,
-  "updated_at_utc": "2026-12-23T22:39:12.757810+00:00",
+  "unlocked": 30,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-24T05:02:06.785925+00:00",
   "achievements": [
     {
       "apiname": "BEATBUTCHER",
@@ -37,29 +37,29 @@
     },
     {
       "apiname": "BEATPESTA",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798065966,
       "name": "Pesta",
       "description": ""
     },
     {
       "apiname": "BEATREAM3",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798066509,
       "name": "Bramble",
       "description": "Free yourself from Bramble"
     },
     {
       "apiname": "BEATKING",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798068564,
       "name": "The Mountain King",
       "description": ""
     },
     {
       "apiname": "COMPLETEGAME",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798068806,
       "name": "Home Again",
       "description": "Complete the game"
     },
@@ -72,15 +72,15 @@
     },
     {
       "apiname": "COLLECTOR",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798067421,
       "name": "Collector",
       "description": "Find all wooden figurines"
     },
     {
       "apiname": "BOOKREAD",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798066871,
       "name": "Book worm",
       "description": "Find all story books"
     },
@@ -177,8 +177,8 @@
     },
     {
       "apiname": "FINDGUBBEFIG",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798067114,
       "name": "Lyktgubben Figurine",
       "description": "Find the Lyktgubben wooden figurine"
     },
@@ -198,15 +198,15 @@
     },
     {
       "apiname": "FINDNILSFIG",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798067421,
       "name": "King Nils Figurine",
       "description": "Find the King Nils wooden figurine"
     },
     {
       "apiname": "IRONMAN",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798083617,
       "name": "Survivor",
       "description": "Complete a playthrough without dying or restarting levels"
     },
