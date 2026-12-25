@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-24T23:58:19.517429+00:00",
+  "updated_at_utc": "2026-12-25T04:50:23.387079+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -1157,14 +1157,14 @@
     {
       "appid": 2379780,
       "name": "Balatro",
-      "playtime_minutes": 175,
-      "playtime_hours": 2.9,
-      "last_played_unix": 1798116620,
-      "last_played_utc": "2026-12-24T12:50:20+00:00",
+      "playtime_minutes": 235,
+      "playtime_hours": 3.9,
+      "last_played_unix": 1798173819,
+      "last_played_utc": "2026-12-25T04:43:39+00:00",
       "recent": true,
-      "achievements_unlocked": 7,
+      "achievements_unlocked": 9,
       "achievements_total": 31,
-      "achievement_percent": 22.6
+      "achievement_percent": 29.0
     },
     {
       "appid": 1086940,
@@ -2227,8 +2227,8 @@
       "name": "Bramble: The Mountain King",
       "playtime_minutes": 508,
       "playtime_hours": 8.5,
-      "last_played_unix": 1798083623,
-      "last_played_utc": "2026-12-24T03:40:23+00:00",
+      "last_played_unix": 1798157835,
+      "last_played_utc": "2026-12-25T00:17:15+00:00",
       "recent": true,
       "achievements_unlocked": 30,
       "achievements_total": 30,
@@ -5585,14 +5585,14 @@
     {
       "appid": 1162280,
       "name": "Eternal Hope",
-      "playtime_minutes": 0,
-      "playtime_hours": 0.0,
-      "last_played_unix": 0,
-      "last_played_utc": null,
-      "recent": false,
-      "achievements_unlocked": null,
-      "achievements_total": null,
-      "achievement_percent": null
+      "playtime_minutes": 146,
+      "playtime_hours": 2.4,
+      "last_played_unix": 1798169138,
+      "last_played_utc": "2026-12-25T03:25:38+00:00",
+      "recent": true,
+      "achievements_unlocked": 29,
+      "achievements_total": 29,
+      "achievement_percent": 100.0
     },
     {
       "appid": 1046790,

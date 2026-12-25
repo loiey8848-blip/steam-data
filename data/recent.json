@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-24T23:58:19.517429+00:00",
+  "updated_at_utc": "2026-12-25T04:50:23.387079+00:00",
   "games": [
     {
       "appid": 883710,
@@ -146,17 +146,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 525360,
-      "name": "Shio",
-      "playtime_2weeks": 661,
-      "playtime_forever": 724,
-      "img_icon_url": "4ca53edcfde503f7afe6b43465ea2e5168ca2bd4",
-      "playtime_windows_forever": 724,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3167550,
       "name": "Tiny Pasture",
       "playtime_2weeks": 590,
@@ -196,6 +185,17 @@
       "playtime_forever": 465,
       "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
       "playtime_windows_forever": 465,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 525360,
+      "name": "Shio",
+      "playtime_2weeks": 429,
+      "playtime_forever": 724,
+      "img_icon_url": "4ca53edcfde503f7afe6b43465ea2e5168ca2bd4",
+      "playtime_windows_forever": 724,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -247,10 +247,21 @@
     {
       "appid": 2379780,
       "name": "Balatro",
-      "playtime_2weeks": 175,
-      "playtime_forever": 175,
+      "playtime_2weeks": 235,
+      "playtime_forever": 235,
       "img_icon_url": "b6018068070ab0e23561694c11f7950dd6f4c752",
-      "playtime_windows_forever": 175,
+      "playtime_windows_forever": 235,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1162280,
+      "name": "Eternal Hope",
+      "playtime_2weeks": 146,
+      "playtime_forever": 146,
+      "img_icon_url": "66417e0885856fe9a0cba12c33134b299d1517d9",
+      "playtime_windows_forever": 146,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
