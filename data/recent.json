@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-25T13:10:34.503795+00:00",
+  "updated_at_utc": "2026-12-25T19:37:29.535758+00:00",
   "games": [
     {
       "appid": 883710,
@@ -135,17 +135,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 820540,
-      "name": "Bloodroots",
-      "playtime_2weeks": 629,
-      "playtime_forever": 663,
-      "img_icon_url": "d6867265d54cfb12c45e5e4a089a64f6d82901b3",
-      "playtime_windows_forever": 663,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 3167550,
       "name": "Tiny Pasture",
       "playtime_2weeks": 590,
@@ -185,6 +174,17 @@
       "playtime_forever": 465,
       "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
       "playtime_windows_forever": 465,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 413150,
+      "name": "Stardew Valley",
+      "playtime_2weeks": 392,
+      "playtime_forever": 392,
+      "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
+      "playtime_windows_forever": 392,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -245,6 +245,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 820540,
+      "name": "Bloodroots",
+      "playtime_2weeks": 249,
+      "playtime_forever": 663,
+      "img_icon_url": "d6867265d54cfb12c45e5e4a089a64f6d82901b3",
+      "playtime_windows_forever": 663,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
       "playtime_2weeks": 249,
@@ -256,23 +267,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 413150,
-      "name": "Stardew Valley",
-      "playtime_2weeks": 185,
-      "playtime_forever": 185,
-      "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 185,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1162280,
       "name": "Eternal Hope",
       "playtime_2weeks": 146,
       "playtime_forever": 146,
       "img_icon_url": "66417e0885856fe9a0cba12c33134b299d1517d9",
       "playtime_windows_forever": 146,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1051310,
+      "name": "Paper Dolls Original",
+      "playtime_2weeks": 120,
+      "playtime_forever": 120,
+      "img_icon_url": "9f66a0b091eea93dd92472e8c55a9a61af4c975f",
+      "playtime_windows_forever": 120,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -361,17 +372,6 @@
       "playtime_forever": 3067,
       "img_icon_url": "ce420dc458dd3d7af276f48fbaa44a05876760dc",
       "playtime_windows_forever": 3067,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1051310,
-      "name": "Paper Dolls Original",
-      "playtime_2weeks": 1,
-      "playtime_forever": 1,
-      "img_icon_url": "9f66a0b091eea93dd92472e8c55a9a61af4c975f",
-      "playtime_windows_forever": 1,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

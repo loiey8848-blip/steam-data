@@ -3,14 +3,14 @@
   "appid": 413150,
   "game": "Stardew Valley",
   "total": 49,
-  "unlocked": 1,
-  "percent": 2.0,
-  "updated_at_utc": "2026-12-25T13:08:05.092811+00:00",
+  "unlocked": 3,
+  "percent": 6.1,
+  "updated_at_utc": "2026-12-25T19:35:04.854428+00:00",
   "achievements": [
     {
       "apiname": "a0",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798212438,
       "name": "Greenhorn",
       "description": "Earn 15,000g"
     },
@@ -170,8 +170,8 @@
     },
     {
       "apiname": "27",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798204752,
       "name": "Mother Catch",
       "description": "Catch 100 fish."
     },
