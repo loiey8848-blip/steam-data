@@ -1,0 +1,284 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 1334040,
+  "game": "Paper Dolls 2",
+  "total": 39,
+  "unlocked": 11,
+  "percent": 28.2,
+  "updated_at_utc": "2026-12-25T23:43:59.110154+00:00",
+  "achievements": [
+    {
+      "apiname": "at_last",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The End",
+      "description": "Obtain all cups"
+    },
+    {
+      "apiname": "go_upstairs",
+      "achieved": 1,
+      "unlocktime": 1798233561,
+      "name": "Upstairs",
+      "description": "Reach the second floor"
+    },
+    {
+      "apiname": "monster",
+      "achieved": 1,
+      "unlocktime": 1798234115,
+      "name": "Monster",
+      "description": "Be attacked by Yin Ling"
+    },
+    {
+      "apiname": "blood_seal_mantra",
+      "achieved": 1,
+      "unlocktime": 1798235270,
+      "name": "Blood Curse",
+      "description": "Break a Blood Curse"
+    },
+    {
+      "apiname": "be_haunted",
+      "achieved": 1,
+      "unlocktime": 1798236965,
+      "name": "Haunted",
+      "description": "Have Long Dan use a paper doll to scare you"
+    },
+    {
+      "apiname": "gun_in_hand",
+      "achieved": 1,
+      "unlocktime": 1798238179,
+      "name": "Gun Ready",
+      "description": "Obtain a firearm"
+    },
+    {
+      "apiname": "yin_ling",
+      "achieved": 1,
+      "unlocktime": 1798239589,
+      "name": "Yin Ling",
+      "description": "Start a battle with Yin Ling"
+    },
+    {
+      "apiname": "secret_room",
+      "achieved": 1,
+      "unlocktime": 1798242048,
+      "name": "Secret Room",
+      "description": "Open the secret passage in the Lady's Chambers"
+    },
+    {
+      "apiname": "gold_wine_cup",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Jin Zhan",
+      "description": "Seal away Jin Zhan"
+    },
+    {
+      "apiname": "gentiana",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Long Dan",
+      "description": "Seal away Long Dan"
+    },
+    {
+      "apiname": "echo_chrome",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Endless Corridor",
+      "description": "Escape the endless illusion"
+    },
+    {
+      "apiname": "return_to_reality",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Reality",
+      "description": "Escape from the Mirror Realm"
+    },
+    {
+      "apiname": "wu_zhi",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Wu Zhi",
+      "description": "Seal away Wu Zhi"
+    },
+    {
+      "apiname": "pearl",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Zhen Zhu",
+      "description": "Seal away Zhen Zhu"
+    },
+    {
+      "apiname": "escape_from_danger",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Narrow Escape",
+      "description": "Escape from Master and Mistress Yin"
+    },
+    {
+      "apiname": "the_final_puzzle",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Final Puzzle",
+      "description": "Have Lady Yin take Master Yin's heart"
+    },
+    {
+      "apiname": "lord_yin",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Master Yin",
+      "description": "Witness Master Yin's suicide"
+    },
+    {
+      "apiname": "the_battle_of_illusion",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Shadow Battle",
+      "description": "Defeat Lady Yin's shadow double"
+    },
+    {
+      "apiname": "the_case_is_entirely_cleared",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Truth",
+      "description": "Learn the entire truth from Zhao"
+    },
+    {
+      "apiname": "mrs_yin",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Lady Yin",
+      "description": "Have Lady Yin be free"
+    },
+    {
+      "apiname": "roaming_on_the_second_floor",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Second Floor",
+      "description": "Explore all rooms and open all doors on the second floor"
+    },
+    {
+      "apiname": "my_heart_is_good",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Good Heart",
+      "description": "Free all spirits of the dead"
+    },
+    {
+      "apiname": "doomed_eternally",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Beyond Redemption",
+      "description": "Destroy all spirits of the dead"
+    },
+    {
+      "apiname": "tattle_and_prate",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Malicious Gossip",
+      "description": "Listen to all of granny Chen and the butler's conversations"
+    },
+    {
+      "apiname": "recorder",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Stenographer",
+      "description": "Collect all documents"
+    },
+    {
+      "apiname": "dream_back_to_childhood",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Childhood Dream",
+      "description": "Find all of Zhao Danqing's journal entries"
+    },
+    {
+      "apiname": "prank",
+      "achieved": 1,
+      "unlocktime": 1798238734,
+      "name": "Mischief",
+      "description": "Have Jin Zhan steal the spring from you"
+    },
+    {
+      "apiname": "vulnerability_attack",
+      "achieved": 1,
+      "unlocktime": 1798239723,
+      "name": "Precise Attack",
+      "description": "Attack the weak spot of any enemy"
+    },
+    {
+      "apiname": "sharpshooter",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Marksman",
+      "description": "Attack 50 weak points to obtain"
+    },
+    {
+      "apiname": "hit_target_not_miss",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Perfect Aim",
+      "description": "Attack the weak spots of all enemies"
+    },
+    {
+      "apiname": "perfect_defense",
+      "achieved": 1,
+      "unlocktime": 1798239858,
+      "name": "Perfect Defense",
+      "description": "Defend against an attack"
+    },
+    {
+      "apiname": "without_any_injury",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Unscathed",
+      "description": "Defend against 50 attacks to obtain"
+    },
+    {
+      "apiname": "defensive_counterattack",
+      "achieved": 1,
+      "unlocktime": 1798240113,
+      "name": "Counterattack",
+      "description": "Attack a weak spot following a Perfect Defense"
+    },
+    {
+      "apiname": "looking_forward_to_your_next_visit",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Welcome Back",
+      "description": "Complete the game on Easy"
+    },
+    {
+      "apiname": "see_you_around",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Maybe Someday",
+      "description": "Complete the game on Normal"
+    },
+    {
+      "apiname": "i_am_alive",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Escape",
+      "description": "Complete the game on Hard"
+    },
+    {
+      "apiname": "no_more_nightmares",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Nightmare Ended",
+      "description": "Complete the game on Nightmaremode"
+    },
+    {
+      "apiname": "to_glance_over_things_hurriedly",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Passing Glance",
+      "description": "Complete the game within 4 hours"
+    },
+    {
+      "apiname": "highest_rating",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Top Rating",
+      "description": "Attain an S Rating"
+    }
+  ]
+}

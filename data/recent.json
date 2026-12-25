@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-25T19:37:29.535758+00:00",
+  "updated_at_utc": "2026-12-25T23:45:25.961047+00:00",
   "games": [
     {
       "appid": 883710,
@@ -245,23 +245,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 820540,
-      "name": "Bloodroots",
-      "playtime_2weeks": 249,
-      "playtime_forever": 663,
-      "img_icon_url": "d6867265d54cfb12c45e5e4a089a64f6d82901b3",
-      "playtime_windows_forever": 663,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
       "playtime_2weeks": 249,
       "playtime_forever": 250,
       "img_icon_url": "f92b09dab91f1d1738f72fe0dd9be18dcc2901f9",
       "playtime_windows_forever": 250,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1051310,
+      "name": "Paper Dolls Original",
+      "playtime_2weeks": 239,
+      "playtime_forever": 239,
+      "img_icon_url": "9f66a0b091eea93dd92472e8c55a9a61af4c975f",
+      "playtime_windows_forever": 239,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -278,11 +278,11 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1051310,
-      "name": "Paper Dolls Original",
+      "appid": 1334040,
+      "name": "Paper Dolls 2",
       "playtime_2weeks": 120,
       "playtime_forever": 120,
-      "img_icon_url": "9f66a0b091eea93dd92472e8c55a9a61af4c975f",
+      "img_icon_url": "ce800855f08b17e39f6f51a3fd90cc36ae29150d",
       "playtime_windows_forever": 120,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
@@ -372,6 +372,17 @@
       "playtime_forever": 3067,
       "img_icon_url": "ce420dc458dd3d7af276f48fbaa44a05876760dc",
       "playtime_windows_forever": 3067,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 820540,
+      "name": "Bloodroots",
+      "playtime_2weeks": 1,
+      "playtime_forever": 663,
+      "img_icon_url": "d6867265d54cfb12c45e5e4a089a64f6d82901b3",
+      "playtime_windows_forever": 663,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

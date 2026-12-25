@@ -3,14 +3,14 @@
   "appid": 1051310,
   "game": "Paper Dolls Original",
   "total": 28,
-  "unlocked": 14,
-  "percent": 50.0,
-  "updated_at_utc": "2026-12-25T19:36:02.972574+00:00",
+  "unlocked": 28,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-25T23:43:58.844844+00:00",
   "achievements": [
     {
       "apiname": "The_Over_Is_Just_Begin",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798233133,
       "name": "The Over Is Just Begin",
       "description": "Unlock all other trophies"
     },
@@ -79,43 +79,43 @@
     },
     {
       "apiname": "Ming",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798228045,
       "name": "Ming",
       "description": "Seal Ming"
     },
     {
       "apiname": "Transform",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798228120,
       "name": "Transform",
       "description": "Attacked by DingXiang"
     },
     {
       "apiname": "WangYong",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798229094,
       "name": "WangYong",
       "description": "Seal WangYong"
     },
     {
       "apiname": "DingXiang",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798232019,
       "name": "DingXiang",
       "description": "Seal DingXiang"
     },
     {
       "apiname": "YinZhong",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798232723,
       "name": "YinZhong",
       "description": "Seal YinZhong"
     },
     {
       "apiname": "The_Last_Step",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798233133,
       "name": "The Last Step",
       "description": "Climb the last stage stairs"
     },
@@ -135,8 +135,8 @@
     },
     {
       "apiname": "Puzzle_Expert",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798230624,
       "name": "Puzzle Expert",
       "description": "Solve all puzzles"
     },
@@ -149,22 +149,22 @@
     },
     {
       "apiname": "Daily_Collector",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798232468,
       "name": "Daily Collector",
       "description": "Collect all Mr.Liu's diary"
     },
     {
       "apiname": "All_Staff_Members",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798229889,
       "name": "All Staff Members",
       "description": "Complete staff illustrations"
     },
     {
       "apiname": "Roaming_First_Floor",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798232333,
       "name": "Roaming First Floor",
       "description": "Open all doors"
     },
@@ -184,22 +184,22 @@
     },
     {
       "apiname": "I_Am_Not_A_Coward",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798233133,
       "name": "Just the Beginning",
       "description": "Finished the game on normal mode"
     },
     {
       "apiname": "The_Real_World",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798233133,
       "name": "Goodnight, My Friend",
       "description": "Finished the game on Nightmare mode"
     },
     {
       "apiname": "Heighest_Rating",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798233133,
       "name": "Highest Rating",
       "description": "Get  S rating"
     }
