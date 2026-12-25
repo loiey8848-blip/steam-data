@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-25T04:50:23.387079+00:00",
+  "updated_at_utc": "2026-12-25T13:10:34.503795+00:00",
   "games": [
     {
       "appid": 883710,
@@ -137,7 +137,7 @@
     {
       "appid": 820540,
       "name": "Bloodroots",
-      "playtime_2weeks": 663,
+      "playtime_2weeks": 629,
       "playtime_forever": 663,
       "img_icon_url": "d6867265d54cfb12c45e5e4a089a64f6d82901b3",
       "playtime_windows_forever": 663,
@@ -190,12 +190,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 525360,
-      "name": "Shio",
-      "playtime_2weeks": 429,
-      "playtime_forever": 724,
-      "img_icon_url": "4ca53edcfde503f7afe6b43465ea2e5168ca2bd4",
-      "playtime_windows_forever": 724,
+      "appid": 956030,
+      "name": "Creaks",
+      "playtime_2weeks": 368,
+      "playtime_forever": 368,
+      "img_icon_url": "60f2c8cf0a95d5920089e2829baae257611ff257",
+      "playtime_windows_forever": 368,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -234,6 +234,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2379780,
+      "name": "Balatro",
+      "playtime_2weeks": 262,
+      "playtime_forever": 262,
+      "img_icon_url": "b6018068070ab0e23561694c11f7950dd6f4c752",
+      "playtime_windows_forever": 262,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
       "playtime_2weeks": 249,
@@ -245,12 +256,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2379780,
-      "name": "Balatro",
-      "playtime_2weeks": 235,
-      "playtime_forever": 235,
-      "img_icon_url": "b6018068070ab0e23561694c11f7950dd6f4c752",
-      "playtime_windows_forever": 235,
+      "appid": 413150,
+      "name": "Stardew Valley",
+      "playtime_2weeks": 185,
+      "playtime_forever": 185,
+      "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
+      "playtime_windows_forever": 185,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -273,17 +284,6 @@
       "playtime_forever": 2018,
       "img_icon_url": "c59f3732d379c9667450b174353d69d5bcea95a5",
       "playtime_windows_forever": 2018,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 413150,
-      "name": "Stardew Valley",
-      "playtime_2weeks": 65,
-      "playtime_forever": 65,
-      "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 65,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -355,23 +355,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4253570,
-      "name": "Reshine",
-      "playtime_2weeks": 14,
-      "playtime_forever": 15,
-      "img_icon_url": "9abe117e38f9abc011c0b33087646be4b30681cf",
-      "playtime_windows_forever": 15,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 4115450,
       "name": "Phantom Blade Zero",
       "playtime_2weeks": 2,
       "playtime_forever": 3067,
       "img_icon_url": "ce420dc458dd3d7af276f48fbaa44a05876760dc",
       "playtime_windows_forever": 3067,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1051310,
+      "name": "Paper Dolls Original",
+      "playtime_2weeks": 1,
+      "playtime_forever": 1,
+      "img_icon_url": "9f66a0b091eea93dd92472e8c55a9a61af4c975f",
+      "playtime_windows_forever": 1,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
