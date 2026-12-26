@@ -3,9 +3,9 @@
   "appid": 4209920,
   "game": "不问凡尘",
   "total": 102,
-  "unlocked": 24,
-  "percent": 23.5,
-  "updated_at_utc": "2026-12-23T22:39:55.961408+00:00",
+  "unlocked": 28,
+  "percent": 27.5,
+  "updated_at_utc": "2026-12-26T04:47:18.435350+00:00",
   "achievements": [
     {
       "apiname": "ACH020",
@@ -79,15 +79,15 @@
     },
     {
       "apiname": "ACH017",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798255875,
       "name": "采撷四方",
       "description": "累计完成50次采集。"
     },
     {
       "apiname": "ACH019",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798255220,
       "name": "满载而归",
       "description": "单次撤离时带出12格的临时背包。"
     },
@@ -289,8 +289,8 @@
     },
     {
       "apiname": "ACH049",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798256888,
       "name": "一槌定音",
       "description": "在拍卖会中拍得第一件物品。"
     },
@@ -415,8 +415,8 @@
     },
     {
       "apiname": "ACH073",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798255293,
       "name": "灵根初成",
       "description": "任意一项灵根达到30点。"
     },

@@ -3,9 +3,9 @@
   "appid": 1334040,
   "game": "Paper Dolls 2",
   "total": 39,
-  "unlocked": 11,
-  "percent": 28.2,
-  "updated_at_utc": "2026-12-25T23:43:59.110154+00:00",
+  "unlocked": 35,
+  "percent": 89.7,
+  "updated_at_utc": "2026-12-26T04:45:50.120876+00:00",
   "achievements": [
     {
       "apiname": "at_last",
@@ -65,99 +65,99 @@
     },
     {
       "apiname": "gold_wine_cup",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798243322,
       "name": "Jin Zhan",
       "description": "Seal away Jin Zhan"
     },
     {
       "apiname": "gentiana",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798244477,
       "name": "Long Dan",
       "description": "Seal away Long Dan"
     },
     {
       "apiname": "echo_chrome",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798245932,
       "name": "Endless Corridor",
       "description": "Escape the endless illusion"
     },
     {
       "apiname": "return_to_reality",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798247326,
       "name": "Reality",
       "description": "Escape from the Mirror Realm"
     },
     {
       "apiname": "wu_zhi",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798249261,
       "name": "Wu Zhi",
       "description": "Seal away Wu Zhi"
     },
     {
       "apiname": "pearl",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798254030,
       "name": "Zhen Zhu",
       "description": "Seal away Zhen Zhu"
     },
     {
       "apiname": "escape_from_danger",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798252125,
       "name": "Narrow Escape",
       "description": "Escape from Master and Mistress Yin"
     },
     {
       "apiname": "the_final_puzzle",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798253235,
       "name": "Final Puzzle",
       "description": "Have Lady Yin take Master Yin's heart"
     },
     {
       "apiname": "lord_yin",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798253100,
       "name": "Master Yin",
       "description": "Witness Master Yin's suicide"
     },
     {
       "apiname": "the_battle_of_illusion",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798256415,
       "name": "Shadow Battle",
       "description": "Defeat Lady Yin's shadow double"
     },
     {
       "apiname": "the_case_is_entirely_cleared",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798257285,
       "name": "The Truth",
       "description": "Learn the entire truth from Zhao"
     },
     {
       "apiname": "mrs_yin",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798258711,
       "name": "Lady Yin",
       "description": "Have Lady Yin be free"
     },
     {
       "apiname": "roaming_on_the_second_floor",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798255440,
       "name": "Second Floor",
       "description": "Explore all rooms and open all doors on the second floor"
     },
     {
       "apiname": "my_heart_is_good",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798258831,
       "name": "Good Heart",
       "description": "Free all spirits of the dead"
     },
@@ -170,22 +170,22 @@
     },
     {
       "apiname": "tattle_and_prate",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798256790,
       "name": "Malicious Gossip",
       "description": "Listen to all of granny Chen and the butler's conversations"
     },
     {
       "apiname": "recorder",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798257541,
       "name": "Stenographer",
       "description": "Collect all documents"
     },
     {
       "apiname": "dream_back_to_childhood",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798254885,
       "name": "Childhood Dream",
       "description": "Find all of Zhao Danqing's journal entries"
     },
@@ -205,15 +205,15 @@
     },
     {
       "apiname": "sharpshooter",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798250730,
       "name": "Marksman",
       "description": "Attack 50 weak points to obtain"
     },
     {
       "apiname": "hit_target_not_miss",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798258036,
       "name": "Perfect Aim",
       "description": "Attack the weak spots of all enemies"
     },
@@ -226,8 +226,8 @@
     },
     {
       "apiname": "without_any_injury",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798250056,
       "name": "Unscathed",
       "description": "Defend against 50 attacks to obtain"
     },
@@ -240,22 +240,22 @@
     },
     {
       "apiname": "looking_forward_to_your_next_visit",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798258831,
       "name": "Welcome Back",
       "description": "Complete the game on Easy"
     },
     {
       "apiname": "see_you_around",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798258831,
       "name": "Maybe Someday",
       "description": "Complete the game on Normal"
     },
     {
       "apiname": "i_am_alive",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798258831,
       "name": "Escape",
       "description": "Complete the game on Hard"
     },
@@ -275,8 +275,8 @@
     },
     {
       "apiname": "highest_rating",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798258831,
       "name": "Top Rating",
       "description": "Attain an S Rating"
     }
