@@ -3,9 +3,9 @@
   "appid": 2348610,
   "game": "Slime 3K: Rise Against Despot",
   "total": 181,
-  "unlocked": 75,
-  "percent": 41.4,
-  "updated_at_utc": "2026-12-26T12:32:38.507599+00:00",
+  "unlocked": 112,
+  "percent": 61.9,
+  "updated_at_utc": "2026-12-26T18:41:18.537781+00:00",
   "achievements": [
     {
       "apiname": "kill_novice",
@@ -30,8 +30,8 @@
     },
     {
       "apiname": "kill_bee",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798306999,
       "name": "Poke the Hive",
       "description": "Kill 10000 Bees"
     },
@@ -86,15 +86,15 @@
     },
     {
       "apiname": "kill_heal_bot",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798288506,
       "name": "Can Opener",
       "description": "Kill 300 Bots"
     },
     {
       "apiname": "kill_human_doc_oc",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798290007,
       "name": "Killing the Villains",
       "description": "Kill 5000 Doc Ocs"
     },
@@ -121,8 +121,8 @@
     },
     {
       "apiname": "kill_specter",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798303369,
       "name": "Ghostbuster",
       "description": "Kill 3000 Specters"
     },
@@ -233,8 +233,8 @@
     },
     {
       "apiname": "all_slimes",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798307729,
       "name": "Slime-ocalypse",
       "description": "Unlock all Slime starting setups"
     },
@@ -296,8 +296,8 @@
     },
     {
       "apiname": "skill_BoomerangStrong",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798301854,
       "name": "Super Scytherang",
       "description": "Get a level 3 copy of \"Super Scytherang\""
     },
@@ -352,15 +352,15 @@
     },
     {
       "apiname": "skill_FastGunBill",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798292709,
       "name": "Supreme Gun",
       "description": "Get a level 3 copy of \"Supreme Gun\""
     },
     {
       "apiname": "skill_CoinGun",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798304809,
       "name": "Coin Launcher",
       "description": "Get a level 3 copy of \"Coin Launcher\""
     },
@@ -373,8 +373,8 @@
     },
     {
       "apiname": "skill_CandyRandom",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798306684,
       "name": "Candy Bomb",
       "description": "Get a level 3 copy of \"Candy Bomb\""
     },
@@ -387,8 +387,8 @@
     },
     {
       "apiname": "skill_CircleRock",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798303234,
       "name": "Meteorite Satellites",
       "description": "Get a level 3 copy of \"Meteorite Satellites\""
     },
@@ -415,8 +415,8 @@
     },
     {
       "apiname": "skill_HomingSlime",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798289812,
       "name": "Homing Loogie",
       "description": "Get a level 3 copy of \"Homing Loogie\""
     },
@@ -429,8 +429,8 @@
     },
     {
       "apiname": "skill_Spring",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798308481,
       "name": "Tiny Spring",
       "description": "Get a level 3 copy of \"Tiny Spring\""
     },
@@ -457,8 +457,8 @@
     },
     {
       "apiname": "skill_LaserRandom",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798305184,
       "name": "Disco",
       "description": "Get a level 3 copy of \"Disco\""
     },
@@ -576,8 +576,8 @@
     },
     {
       "apiname": "skill_HereticFork",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798308796,
       "name": "Heretic's Fork",
       "description": "Get a level 3 copy of \"Heretic's Fork\""
     },
@@ -590,57 +590,57 @@
     },
     {
       "apiname": "level_11",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798288882,
       "name": "Waves",
       "description": "Beat level 11"
     },
     {
       "apiname": "level_12",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798290443,
       "name": "Can't Run",
       "description": "Beat level 12"
     },
     {
       "apiname": "level_13",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798291899,
       "name": "Bullet Hell",
       "description": "Beat level 13"
     },
     {
       "apiname": "level_14",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798302169,
       "name": "Mechanoids",
       "description": "Beat level 14"
     },
     {
       "apiname": "level_15",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798303804,
       "name": "Arachnids 2",
       "description": "Beat level 15"
     },
     {
       "apiname": "level_16",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798305619,
       "name": "A Long Way",
       "description": "Beat level 16"
     },
     {
       "apiname": "level_17",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798307374,
       "name": "One By One 2",
       "description": "Beat level 17"
     },
     {
       "apiname": "level_18",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798309232,
       "name": "Creatures of Darkness",
       "description": "Beat level 18"
     },
@@ -667,8 +667,8 @@
     },
     {
       "apiname": "skill_Anvil",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798309967,
       "name": "Anvil",
       "description": "Get a level 3 copy of \"Anvil\""
     },
@@ -800,8 +800,8 @@
     },
     {
       "apiname": "skill_dart",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798291208,
       "name": "Random Dart",
       "description": "Get a level 3 copy of \"Random Dart\""
     },
@@ -849,8 +849,8 @@
     },
     {
       "apiname": "skill_summon_poringM",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798291524,
       "name": "Slime Minion",
       "description": "Get a level 3 copy of \"Slime Minion\""
     },
@@ -1031,36 +1031,36 @@
     },
     {
       "apiname": "slime7_unlock",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798302304,
       "name": "Gluttonous",
       "description": "Unlock starting setup \"Gluttonous\""
     },
     {
       "apiname": "slime6_unlock",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798290578,
       "name": "Familiar-y",
       "description": "Unlock starting setup \"Familiar-y\""
     },
     {
       "apiname": "slime4_unlock",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798303999,
       "name": "Fiery",
       "description": "Unlock starting setup \"Fiery\""
     },
     {
       "apiname": "slime5_unlock",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798305754,
       "name": "Gloomy",
       "description": "Unlock starting setup \"Gloomy\""
     },
     {
       "apiname": "slime11_unlock",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798307729,
       "name": "Chill",
       "description": "Unlock starting setup \"Chill\""
     },
@@ -1073,8 +1073,8 @@
     },
     {
       "apiname": "last_chance_unlock",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798302379,
       "name": "Not This Time",
       "description": "Unlock the upgrade \"Not This Time\""
     },
@@ -1192,8 +1192,8 @@
     },
     {
       "apiname": "unlock_combination_shot",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798290653,
       "name": "Feel No Pain",
       "description": "Unlock the upgrade \"Feel No Pain\""
     },
@@ -1213,8 +1213,8 @@
     },
     {
       "apiname": "unlock_combination_boomerang",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798291974,
       "name": "Even Faster",
       "description": "Unlock the upgrade \"Even Faster\""
     },
@@ -1227,8 +1227,8 @@
     },
     {
       "apiname": "tag_combination_shot",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798289017,
       "name": "Armor",
       "description": "Unlock the upgrade \"Armor\""
     },
@@ -1255,22 +1255,22 @@
     },
     {
       "apiname": "tag_combination_ice",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798307806,
       "name": "Biting Frost",
       "description": "Unlock the upgrade \"Biting Frost\""
     },
     {
       "apiname": "tag_combination_fire",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798304074,
       "name": "Heating Up",
       "description": "Unlock the upgrade \"Heating Up\""
     },
     {
       "apiname": "tag_combination_dark",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798305829,
       "name": "Absolute Darkness",
       "description": "Unlock the upgrade \"Absolute Darkness\""
     }

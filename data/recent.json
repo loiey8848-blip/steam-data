@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-26T12:33:06.983610+00:00",
+  "updated_at_utc": "2026-12-26T18:41:51.553338+00:00",
   "games": [
     {
       "appid": 883710,
@@ -36,9 +36,31 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2138710,
+      "name": "Sifu",
+      "playtime_2weeks": 1148,
+      "playtime_forever": 1148,
+      "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
+      "playtime_windows_forever": 1148,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 413150,
+      "name": "Stardew Valley",
+      "playtime_2weeks": 1056,
+      "playtime_forever": 1056,
+      "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
+      "playtime_windows_forever": 1056,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 1308,
+      "playtime_2weeks": 939,
       "playtime_forever": 7202,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 7202,
@@ -49,32 +71,10 @@
     {
       "appid": 3678970,
       "name": "TBH: Task Bar Hero",
-      "playtime_2weeks": 1307,
+      "playtime_2weeks": 939,
       "playtime_forever": 7538,
       "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
       "playtime_windows_forever": 7538,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 350080,
-      "name": "Wolfenstein: The Old Blood ",
-      "playtime_2weeks": 1174,
-      "playtime_forever": 1174,
-      "img_icon_url": "e45bc4d7a8233546c74f1cbba4e7d7a02bfc53a0",
-      "playtime_windows_forever": 1174,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2138710,
-      "name": "Sifu",
-      "playtime_2weeks": 1148,
-      "playtime_forever": 1148,
-      "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
-      "playtime_windows_forever": 1148,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -91,12 +91,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 413150,
-      "name": "Stardew Valley",
-      "playtime_2weeks": 756,
-      "playtime_forever": 756,
-      "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 756,
+      "appid": 350080,
+      "name": "Wolfenstein: The Old Blood ",
+      "playtime_2weeks": 935,
+      "playtime_forever": 1174,
+      "img_icon_url": "e45bc4d7a8233546c74f1cbba4e7d7a02bfc53a0",
+      "playtime_windows_forever": 1174,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -146,17 +146,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3167550,
-      "name": "Tiny Pasture",
-      "playtime_2weeks": 590,
-      "playtime_forever": 3838,
-      "img_icon_url": "f71b6fbdab14f65f2d84e86d382bbfe2f37c242f",
-      "playtime_windows_forever": 3838,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1623940,
       "name": "Bramble: The Mountain King",
       "playtime_2weeks": 508,
@@ -174,6 +163,17 @@
       "playtime_forever": 472,
       "img_icon_url": "018a23ae2cd618b302731b91fcef5954c22d615c",
       "playtime_windows_forever": 472,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3167550,
+      "name": "Tiny Pasture",
+      "playtime_2weeks": 453,
+      "playtime_forever": 3838,
+      "img_icon_url": "f71b6fbdab14f65f2d84e86d382bbfe2f37c242f",
+      "playtime_windows_forever": 3838,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -207,6 +207,17 @@
       "playtime_forever": 851,
       "img_icon_url": "7e0e360b65bd59eb7ac9a25e78c6ac715a05d243",
       "playtime_windows_forever": 851,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2348610,
+      "name": "Slime 3K: Rise Against Despot",
+      "playtime_2weeks": 301,
+      "playtime_forever": 671,
+      "img_icon_url": "eb857f25aa72c7195c6d4c9f94e43c3fbbc745d2",
+      "playtime_windows_forever": 671,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -306,28 +317,6 @@
       "playtime_forever": 315,
       "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
       "playtime_windows_forever": 315,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2348610,
-      "name": "Slime 3K: Rise Against Despot",
-      "playtime_2weeks": 90,
-      "playtime_forever": 459,
-      "img_icon_url": "eb857f25aa72c7195c6d4c9f94e43c3fbbc745d2",
-      "playtime_windows_forever": 459,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 731040,
-      "name": "The Invincible",
-      "playtime_2weeks": 87,
-      "playtime_forever": 762,
-      "img_icon_url": "b27694fcee732620a7bd863ea47a5979c349ff6b",
-      "playtime_windows_forever": 762,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

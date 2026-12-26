@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-26T12:33:06.983610+00:00",
+  "updated_at_utc": "2026-12-26T18:41:51.553338+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -15713,14 +15713,14 @@
     {
       "appid": 2348610,
       "name": "Slime 3K: Rise Against Despot",
-      "playtime_minutes": 459,
-      "playtime_hours": 7.7,
-      "last_played_unix": 1798287305,
-      "last_played_utc": "2026-12-26T12:15:05+00:00",
+      "playtime_minutes": 671,
+      "playtime_hours": 11.2,
+      "last_played_unix": 1798308645,
+      "last_played_utc": "2026-12-26T18:10:45+00:00",
       "recent": true,
-      "achievements_unlocked": 75,
+      "achievements_unlocked": 112,
       "achievements_total": 181,
-      "achievement_percent": 41.4
+      "achievement_percent": 61.9
     },
     {
       "appid": 433340,
@@ -16253,14 +16253,14 @@
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_minutes": 756,
-      "playtime_hours": 12.6,
-      "last_played_unix": 1798287467,
-      "last_played_utc": "2026-12-26T12:17:47+00:00",
+      "playtime_minutes": 1056,
+      "playtime_hours": 17.6,
+      "last_played_unix": 1798308616,
+      "last_played_utc": "2026-12-26T18:10:16+00:00",
       "recent": true,
-      "achievements_unlocked": 7,
+      "achievements_unlocked": 9,
       "achievements_total": 49,
-      "achievement_percent": 14.3
+      "achievement_percent": 18.4
     },
     {
       "appid": 1716740,
@@ -17925,7 +17925,7 @@
       "playtime_hours": 12.7,
       "last_played_unix": 1797083811,
       "last_played_utc": "2026-12-12T13:56:51+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 29,
       "achievements_total": 29,
       "achievement_percent": 100.0
