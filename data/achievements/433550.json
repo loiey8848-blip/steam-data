@@ -1,0 +1,130 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 433550,
+  "game": "DARQ",
+  "total": 17,
+  "unlocked": 1,
+  "percent": 5.9,
+  "updated_at_utc": "2026-12-26T12:30:43.967681+00:00",
+  "achievements": [
+    {
+      "apiname": "ACH_0",
+      "achieved": 1,
+      "unlocktime": 1798263939,
+      "name": "Master of Gears",
+      "description": "Find Dream Journal Page while trying to solve the gear puzzle"
+    },
+    {
+      "apiname": "ACH_1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Subway Explorer",
+      "description": "Find Dream Journal Page in the subway station"
+    },
+    {
+      "apiname": "ACH_2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "City Dreamer",
+      "description": "Find Dream Journal Page in the city"
+    },
+    {
+      "apiname": "ACH_3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Masked Genius ",
+      "description": "Find Dream Journal Page in the theater"
+    },
+    {
+      "apiname": "ACH_4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Train Rider ",
+      "description": "Find Dream Journal Page while on the train"
+    },
+    {
+      "apiname": "ACH_5",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Patient",
+      "description": "Find Dream Journal Page in the hospital"
+    },
+    {
+      "apiname": "ACH_6",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Awaken",
+      "description": "Finish the game"
+    },
+    {
+      "apiname": "ACH_7",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Enlightened",
+      "description": "Finish the game after all dream journal pages have been collected."
+    },
+    {
+      "apiname": "ACH_8",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Perceptive",
+      "description": "Trigger 3 secret encounters with the bag-headed boy. They are well hidden."
+    },
+    {
+      "apiname": "ACH_9",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Off Camera",
+      "description": "Solve the rotating camera puzzle before the camera completes the first rotation."
+    },
+    {
+      "apiname": "ACH_10",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Tower Runner",
+      "description": "Complete \"The Tower\" DLC under 6 minutes"
+    },
+    {
+      "apiname": "ACH_11",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Pyramid Master",
+      "description": "Complete the pyramid stacking puzzle in \"The Tower\" with the least amount of moves required."
+    },
+    {
+      "apiname": "ACH_12",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Quartz Skull Collector",
+      "description": "Find 3 quartz skulls in \"The Crypt\""
+    },
+    {
+      "apiname": "ACH_13",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Crypt Runner",
+      "description": "Complete \"The Crypt\" DLC under 12 minutes"
+    },
+    {
+      "apiname": "ACH_14",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Sharp Like Scissors",
+      "description": "Complete the scissors puzzle in \"The Crypt\" within 15 seconds or less."
+    },
+    {
+      "apiname": "ACH_15",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Jeweler",
+      "description": "Find the diamond skull in \"The Crypt\""
+    },
+    {
+      "apiname": "ACH_16",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Skull Master",
+      "description": "Find all skulls in \"The Crypt\""
+    }
+  ]
+}

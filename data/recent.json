@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-26T04:47:18.918429+00:00",
+  "updated_at_utc": "2026-12-26T12:33:06.983610+00:00",
   "games": [
     {
       "appid": 883710,
@@ -25,9 +25,20 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 952060,
+      "name": "Resident Evil 3",
+      "playtime_2weeks": 1409,
+      "playtime_forever": 1666,
+      "img_icon_url": "136b7a39787b0d8df93cf3b757c36ae1eb392784",
+      "playtime_windows_forever": 1666,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 4634570,
       "name": "Widget Idle",
-      "playtime_2weeks": 1770,
+      "playtime_2weeks": 1308,
       "playtime_forever": 7202,
       "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
       "playtime_windows_forever": 7202,
@@ -38,21 +49,10 @@
     {
       "appid": 3678970,
       "name": "TBH: Task Bar Hero",
-      "playtime_2weeks": 1770,
+      "playtime_2weeks": 1307,
       "playtime_forever": 7538,
       "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
       "playtime_windows_forever": 7538,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 952060,
-      "name": "Resident Evil 3",
-      "playtime_2weeks": 1409,
-      "playtime_forever": 1666,
-      "img_icon_url": "136b7a39787b0d8df93cf3b757c36ae1eb392784",
-      "playtime_windows_forever": 1666,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -91,6 +91,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 413150,
+      "name": "Stardew Valley",
+      "playtime_2weeks": 756,
+      "playtime_forever": 756,
+      "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
+      "playtime_windows_forever": 756,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3681010,
       "name": "Nioh 3",
       "playtime_2weeks": 699,
@@ -124,6 +135,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1334040,
+      "name": "Paper Dolls 2",
+      "playtime_2weeks": 642,
+      "playtime_forever": 642,
+      "img_icon_url": "ce800855f08b17e39f6f51a3fd90cc36ae29150d",
+      "playtime_windows_forever": 642,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3167550,
       "name": "Tiny Pasture",
       "playtime_2weeks": 590,
@@ -146,17 +168,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 731040,
-      "name": "The Invincible",
-      "playtime_2weeks": 502,
-      "playtime_forever": 762,
-      "img_icon_url": "b27694fcee732620a7bd863ea47a5979c349ff6b",
-      "playtime_windows_forever": 762,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 282140,
       "name": "SOMA",
       "playtime_2weeks": 472,
@@ -174,28 +185,6 @@
       "playtime_forever": 465,
       "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
       "playtime_windows_forever": 465,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 1334040,
-      "name": "Paper Dolls 2",
-      "playtime_2weeks": 420,
-      "playtime_forever": 420,
-      "img_icon_url": "ce800855f08b17e39f6f51a3fd90cc36ae29150d",
-      "playtime_windows_forever": 420,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 413150,
-      "name": "Stardew Valley",
-      "playtime_2weeks": 392,
-      "playtime_forever": 392,
-      "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 392,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -278,6 +267,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1720090,
+      "name": "Aspire: Ina's Tale",
+      "playtime_2weeks": 161,
+      "playtime_forever": 161,
+      "img_icon_url": "e2a9ca435a2a2404449f33116f36a6e5786e3dbc",
+      "playtime_windows_forever": 161,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1162280,
       "name": "Eternal Hope",
       "playtime_2weeks": 146,
@@ -306,6 +306,28 @@
       "playtime_forever": 315,
       "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
       "playtime_windows_forever": 315,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2348610,
+      "name": "Slime 3K: Rise Against Despot",
+      "playtime_2weeks": 90,
+      "playtime_forever": 459,
+      "img_icon_url": "eb857f25aa72c7195c6d4c9f94e43c3fbbc745d2",
+      "playtime_windows_forever": 459,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 731040,
+      "name": "The Invincible",
+      "playtime_2weeks": 87,
+      "playtime_forever": 762,
+      "img_icon_url": "b27694fcee732620a7bd863ea47a5979c349ff6b",
+      "playtime_windows_forever": 762,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -361,6 +383,17 @@
       "playtime_forever": 774,
       "img_icon_url": "f7193da1da8ce064c50f5e047111d7a7a3c11251",
       "playtime_windows_forever": 774,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 433550,
+      "name": "DARQ",
+      "playtime_2weeks": 24,
+      "playtime_forever": 24,
+      "img_icon_url": "9cd00d8e169e3fac185ce9268df580337dffc630",
+      "playtime_windows_forever": 24,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

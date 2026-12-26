@@ -3,14 +3,14 @@
   "appid": 1334040,
   "game": "Paper Dolls 2",
   "total": 39,
-  "unlocked": 35,
-  "percent": 89.7,
-  "updated_at_utc": "2026-12-26T04:45:50.120876+00:00",
+  "unlocked": 39,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-26T12:31:41.784779+00:00",
   "achievements": [
     {
       "apiname": "at_last",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798271792,
       "name": "The End",
       "description": "Obtain all cups"
     },
@@ -163,8 +163,8 @@
     },
     {
       "apiname": "doomed_eternally",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798271792,
       "name": "Beyond Redemption",
       "description": "Destroy all spirits of the dead"
     },
@@ -261,15 +261,15 @@
     },
     {
       "apiname": "no_more_nightmares",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798271792,
       "name": "Nightmare Ended",
       "description": "Complete the game on Nightmaremode"
     },
     {
       "apiname": "to_glance_over_things_hurriedly",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798271792,
       "name": "Passing Glance",
       "description": "Complete the game within 4 hours"
     },

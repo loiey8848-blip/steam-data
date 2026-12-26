@@ -3,9 +3,9 @@
   "appid": 413150,
   "game": "Stardew Valley",
   "total": 49,
-  "unlocked": 3,
-  "percent": 6.1,
-  "updated_at_utc": "2026-12-26T04:44:52.055496+00:00",
+  "unlocked": 7,
+  "percent": 14.3,
+  "updated_at_utc": "2026-12-26T12:30:43.815702+00:00",
   "achievements": [
     {
       "apiname": "a0",
@@ -16,8 +16,8 @@
     },
     {
       "apiname": "1",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798278542,
       "name": "Cowpoke",
       "description": "Earn 50,000g"
     },
@@ -128,8 +128,8 @@
     },
     {
       "apiname": "20",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798281944,
       "name": "D.I.Y.",
       "description": "Craft 15 different items."
     },
@@ -156,8 +156,8 @@
     },
     {
       "apiname": "25",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798267851,
       "name": "Ol' Mariner",
       "description": "Catch 24 different fish."
     },
@@ -205,8 +205,8 @@
     },
     {
       "apiname": "32",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798281505,
       "name": "Monoculture",
       "description": "Ship 300 of one crop."
     },

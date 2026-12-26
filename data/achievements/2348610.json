@@ -3,9 +3,9 @@
   "appid": 2348610,
   "game": "Slime 3K: Rise Against Despot",
   "total": 181,
-  "unlocked": 55,
-  "percent": 30.4,
-  "updated_at_utc": "2026-11-05T05:21:40.377289+00:00",
+  "unlocked": 75,
+  "percent": 41.4,
+  "updated_at_utc": "2026-12-26T12:32:38.507599+00:00",
   "achievements": [
     {
       "apiname": "kill_novice",
@@ -23,8 +23,8 @@
     },
     {
       "apiname": "kill_ballerina",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798285551,
       "name": "Bloody Swan Lake",
       "description": "Kill 3000 Ballerinas"
     },
@@ -58,8 +58,8 @@
     },
     {
       "apiname": "kill_chinese_guy",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798287110,
       "name": "Tournament Champion",
       "description": "Kill 2000 Martial Arts Masters"
     },
@@ -114,8 +114,8 @@
     },
     {
       "apiname": "kill_plant",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798284351,
       "name": "Pesticides",
       "description": "Kill 300 Mantraps"
     },
@@ -205,29 +205,29 @@
     },
     {
       "apiname": "level_7",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798283406,
       "name": "One By One",
       "description": "Beat level 7"
     },
     {
       "apiname": "level_8",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798284606,
       "name": "Arachnids",
       "description": "Beat level 8"
     },
     {
       "apiname": "level_9",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798285865,
       "name": "Entangled",
       "description": "Beat level 9"
     },
     {
       "apiname": "level_10",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798287425,
       "name": "Hardcore",
       "description": "Beat level 10"
     },
@@ -331,8 +331,8 @@
     },
     {
       "apiname": "skill_DarkAngles",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798283150,
       "name": "Nuggets of Darkness",
       "description": "Get a level 3 copy of \"Nuggets of Darkness\""
     },
@@ -366,8 +366,8 @@
     },
     {
       "apiname": "skill_Calipers",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798288311,
       "name": "Caliperang",
       "description": "Get a level 3 copy of \"Caliperang\""
     },
@@ -394,15 +394,15 @@
     },
     {
       "apiname": "skill_ShotGunNeedle",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798282955,
       "name": "Needle Shotgun",
       "description": "Get a level 3 copy of \"Needle Shotgun\""
     },
     {
       "apiname": "skill_OliveFastGun",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798286855,
       "name": "Olive Gun",
       "description": "Get a level 3 copy of \"Olive Gun\""
     },
@@ -436,15 +436,15 @@
     },
     {
       "apiname": "skill_LaserGun",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798285295,
       "name": "Blaster",
       "description": "Get a level 3 copy of \"Blaster\""
     },
     {
       "apiname": "skill_FireGun",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798284156,
       "name": "Fire Beam",
       "description": "Get a level 3 copy of \"Fire Beam\""
     },
@@ -975,8 +975,8 @@
     },
     {
       "apiname": "demake_unlock",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798282266,
       "name": "Secret Ability",
       "description": "Unlock a secret ability"
     },
@@ -1024,8 +1024,8 @@
     },
     {
       "apiname": "slime8_unlock",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798287560,
       "name": "Financial",
       "description": "Unlock starting setup \"Financial\""
     },
@@ -1185,8 +1185,8 @@
     },
     {
       "apiname": "creepy-goose",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798282461,
       "name": "Be Afraid",
       "description": ""
     },
@@ -1199,8 +1199,8 @@
     },
     {
       "apiname": "unlock_combination_money",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798286000,
       "name": "Sale",
       "description": "Unlock the upgrade \"Sale\""
     },
@@ -1234,22 +1234,22 @@
     },
     {
       "apiname": "tag_combination_random",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798283481,
       "name": "Life Experience",
       "description": "Unlock the upgrade \"Life Experience\""
     },
     {
       "apiname": "tag_combination_passive",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798287635,
       "name": "Startup Capital",
       "description": "Unlock the upgrade \"Startup Capital\""
     },
     {
       "apiname": "tag_combination_money",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798284741,
       "name": "Agility",
       "description": "Unlock the upgrade \"Agility\""
     },
