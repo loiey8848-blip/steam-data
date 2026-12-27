@@ -3,9 +3,9 @@
   "appid": 3699590,
   "game": "Well Dweller",
   "total": 41,
-  "unlocked": 19,
-  "percent": 46.3,
-  "updated_at_utc": "2026-12-27T18:46:26.320105+00:00",
+  "unlocked": 34,
+  "percent": 82.9,
+  "updated_at_utc": "2026-12-27T23:33:40.590274+00:00",
   "achievements": [
     {
       "apiname": "01_groundskeeper",
@@ -58,15 +58,15 @@
     },
     {
       "apiname": "08_vessel",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798399363,
       "name": "Into the Deep",
       "description": "Gain access to a water vessel"
     },
     {
       "apiname": "09_twins",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798400997,
       "name": "Double Trouble",
       "description": "Collect Thimble and Thistle"
     },
@@ -79,36 +79,36 @@
     },
     {
       "apiname": "11_starsinger",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798411405,
       "name": "Song of the Stars",
       "description": "Defeat the Starsinger"
     },
     {
       "apiname": "12_magda",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798404462,
       "name": "In the Dollmaker's House",
       "description": "Collect Magda"
     },
     {
       "apiname": "13_sevensons",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798413234,
       "name": "Stormy Night",
       "description": "Defeat the Shrine of the Seven Sons"
     },
     {
       "apiname": "14_looter",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798406337,
       "name": "Stitched Up",
       "description": "Put Looter back together again"
     },
     {
       "apiname": "15_gravedigger",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798408646,
       "name": "Dig Deep",
       "description": "Defeat the Gravedigger"
     },
@@ -163,8 +163,8 @@
     },
     {
       "apiname": "23_32trinkets",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798414389,
       "name": "Expert Collector",
       "description": "Collect 32 trinkets"
     },
@@ -184,8 +184,8 @@
     },
     {
       "apiname": "26_20spirits",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798412859,
       "name": "Full Flock",
       "description": "Return 20 spirits"
     },
@@ -212,15 +212,15 @@
     },
     {
       "apiname": "30_dollmaker",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798409381,
       "name": "The Tattered Doll",
       "description": "Collect all pages for \"The Dollmaker's House\""
     },
     {
       "apiname": "31_lookouttower",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798410175,
       "name": "Above the Kingdom",
       "description": "Collect all pages for \"The Lookout Tower\""
     },
@@ -247,15 +247,15 @@
     },
     {
       "apiname": "35_vessel",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798411270,
       "name": "Pyromaniac",
       "description": "Throw 100 flaming vessels"
     },
     {
       "apiname": "36_juggle",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798402407,
       "name": "Bouncing Bottles",
       "description": "Juggle a flaming vessel 10 times without it breaking"
     },
@@ -275,8 +275,8 @@
     },
     {
       "apiname": "39_500enemies",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798402032,
       "name": "On Fire",
       "description": "Kill 500 enemies"
     },
@@ -289,8 +289,8 @@
     },
     {
       "apiname": "41_50slots",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798406891,
       "name": "50 Slots",
       "description": "Collect 50 trinket slots"
     }
