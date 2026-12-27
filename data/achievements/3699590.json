@@ -3,9 +3,9 @@
   "appid": 3699590,
   "game": "Well Dweller",
   "total": 41,
-  "unlocked": 10,
-  "percent": 24.4,
-  "updated_at_utc": "2026-12-27T12:46:06.460634+00:00",
+  "unlocked": 19,
+  "percent": 46.3,
+  "updated_at_utc": "2026-12-27T18:46:26.320105+00:00",
   "achievements": [
     {
       "apiname": "01_groundskeeper",
@@ -37,22 +37,22 @@
     },
     {
       "apiname": "05_drains",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798387707,
       "name": "Down the Drain",
       "description": "Defeat the Lady of the Drains"
     },
     {
       "apiname": "06_egbert",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798391232,
       "name": "Littlest Bird",
       "description": "Collect Egbert"
     },
     {
       "apiname": "07_queen",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798393588,
       "name": "Hide and Seek",
       "description": "Evade the Queen"
     },
@@ -72,8 +72,8 @@
     },
     {
       "apiname": "10_king",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798397008,
       "name": "Fancy Feast",
       "description": "Win over the Forest King"
     },
@@ -135,8 +135,8 @@
     },
     {
       "apiname": "19_hat",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798395598,
       "name": "The Kings Cap",
       "description": "Buy a festive hat"
     },
@@ -156,8 +156,8 @@
     },
     {
       "apiname": "22_10trinkets",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798388937,
       "name": "Experienced Collector",
       "description": "Collect 10 trinkets"
     },
@@ -177,8 +177,8 @@
     },
     {
       "apiname": "25_10spirits",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798396453,
       "name": "Halfway There",
       "description": "Return 10 spirits"
     },
@@ -191,8 +191,8 @@
     },
     {
       "apiname": "27_upgrade",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798388562,
       "name": "In the Workshop",
       "description": "Upgrade a trinket"
     },
@@ -226,8 +226,8 @@
     },
     {
       "apiname": "32_spa",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798394083,
       "name": "Taking a Break",
       "description": "Visit the spa"
     },
