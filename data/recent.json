@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-26T23:27:34.928493+00:00",
+  "updated_at_utc": "2026-12-27T04:33:54.834893+00:00",
   "games": [
     {
       "appid": 883710,
@@ -25,23 +25,23 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 413150,
+      "name": "Stardew Valley",
+      "playtime_2weeks": 1656,
+      "playtime_forever": 1656,
+      "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
+      "playtime_windows_forever": 1656,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 952060,
       "name": "Resident Evil 3",
       "playtime_2weeks": 1409,
       "playtime_forever": 1666,
       "img_icon_url": "136b7a39787b0d8df93cf3b757c36ae1eb392784",
       "playtime_windows_forever": 1666,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 413150,
-      "name": "Stardew Valley",
-      "playtime_2weeks": 1356,
-      "playtime_forever": 1356,
-      "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 1356,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -64,6 +64,17 @@
       "playtime_forever": 937,
       "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
       "playtime_windows_forever": 937,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2348610,
+      "name": "Slime 3K: Rise Against Despot",
+      "playtime_2weeks": 901,
+      "playtime_forever": 1271,
+      "img_icon_url": "eb857f25aa72c7195c6d4c9f94e43c3fbbc745d2",
+      "playtime_windows_forever": 1271,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -102,56 +113,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 4634570,
-      "name": "Widget Idle",
-      "playtime_2weeks": 653,
-      "playtime_forever": 7202,
-      "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 7202,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3678970,
-      "name": "TBH: Task Bar Hero",
-      "playtime_2weeks": 653,
-      "playtime_forever": 7538,
-      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
-      "playtime_windows_forever": 7538,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 350080,
-      "name": "Wolfenstein: The Old Blood ",
-      "playtime_2weeks": 649,
-      "playtime_forever": 1174,
-      "img_icon_url": "e45bc4d7a8233546c74f1cbba4e7d7a02bfc53a0",
-      "playtime_windows_forever": 1174,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1334040,
       "name": "Paper Dolls 2",
       "playtime_2weeks": 642,
       "playtime_forever": 642,
       "img_icon_url": "ce800855f08b17e39f6f51a3fd90cc36ae29150d",
       "playtime_windows_forever": 642,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2348610,
-      "name": "Slime 3K: Rise Against Despot",
-      "playtime_2weeks": 601,
-      "playtime_forever": 971,
-      "img_icon_url": "eb857f25aa72c7195c6d4c9f94e43c3fbbc745d2",
-      "playtime_windows_forever": 971,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -168,12 +135,45 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 4634570,
+      "name": "Widget Idle",
+      "playtime_2weeks": 479,
+      "playtime_forever": 7202,
+      "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
+      "playtime_windows_forever": 7202,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3678970,
+      "name": "TBH: Task Bar Hero",
+      "playtime_2weeks": 479,
+      "playtime_forever": 7538,
+      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
+      "playtime_windows_forever": 7538,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 282140,
       "name": "SOMA",
       "playtime_2weeks": 472,
       "playtime_forever": 472,
       "img_icon_url": "018a23ae2cd618b302731b91fcef5954c22d615c",
       "playtime_windows_forever": 472,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 350080,
+      "name": "Wolfenstein: The Old Blood ",
+      "playtime_2weeks": 461,
+      "playtime_forever": 1174,
+      "img_icon_url": "e45bc4d7a8233546c74f1cbba4e7d7a02bfc53a0",
+      "playtime_windows_forever": 1174,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -267,17 +267,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3167550,
-      "name": "Tiny Pasture",
-      "playtime_2weeks": 167,
-      "playtime_forever": 3838,
-      "img_icon_url": "f71b6fbdab14f65f2d84e86d382bbfe2f37c242f",
-      "playtime_windows_forever": 3838,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1720090,
       "name": "Aspire: Ina's Tale",
       "playtime_2weeks": 161,
@@ -366,23 +355,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3410180,
-      "name": "Overlooting",
-      "playtime_2weeks": 42,
-      "playtime_forever": 774,
-      "img_icon_url": "f7193da1da8ce064c50f5e047111d7a7a3c11251",
-      "playtime_windows_forever": 774,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 433550,
       "name": "DARQ",
       "playtime_2weeks": 24,
       "playtime_forever": 24,
       "img_icon_url": "9cd00d8e169e3fac185ce9268df580337dffc630",
       "playtime_windows_forever": 24,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3410180,
+      "name": "Overlooting",
+      "playtime_2weeks": 14,
+      "playtime_forever": 774,
+      "img_icon_url": "f7193da1da8ce064c50f5e047111d7a7a3c11251",
+      "playtime_windows_forever": 774,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
