@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-27T04:33:54.834893+00:00",
+  "updated_at_utc": "2026-12-27T12:46:07.614193+00:00",
   "games": [
     {
       "appid": 883710,
@@ -27,10 +27,10 @@
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_2weeks": 1656,
-      "playtime_forever": 1656,
+      "playtime_2weeks": 1692,
+      "playtime_forever": 1692,
       "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 1656,
+      "playtime_windows_forever": 1692,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -42,6 +42,17 @@
       "playtime_forever": 1666,
       "img_icon_url": "136b7a39787b0d8df93cf3b757c36ae1eb392784",
       "playtime_windows_forever": 1666,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2348610,
+      "name": "Slime 3K: Rise Against Despot",
+      "playtime_2weeks": 1217,
+      "playtime_forever": 1587,
+      "img_icon_url": "eb857f25aa72c7195c6d4c9f94e43c3fbbc745d2",
+      "playtime_windows_forever": 1587,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -64,17 +75,6 @@
       "playtime_forever": 937,
       "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
       "playtime_windows_forever": 937,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2348610,
-      "name": "Slime 3K: Rise Against Despot",
-      "playtime_2weeks": 901,
-      "playtime_forever": 1271,
-      "img_icon_url": "eb857f25aa72c7195c6d4c9f94e43c3fbbc745d2",
-      "playtime_windows_forever": 1271,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -201,17 +201,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3372060,
-      "name": "Hell Maiden",
-      "playtime_2weeks": 354,
-      "playtime_forever": 851,
-      "img_icon_url": "7e0e360b65bd59eb7ac9a25e78c6ac715a05d243",
-      "playtime_windows_forever": 851,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 2379780,
       "name": "Balatro",
       "playtime_2weeks": 300,
@@ -234,17 +223,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3948120,
-      "name": "Scritchy Scratchy",
-      "playtime_2weeks": 286,
-      "playtime_forever": 1117,
-      "img_icon_url": "dbc0f0af8d59826ff370f613098192e11609e8f4",
-      "playtime_windows_forever": 1117,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
       "playtime_2weeks": 249,
@@ -262,6 +240,17 @@
       "playtime_forever": 239,
       "img_icon_url": "9f66a0b091eea93dd92472e8c55a9a61af4c975f",
       "playtime_windows_forever": 239,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3372060,
+      "name": "Hell Maiden",
+      "playtime_2weeks": 168,
+      "playtime_forever": 851,
+      "img_icon_url": "7e0e360b65bd59eb7ac9a25e78c6ac715a05d243",
+      "playtime_windows_forever": 851,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -311,12 +300,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3321460,
-      "name": "Crimson Desert Enhanced",
-      "playtime_2weeks": 63,
-      "playtime_forever": 11072,
-      "img_icon_url": "f260267377759a5fea6b651817c9a413c6b562b0",
-      "playtime_windows_forever": 11072,
+      "appid": 1435790,
+      "name": "Escape Simulator",
+      "playtime_2weeks": 90,
+      "playtime_forever": 281,
+      "img_icon_url": "6c294463e2be859160824246e2123a08afce83c4",
+      "playtime_windows_forever": 281,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3699590,
+      "name": "Well Dweller",
+      "playtime_2weeks": 60,
+      "playtime_forever": 194,
+      "img_icon_url": "5dcc4cf4c0d52873060062f1caa8eb334877c732",
+      "playtime_windows_forever": 194,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -366,12 +366,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3410180,
-      "name": "Overlooting",
-      "playtime_2weeks": 14,
-      "playtime_forever": 774,
-      "img_icon_url": "f7193da1da8ce064c50f5e047111d7a7a3c11251",
-      "playtime_windows_forever": 774,
+      "appid": 3321460,
+      "name": "Crimson Desert Enhanced",
+      "playtime_2weeks": 18,
+      "playtime_forever": 11072,
+      "img_icon_url": "f260267377759a5fea6b651817c9a413c6b562b0",
+      "playtime_windows_forever": 11072,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

@@ -3,9 +3,9 @@
   "appid": 2348610,
   "game": "Slime 3K: Rise Against Despot",
   "total": 181,
-  "unlocked": 167,
-  "percent": 92.3,
-  "updated_at_utc": "2026-12-27T04:33:23.922791+00:00",
+  "unlocked": 181,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-27T12:45:37.527524+00:00",
   "achievements": [
     {
       "apiname": "kill_novice",
@@ -37,8 +37,8 @@
     },
     {
       "apiname": "kill_blade_mailer",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798355257,
       "name": "Hunter",
       "description": "Kill 10 Thornies"
     },
@@ -51,8 +51,8 @@
     },
     {
       "apiname": "kill_chainsaw_man",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798351865,
       "name": "Anti-Maniac",
       "description": "Kill 666 Maniacs"
     },
@@ -79,8 +79,8 @@
     },
     {
       "apiname": "kill_guts",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798360688,
       "name": "Berserk",
       "description": "Kill 499 Black Swordsmen"
     },
@@ -107,8 +107,8 @@
     },
     {
       "apiname": "kill_orb",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798357553,
       "name": "Brain Brawl",
       "description": "Kill 3000 Brains"
     },
@@ -142,8 +142,8 @@
     },
     {
       "apiname": "kill_tomato",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798353741,
       "name": "Salad",
       "description": "Kill 20000 Tomatoes"
     },
@@ -247,8 +247,8 @@
     },
     {
       "apiname": "all_achievements",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798363594,
       "name": "A Complete Set",
       "description": "Unlock every achievement!"
     },
@@ -548,29 +548,29 @@
     },
     {
       "apiname": "tag_combination_secret_electric",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798346748,
       "name": "Damage Reflect",
       "description": ""
     },
     {
       "apiname": "tag_combination_secret_random",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798347784,
       "name": "Evasion",
       "description": ""
     },
     {
       "apiname": "tag_combination_secret_fire",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798348939,
       "name": "Flammable Concoction",
       "description": ""
     },
     {
       "apiname": "tag_combination_secret_shotgun",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798349914,
       "name": "Armor",
       "description": ""
     },
@@ -583,8 +583,8 @@
     },
     {
       "apiname": "tag_combination_secret_pierce",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798351009,
       "name": "Pricking",
       "description": ""
     },
@@ -1129,8 +1129,8 @@
     },
     {
       "apiname": "no-shops",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798363594,
       "name": "No Hands",
       "description": "Beat any level without collecting pickups"
     },
@@ -1143,8 +1143,8 @@
     },
     {
       "apiname": "summons-run",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798363594,
       "name": "Slime Summoner",
       "description": "Beat a level using only abilities tagged \"Summon\""
     },
@@ -1157,8 +1157,8 @@
     },
     {
       "apiname": "full-meta",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798362924,
       "name": "True Mutation",
       "description": "Fully level all permanent upgrades"
     },

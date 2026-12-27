@@ -2,15 +2,15 @@
   "steamid": "76561198098784097",
   "appid": 1435790,
   "game": "Escape Simulator",
-  "total": 25,
-  "unlocked": 3,
-  "percent": 12.0,
-  "updated_at_utc": "2026-09-15T06:51:50.922595+00:00",
+  "total": 43,
+  "unlocked": 5,
+  "percent": 11.6,
+  "updated_at_utc": "2026-12-27T12:45:04.844200+00:00",
   "achievements": [
     {
       "apiname": "ACHIEVEMENT_GREAT_TOWER",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798374550,
       "name": "Great Tower",
       "description": ""
     },
@@ -30,8 +30,8 @@
     },
     {
       "apiname": "ACHIEVEMENT_DESTROYER",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798370615,
       "name": "Destroyer",
       "description": ""
     },
@@ -181,6 +181,132 @@
       "unlocktime": 0,
       "name": "Uber Skull",
       "description": "Throw skull in the fire"
+    },
+    {
+      "apiname": "ACHIEVEMENT_FINISH_MUSEUM1",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Yabba Dabba Done!",
+      "description": "Escape from the Prehistory Wing"
+    },
+    {
+      "apiname": "ACHIEVEMENT_FINISH_MUSEUM2",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Making History",
+      "description": "Escape from the Civilizations Wing"
+    },
+    {
+      "apiname": "ACHIEVEMENT_FINISH_MUSEUM3",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Evolved to Escape",
+      "description": "Escape from the Biology Wing"
+    },
+    {
+      "apiname": "ACHIEVEMENT_FINISH_MUSEUM4",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Final Frontier",
+      "description": "Escape from the Space Wing"
+    },
+    {
+      "apiname": "ACHIEVEMENT_ALL_TOKENS_MUSEUM",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Museum Collector",
+      "description": "Find all tokens in Museum rooms"
+    },
+    {
+      "apiname": "ACHIEVEMENT_ALL_LEVELS_MUSEUM",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Museum Escapist",
+      "description": "Complete all four Museum rooms within the time limit."
+    },
+    {
+      "apiname": "ACHIEVEMENT_MUSEUM_MAP",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Where Am I?",
+      "description": "Look at the museum map"
+    },
+    {
+      "apiname": "ACHIEVEMENT_MUSEUM_ROCK",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Rest in Pieces",
+      "description": "End your friendship with Friendly Rock."
+    },
+    {
+      "apiname": "ACHIEVEMENT_MUSEUM_CRYSTALS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Shattering Expectations",
+      "description": "Destroy 50 crystals."
+    },
+    {
+      "apiname": "ACHIEVEMENT_MUSEUM_RING",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Cast It into the Fire",
+      "description": ""
+    },
+    {
+      "apiname": "ACHIEVEMENT_MUSEUM_TOMB",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Tomb Robber",
+      "description": "Rob the Pharaoh’s tomb."
+    },
+    {
+      "apiname": "ACHIEVEMENT_MUSEUM_CAMERAS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Privacy Please",
+      "description": "Destroy every security camera"
+    },
+    {
+      "apiname": "ACHIEVEMENT_MUSEUM_HONEY",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Oh, Honey!",
+      "description": "Collect all honey jars"
+    },
+    {
+      "apiname": "ACHIEVEMENT_MUSEUM_MUSHROOM",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "1-UP",
+      "description": "Eat a strange mushroom."
+    },
+    {
+      "apiname": "ACHIEVEMENT_MUSEUM_ALIENS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Take Me to Your Leader",
+      "description": "Collect all alien plushies"
+    },
+    {
+      "apiname": "ACHIEVEMENT_MUSEUM_ALIEN_ATTACK",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Alien Invasion",
+      "description": "Land all the UFOs on Earth."
+    },
+    {
+      "apiname": "ACHIEVEMENT_MUSEUM_BALOONS",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Unauthorized Space Program",
+      "description": "Release all the balloons."
+    },
+    {
+      "apiname": "ACHIEVEMENT_MUSEUM_RECORD_MOON",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Lights, Camera, Moon!",
+      "description": "Record the Lunar Module"
     }
   ]
 }
