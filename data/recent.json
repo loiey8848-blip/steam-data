@@ -1,25 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-28T04:58:46.704302+00:00",
+  "updated_at_utc": "2026-12-28T15:43:24.371725+00:00",
   "games": [
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_2weeks": 2317,
-      "playtime_forever": 2317,
+      "playtime_2weeks": 2592,
+      "playtime_forever": 2592,
       "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 2317,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 883710,
-      "name": "Resident Evil 2",
-      "playtime_2weeks": 2311,
-      "playtime_forever": 2384,
-      "img_icon_url": "86ef2fdebeced746313994ccf2d7afb1f2887bf0",
-      "playtime_windows_forever": 2384,
+      "playtime_windows_forever": 2592,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -36,9 +25,20 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 883710,
+      "name": "Resident Evil 2",
+      "playtime_2weeks": 1749,
+      "playtime_forever": 2384,
+      "img_icon_url": "86ef2fdebeced746313994ccf2d7afb1f2887bf0",
+      "playtime_windows_forever": 2384,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 952060,
       "name": "Resident Evil 3",
-      "playtime_2weeks": 1409,
+      "playtime_2weeks": 1408,
       "playtime_forever": 1666,
       "img_icon_url": "136b7a39787b0d8df93cf3b757c36ae1eb392784",
       "playtime_windows_forever": 1666,
@@ -135,34 +135,34 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 3839250,
+      "name": "Soulforge Lost Path",
+      "playtime_2weeks": 546,
+      "playtime_forever": 584,
+      "img_icon_url": "a587657b55806de8d8a1fb4adc9138cae8647aa1",
+      "playtime_windows_forever": 584,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2379780,
+      "name": "Balatro",
+      "playtime_2weeks": 510,
+      "playtime_forever": 510,
+      "img_icon_url": "b6018068070ab0e23561694c11f7950dd6f4c752",
+      "playtime_windows_forever": 510,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1623940,
       "name": "Bramble: The Mountain King",
       "playtime_2weeks": 508,
       "playtime_forever": 508,
       "img_icon_url": "334e35ae8c0cbd295d82e72cf9a7d31b14291a9f",
       "playtime_windows_forever": 508,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 4634570,
-      "name": "Widget Idle",
-      "playtime_2weeks": 479,
-      "playtime_forever": 7202,
-      "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
-      "playtime_windows_forever": 7202,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3678970,
-      "name": "TBH: Task Bar Hero",
-      "playtime_2weeks": 479,
-      "playtime_forever": 7538,
-      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
-      "playtime_windows_forever": 7538,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -196,17 +196,6 @@
       "playtime_forever": 368,
       "img_icon_url": "60f2c8cf0a95d5920089e2829baae257611ff257",
       "playtime_windows_forever": 368,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2379780,
-      "name": "Balatro",
-      "playtime_2weeks": 300,
-      "playtime_forever": 300,
-      "img_icon_url": "b6018068070ab0e23561694c11f7950dd6f4c752",
-      "playtime_windows_forever": 300,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -300,6 +289,28 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 4634570,
+      "name": "Widget Idle",
+      "playtime_2weeks": 60,
+      "playtime_forever": 7202,
+      "img_icon_url": "ada768097225d63dbc83fd565eacc056cdc8b067",
+      "playtime_windows_forever": 7202,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3678970,
+      "name": "TBH: Task Bar Hero",
+      "playtime_2weeks": 60,
+      "playtime_forever": 7538,
+      "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
+      "playtime_windows_forever": 7538,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 3498700,
       "name": "Appulse",
       "playtime_2weeks": 55,
@@ -333,17 +344,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3839250,
-      "name": "Soulforge Lost Path",
-      "playtime_2weeks": 49,
-      "playtime_forever": 87,
-      "img_icon_url": "a587657b55806de8d8a1fb4adc9138cae8647aa1",
-      "playtime_windows_forever": 87,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1620730,
       "name": "Hell is Us",
       "playtime_2weeks": 35,
@@ -372,28 +372,6 @@
       "playtime_forever": 11072,
       "img_icon_url": "f260267377759a5fea6b651817c9a413c6b562b0",
       "playtime_windows_forever": 11072,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 4115450,
-      "name": "Phantom Blade Zero",
-      "playtime_2weeks": 2,
-      "playtime_forever": 3067,
-      "img_icon_url": "ce420dc458dd3d7af276f48fbaa44a05876760dc",
-      "playtime_windows_forever": 3067,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 431960,
-      "name": "Wallpaper Engine",
-      "playtime_2weeks": 1,
-      "playtime_forever": 1127,
-      "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
-      "playtime_windows_forever": 1127,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

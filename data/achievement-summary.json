@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-28T04:58:46.704302+00:00",
+  "updated_at_utc": "2026-12-28T15:43:24.371725+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -1157,14 +1157,14 @@
     {
       "appid": 2379780,
       "name": "Balatro",
-      "playtime_minutes": 300,
-      "playtime_hours": 5.0,
-      "last_played_unix": 1798254215,
-      "last_played_utc": "2026-12-26T03:03:35+00:00",
+      "playtime_minutes": 510,
+      "playtime_hours": 8.5,
+      "last_played_unix": 1798452180,
+      "last_played_utc": "2026-12-28T10:03:00+00:00",
       "recent": true,
-      "achievements_unlocked": 9,
+      "achievements_unlocked": 18,
       "achievements_total": 31,
-      "achievement_percent": 29.0
+      "achievement_percent": 58.1
     },
     {
       "appid": 1086940,
@@ -12909,7 +12909,7 @@
       "playtime_hours": 51.1,
       "last_played_unix": 1797262513,
       "last_played_utc": "2026-12-14T15:35:13+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 66,
       "achievements_total": 66,
       "achievement_percent": 100.0
@@ -15989,14 +15989,14 @@
     {
       "appid": 3839250,
       "name": "Soulforge Lost Path",
-      "playtime_minutes": 87,
-      "playtime_hours": 1.4,
-      "last_played_unix": 1798431241,
-      "last_played_utc": "2026-12-28T04:14:01+00:00",
+      "playtime_minutes": 584,
+      "playtime_hours": 9.7,
+      "last_played_unix": 1798470721,
+      "last_played_utc": "2026-12-28T15:12:01+00:00",
       "recent": true,
-      "achievements_unlocked": 9,
+      "achievements_unlocked": 31,
       "achievements_total": 35,
-      "achievement_percent": 25.7
+      "achievement_percent": 88.6
     },
     {
       "appid": 1602080,
@@ -16253,10 +16253,10 @@
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_minutes": 2317,
-      "playtime_hours": 38.6,
-      "last_played_unix": 1798426762,
-      "last_played_utc": "2026-12-28T02:59:22+00:00",
+      "playtime_minutes": 2592,
+      "playtime_hours": 43.2,
+      "last_played_unix": 1798470771,
+      "last_played_utc": "2026-12-28T15:12:51+00:00",
       "recent": true,
       "achievements_unlocked": 11,
       "achievements_total": 49,
@@ -20133,7 +20133,7 @@
       "playtime_hours": 18.8,
       "last_played_unix": 1797262215,
       "last_played_utc": "2026-12-14T15:30:15+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 17,
       "achievements_total": 17,
       "achievement_percent": 100.0

@@ -3,9 +3,9 @@
   "appid": 2379780,
   "game": "Balatro",
   "total": 31,
-  "unlocked": 9,
-  "percent": 29.0,
-  "updated_at_utc": "2026-12-28T04:58:20.143515+00:00",
+  "unlocked": 18,
+  "percent": 58.1,
+  "updated_at_utc": "2026-12-28T15:42:53.423441+00:00",
   "achievements": [
     {
       "apiname": "BAL_01",
@@ -51,22 +51,22 @@
     },
     {
       "apiname": "BAL_07",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798434870,
       "name": "Card Player",
       "description": "Play at least 2500 Cards"
     },
     {
       "apiname": "BAL_08",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798447583,
       "name": "Card Discarder",
       "description": "Discard at least 2500 Cards"
     },
     {
       "apiname": "BAL_09",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798445331,
       "name": "Nest Egg",
       "description": "Have $400 or more during a single run"
     },
@@ -79,8 +79,8 @@
     },
     {
       "apiname": "BAL_11",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798452118,
       "name": "Speedrunner",
       "description": "Win a run in 12 or fewer rounds"
     },
@@ -121,15 +121,15 @@
     },
     {
       "apiname": "BAL_17",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798445675,
       "name": "1,000K",
       "description": "Score 1,000,000 Chips in a single hand"
     },
     {
       "apiname": "BAL_18",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798446984,
       "name": "100,000K",
       "description": "Score 100,000,000 Chips in a single hand"
     },
@@ -142,15 +142,15 @@
     },
     {
       "apiname": "BAL_20",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798436124,
       "name": "Big Hands",
       "description": "Have 80 or more cards in your deck"
     },
     {
       "apiname": "BAL_21",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798437255,
       "name": "You Get What You Get",
       "description": "Win a run without rerolling the shop"
     },
@@ -184,8 +184,8 @@
     },
     {
       "apiname": "BAL_26",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798437135,
       "name": "Cartomancy",
       "description": "Discover every Tarot card"
     },

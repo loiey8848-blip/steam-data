@@ -3,49 +3,49 @@
   "appid": 3839250,
   "game": "Soulforge Lost Path",
   "total": 35,
-  "unlocked": 9,
-  "percent": 25.7,
-  "updated_at_utc": "2026-12-28T04:58:46.076978+00:00",
+  "unlocked": 31,
+  "percent": 88.6,
+  "updated_at_utc": "2026-12-28T15:43:23.531998+00:00",
   "achievements": [
     {
       "apiname": "KillBoss_1000",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798450477,
       "name": "Guardian of the Wilds",
       "description": "Defeat the guardian of the Soul Wilds."
     },
     {
       "apiname": "KillBoss_1001",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798461893,
       "name": "Guardian of the Isle",
       "description": "Defeat the guardian of the Desolate Isle."
     },
     {
       "apiname": "MapClear_0",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798457934,
       "name": "Soul Wilds",
       "description": "Clear every stage of the Soul Wilds."
     },
     {
       "apiname": "MapClear_1",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798470893,
       "name": "Desolate Isle",
       "description": "Clear every stage of the Desolate Isle."
     },
     {
       "apiname": "TalentActive_7",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798445675,
       "name": "Hoarder",
       "description": "Unlock more minecarts."
     },
     {
       "apiname": "TalentActive_213",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798472588,
       "name": "Archmage",
       "description": "Unlock a starting spell."
     },
@@ -58,22 +58,22 @@
     },
     {
       "apiname": "AtrAdvUnlock_10",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798449381,
       "name": "Greenhorn",
       "description": "Reach level 10."
     },
     {
       "apiname": "AtrAdvUnlock_30",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798455458,
       "name": "Finding Your Feet",
       "description": "Reach level 30."
     },
     {
       "apiname": "AtrAdvUnlock_50",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798463348,
       "name": "Rising Star",
       "description": "Reach level 50."
     },
@@ -86,8 +86,8 @@
     },
     {
       "apiname": "ForgeWeapon_10",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798443050,
       "name": "Novice Blacksmith",
       "description": "Forge 10 weapons."
     },
@@ -128,29 +128,29 @@
     },
     {
       "apiname": "ForgeQuality_3",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798441400,
       "name": "Blacksmith III",
       "description": "Forge a blue-quality weapon."
     },
     {
       "apiname": "ForgeQuality_4",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798444085,
       "name": "Blacksmith IV",
       "description": "Forge a purple-quality weapon."
     },
     {
       "apiname": "ForgeQuality_5",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798447131,
       "name": "Blacksmith V",
       "description": "Forge a gold-quality weapon."
     },
     {
       "apiname": "Revive_1",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798466498,
       "name": "Undying",
       "description": "Revive after dying during a run."
     },
@@ -170,15 +170,15 @@
     },
     {
       "apiname": "NoSpellClear_1",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798452728,
       "name": "Warrior",
       "description": "Clear a run without casting a single spell."
     },
     {
       "apiname": "SpeedBoss_1",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798458670,
       "name": "Speedrunner",
       "description": "Defeat the boss before the first minecart arrives."
     },
@@ -191,15 +191,15 @@
     },
     {
       "apiname": "OpenGrave_50",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798447986,
       "name": "Grave Rush",
       "description": "Open 50 graves in total."
     },
     {
       "apiname": "OpenGrave_100",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798454483,
       "name": "Grave Addiction",
       "description": "Open 100 graves in total."
     },
@@ -212,8 +212,8 @@
     },
     {
       "apiname": "OpenChest_20",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798445180,
       "name": "More Chests, Please",
       "description": "Open 20 chests."
     },
@@ -233,22 +233,22 @@
     },
     {
       "apiname": "UseMineCart_20",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798442375,
       "name": "Cart Train",
       "description": "Use the minecart 20 times."
     },
     {
       "apiname": "UseMineCart_50",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798451692,
       "name": "Cart Overload",
       "description": "Use the minecart 50 times."
     },
     {
       "apiname": "ForgeQuality_6",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798465643,
       "name": "Ultimate Weapon",
       "description": "Forge 1 red-quality weapon."
     }
