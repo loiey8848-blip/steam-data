@@ -3,9 +3,9 @@
   "appid": 1620730,
   "game": "Hell is Us",
   "total": 40,
-  "unlocked": 2,
-  "percent": 5.0,
-  "updated_at_utc": "2026-09-15T06:52:15.584450+00:00",
+  "unlocked": 3,
+  "percent": 7.5,
+  "updated_at_utc": "2026-12-28T04:58:04.567916+00:00",
   "achievements": [
     {
       "apiname": "Act01_Complete",
@@ -30,8 +30,8 @@
     },
     {
       "apiname": "GoodDeeds_Step01",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798423526,
       "name": "Good Samaritan",
       "description": "Accomplish a Good Deed"
     },

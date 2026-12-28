@@ -3,9 +3,9 @@
   "appid": 3699590,
   "game": "Well Dweller",
   "total": 41,
-  "unlocked": 34,
-  "percent": 82.9,
-  "updated_at_utc": "2026-12-27T23:33:40.590274+00:00",
+  "unlocked": 41,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-28T04:58:45.996240+00:00",
   "achievements": [
     {
       "apiname": "01_groundskeeper",
@@ -114,22 +114,22 @@
     },
     {
       "apiname": "16_webdrench",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798415064,
       "name": "Late Night Guest",
       "description": "Escape Webdrench Inn"
     },
     {
       "apiname": "17_silverdoll",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798417808,
       "name": "Sharp and Shiny",
       "description": "Defeat the Silver Doll"
     },
     {
       "apiname": "18_queen",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798419322,
       "name": "The End",
       "description": "Battle the Queen"
     },
@@ -205,8 +205,8 @@
     },
     {
       "apiname": "29_witchsbargain",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798417193,
       "name": "The First-Born Daughter",
       "description": "Collect all pages for \"The Witch's Bargain\""
     },
@@ -233,15 +233,15 @@
     },
     {
       "apiname": "33_soar",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798419877,
       "name": "Flying High",
       "description": "Learn to soar"
     },
     {
       "apiname": "34_finalflock",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798421332,
       "name": "Together at Last",
       "description": "Reunite the flock"
     },
@@ -261,8 +261,8 @@
     },
     {
       "apiname": "37_32upgrades",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798416638,
       "name": "Fully Stocked",
       "description": "Upgrade all of your trinkets to the maximum amount"
     },
