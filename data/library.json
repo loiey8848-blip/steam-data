@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-29T00:30:46.054631+00:00",
+  "updated_at_utc": "2026-12-29T09:11:22.287704+00:00",
   "owned_games": 1784,
   "new_games": [],
   "games": [
@@ -871,10 +871,10 @@
     {
       "appid": 2379780,
       "name": "Balatro",
-      "playtime_minutes": 510,
-      "playtime_hours": 8.5,
-      "last_played_unix": 1798452180,
-      "last_played_utc": "2026-12-28T10:03:00+00:00",
+      "playtime_minutes": 720,
+      "playtime_hours": 12.0,
+      "last_played_unix": 1798535255,
+      "last_played_utc": "2026-12-29T09:07:35+00:00",
       "recent": true
     },
     {
@@ -5141,7 +5141,7 @@
       "playtime_hours": 0.9,
       "last_played_unix": 1797313701,
       "last_played_utc": "2026-12-15T05:48:21+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 735290,
@@ -5902,10 +5902,10 @@
     {
       "appid": 1620730,
       "name": "Hell is Us",
-      "playtime_minutes": 2207,
-      "playtime_hours": 36.8,
-      "last_played_unix": 1798423636,
-      "last_played_utc": "2026-12-28T02:07:16+00:00",
+      "playtime_minutes": 2567,
+      "playtime_hours": 42.8,
+      "last_played_unix": 1798534610,
+      "last_played_utc": "2026-12-29T08:56:50+00:00",
       "recent": true
     },
     {
@@ -12193,10 +12193,10 @@
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_minutes": 3004,
-      "playtime_hours": 50.1,
-      "last_played_unix": 1798502829,
-      "last_played_utc": "2026-12-29T00:07:09+00:00",
+      "playtime_minutes": 3293,
+      "playtime_hours": 54.9,
+      "last_played_unix": 1798520138,
+      "last_played_utc": "2026-12-29T04:55:38+00:00",
       "recent": true
     },
     {
@@ -12827,7 +12827,7 @@
       "playtime_hours": 125.6,
       "last_played_unix": 1797313866,
       "last_played_utc": "2026-12-15T05:51:06+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 3070070,
@@ -15446,7 +15446,7 @@
       "playtime_hours": 120.0,
       "last_played_unix": 1797313879,
       "last_played_utc": "2026-12-15T05:51:19+00:00",
-      "recent": true
+      "recent": false
     },
     {
       "appid": 2072430,

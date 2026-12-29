@@ -3,9 +3,9 @@
   "appid": 413150,
   "game": "Stardew Valley",
   "total": 49,
-  "unlocked": 15,
-  "percent": 30.6,
-  "updated_at_utc": "2026-12-29T00:28:17.809307+00:00",
+  "unlocked": 16,
+  "percent": 32.7,
+  "updated_at_utc": "2026-12-29T09:08:54.216074+00:00",
   "achievements": [
     {
       "apiname": "a0",
@@ -135,8 +135,8 @@
     },
     {
       "apiname": "21",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798517075,
       "name": "Artisan",
       "description": "Craft 30 different items."
     },

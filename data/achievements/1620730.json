@@ -3,14 +3,14 @@
   "appid": 1620730,
   "game": "Hell is Us",
   "total": 40,
-  "unlocked": 3,
-  "percent": 7.5,
-  "updated_at_utc": "2026-12-29T00:30:02.675990+00:00",
+  "unlocked": 9,
+  "percent": 22.5,
+  "updated_at_utc": "2026-12-29T09:10:38.939204+00:00",
   "achievements": [
     {
       "apiname": "Act01_Complete",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798531057,
       "name": "So It Begins",
       "description": "Completed Act 1"
     },
@@ -44,8 +44,8 @@
     },
     {
       "apiname": "GoodDeeds_TimeloopClosing",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798523946,
       "name": "End the Suffering",
       "description": "Close a Timeloop"
     },
@@ -93,15 +93,15 @@
     },
     {
       "apiname": "HollowWalkers_KillAll",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798520931,
       "name": "Big Game Hunter",
       "description": "Defeat all 5 Hollow Walker variants"
     },
     {
       "apiname": "Haze_Kill_Tier01",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798519234,
       "name": "Rise and Phol",
       "description": "Defeat 40 Hazes of tier 1"
     },
@@ -198,8 +198,8 @@
     },
     {
       "apiname": "VOFK_Opened_Part02",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798525941,
       "name": "Vault Raider",
       "description": ""
     },
@@ -212,8 +212,8 @@
     },
     {
       "apiname": "LymbicSkills_One_AllSpheres",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798516458,
       "name": "Emotional Damage",
       "description": "Acquire at least one Glyph of each Lymbic Sphere"
     },
