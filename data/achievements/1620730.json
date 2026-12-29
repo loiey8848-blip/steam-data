@@ -3,9 +3,9 @@
   "appid": 1620730,
   "game": "Hell is Us",
   "total": 40,
-  "unlocked": 18,
-  "percent": 45.0,
-  "updated_at_utc": "2026-12-29T17:46:24.299294+00:00",
+  "unlocked": 24,
+  "percent": 60.0,
+  "updated_at_utc": "2026-12-29T23:10:19.651855+00:00",
   "achievements": [
     {
       "apiname": "Act01_Complete",
@@ -16,8 +16,8 @@
     },
     {
       "apiname": "Act02_Complete",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798582858,
       "name": "Emotional Baggage",
       "description": "Complete Act 2"
     },
@@ -114,8 +114,8 @@
     },
     {
       "apiname": "Haze_Kill_Tier03",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798572628,
       "name": "The Harder They Phol",
       "description": "Defeat 40 Hazes of tier 3"
     },
@@ -135,15 +135,15 @@
     },
     {
       "apiname": "DefensiveGearMaxUpgrade_Any",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798569793,
       "name": "Accessorizing",
       "description": "Imbue a Defensive Gear to Grade 4"
     },
     {
       "apiname": "LoadoutMaxGrade",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798575583,
       "name": "To the Teeth",
       "description": ""
     },
@@ -205,8 +205,8 @@
     },
     {
       "apiname": "DroneSkills_All",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798567858,
       "name": "Tech-Savvy",
       "description": "Acquire all Drone Modules"
     },
@@ -261,8 +261,8 @@
     },
     {
       "apiname": "TheCorridor",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798584313,
       "name": "Long and (not so) Winding Road",
       "description": ""
     },
