@@ -3,9 +3,9 @@
   "appid": 1620730,
   "game": "Hell is Us",
   "total": 40,
-  "unlocked": 9,
-  "percent": 22.5,
-  "updated_at_utc": "2026-12-29T09:10:38.939204+00:00",
+  "unlocked": 18,
+  "percent": 45.0,
+  "updated_at_utc": "2026-12-29T17:46:24.299294+00:00",
   "achievements": [
     {
       "apiname": "Act01_Complete",
@@ -65,29 +65,29 @@
     },
     {
       "apiname": "Haze_KillAll_Rage",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798555180,
       "name": "All the Rage",
       "description": "Defeat all 3 Haze of Rage variants"
     },
     {
       "apiname": "Haze_KillAll_Ecstasy",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798549996,
       "name": "Buzz Killer",
       "description": "Defeat all 3 Haze of Ecstasy variants"
     },
     {
       "apiname": "Haze_KillAll_Terror",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798547881,
       "name": "Fear No Evil",
       "description": "Defeat all 3 Haze of Terror variants"
     },
     {
       "apiname": "Haze_KillAll_Grief",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798557955,
       "name": "Good Grief",
       "description": "Defeat all 3 Haze of Grief variants"
     },
@@ -107,8 +107,8 @@
     },
     {
       "apiname": "Haze_Kill_Tier02",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798536292,
       "name": "Phol Guy",
       "description": "Defeat 40 Hazes of tier 2"
     },
@@ -219,15 +219,15 @@
     },
     {
       "apiname": "LymbicSkills_All_AllSpheres",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798564183,
       "name": "Emotional Warfare",
       "description": "Acquire all Glyphs of each Lymbic Sphere"
     },
     {
       "apiname": "Relics_Part01",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798553305,
       "name": "Curator",
       "description": "Acquire 10 Relics"
     },
@@ -254,8 +254,8 @@
     },
     {
       "apiname": "ItemPlacements",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798545346,
       "name": "Keymaster",
       "description": ""
     },
@@ -275,8 +275,8 @@
     },
     {
       "apiname": "VacationsAtTheLake",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798559110,
       "name": "Ever After",
       "description": ""
     },
