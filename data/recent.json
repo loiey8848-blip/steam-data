@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-28T15:43:24.371725+00:00",
+  "updated_at_utc": "2026-12-29T00:30:46.054631+00:00",
   "games": [
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_2weeks": 2592,
-      "playtime_forever": 2592,
+      "playtime_2weeks": 3004,
+      "playtime_forever": 3004,
       "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 2592,
+      "playtime_windows_forever": 3004,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -25,23 +25,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 883710,
-      "name": "Resident Evil 2",
-      "playtime_2weeks": 1749,
-      "playtime_forever": 2384,
-      "img_icon_url": "86ef2fdebeced746313994ccf2d7afb1f2887bf0",
-      "playtime_windows_forever": 2384,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 952060,
       "name": "Resident Evil 3",
       "playtime_2weeks": 1408,
       "playtime_forever": 1666,
       "img_icon_url": "136b7a39787b0d8df93cf3b757c36ae1eb392784",
       "playtime_windows_forever": 1666,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 883710,
+      "name": "Resident Evil 2",
+      "playtime_2weeks": 1256,
+      "playtime_forever": 2384,
+      "img_icon_url": "86ef2fdebeced746313994ccf2d7afb1f2887bf0",
+      "playtime_windows_forever": 2384,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -75,6 +75,17 @@
       "playtime_forever": 937,
       "img_icon_url": "5cee7e9537e891aeb4edb7c02fbed867019ab826",
       "playtime_windows_forever": 937,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3839250,
+      "name": "Soulforge Lost Path",
+      "playtime_2weeks": 793,
+      "playtime_forever": 831,
+      "img_icon_url": "a587657b55806de8d8a1fb4adc9138cae8647aa1",
+      "playtime_windows_forever": 831,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -130,17 +141,6 @@
       "playtime_forever": 760,
       "img_icon_url": "5dcc4cf4c0d52873060062f1caa8eb334877c732",
       "playtime_windows_forever": 760,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3839250,
-      "name": "Soulforge Lost Path",
-      "playtime_2weeks": 546,
-      "playtime_forever": 584,
-      "img_icon_url": "a587657b55806de8d8a1fb4adc9138cae8647aa1",
-      "playtime_windows_forever": 584,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

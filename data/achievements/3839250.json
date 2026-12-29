@@ -3,9 +3,9 @@
   "appid": 3839250,
   "game": "Soulforge Lost Path",
   "total": 35,
-  "unlocked": 31,
-  "percent": 88.6,
-  "updated_at_utc": "2026-12-28T15:43:23.531998+00:00",
+  "unlocked": 35,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-29T00:30:45.389113+00:00",
   "achievements": [
     {
       "apiname": "KillBoss_1000",
@@ -79,8 +79,8 @@
     },
     {
       "apiname": "AtrAdvUnlock_100",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798478018,
       "name": "Master of the Craft",
       "description": "Reach level 100."
     },
@@ -93,8 +93,8 @@
     },
     {
       "apiname": "ForgeWeapon_100",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798485548,
       "name": "Veteran Blacksmith",
       "description": "Forge 100 weapons."
     },
@@ -107,8 +107,8 @@
     },
     {
       "apiname": "GainSpell_6",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798479953,
       "name": "Grand Spellcaster",
       "description": "Gain 6 spells in a single run."
     },
@@ -219,8 +219,8 @@
     },
     {
       "apiname": "OpenChest_50",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798473683,
       "name": "All Chests Are Mine",
       "description": "Open 50 chests."
     },

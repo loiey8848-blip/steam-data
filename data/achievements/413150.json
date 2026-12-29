@@ -3,9 +3,9 @@
   "appid": 413150,
   "game": "Stardew Valley",
   "total": 49,
-  "unlocked": 11,
-  "percent": 22.4,
-  "updated_at_utc": "2026-12-28T15:40:51.296645+00:00",
+  "unlocked": 15,
+  "percent": 30.6,
+  "updated_at_utc": "2026-12-29T00:28:17.809307+00:00",
   "achievements": [
     {
       "apiname": "a0",
@@ -51,8 +51,8 @@
     },
     {
       "apiname": "6",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798499711,
       "name": "A New Friend",
       "description": "Reach a 5-heart friend level with someone."
     },
@@ -72,8 +72,8 @@
     },
     {
       "apiname": "11",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798499712,
       "name": "Cliques",
       "description": "Reach a 5-heart friend level with 4 people."
     },
@@ -177,8 +177,8 @@
     },
     {
       "apiname": "28",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798494456,
       "name": "Treasure Trove",
       "description": "Donate 40 different items to the museum."
     },
@@ -310,8 +310,8 @@
     },
     {
       "apiname": "38",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798500137,
       "name": "An Unforgettable Soup",
       "description": "Delight the Governor."
     },
