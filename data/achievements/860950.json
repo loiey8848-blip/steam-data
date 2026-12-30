@@ -1,0 +1,277 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 860950,
+  "game": "Mark of the Ninja: Remastered",
+  "total": 38,
+  "unlocked": 10,
+  "percent": 26.3,
+  "updated_at_utc": "2026-12-30T13:44:52.357114+00:00",
+  "achievements": [
+    {
+      "apiname": "hisomus_heir",
+      "achieved": 1,
+      "unlocktime": 1798627744,
+      "name": "Hisomu's Heir",
+      "description": "Kill one guard."
+    },
+    {
+      "apiname": "awakened",
+      "achieved": 1,
+      "unlocktime": 1798629319,
+      "name": "Awakened",
+      "description": "Save Azai from the mercenaries."
+    },
+    {
+      "apiname": "the_mercenary",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Mercenary",
+      "description": "Assassinate Kelly, the mercenary captain."
+    },
+    {
+      "apiname": "kill_karajan",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Karajan's Fate",
+      "description": "Assassinate Karajan."
+    },
+    {
+      "apiname": "escape",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Escape",
+      "description": "Escape from the Stronghold."
+    },
+    {
+      "apiname": "fated",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fated",
+      "description": "Determine your fate."
+    },
+    {
+      "apiname": "true_ninja",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "True Ninja",
+      "description": "Complete the game in New Game Plus."
+    },
+    {
+      "apiname": "descendent",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Descendent of Iga",
+      "description": "Earn three stars in every level."
+    },
+    {
+      "apiname": "perfection",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Perfection",
+      "description": "Earn all three seals in every level."
+    },
+    {
+      "apiname": "haiku",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Haiku",
+      "description": "Find all three scrolls in every level."
+    },
+    {
+      "apiname": "marked",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Marked",
+      "description": "Earn all of the upgrades."
+    },
+    {
+      "apiname": "mercy",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Mercy",
+      "description": "Complete a level without killing any guards."
+    },
+    {
+      "apiname": "masterful",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Masterful",
+      "description": "Complete a level without getting detected."
+    },
+    {
+      "apiname": "ghost",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Ghost",
+      "description": "Complete a level without killing any guards and without being detected."
+    },
+    {
+      "apiname": "ofthemind",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Of the Mind",
+      "description": "Complete all of the challenge rooms."
+    },
+    {
+      "apiname": "oni",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Oni",
+      "description": "Terrorize 10 guards."
+    },
+    {
+      "apiname": "manipulator",
+      "achieved": 1,
+      "unlocktime": 1798634061,
+      "name": "Manipulator",
+      "description": "Distract 25 guards using your equipment."
+    },
+    {
+      "apiname": "trickster",
+      "achieved": 1,
+      "unlocktime": 1798631690,
+      "name": "Trickster",
+      "description": "Distract 25 guards using environmental objects."
+    },
+    {
+      "apiname": "stealth_assassin",
+      "achieved": 1,
+      "unlocktime": 1798630655,
+      "name": "Stealth Assassin",
+      "description": "Perform 25 successful stealth kills."
+    },
+    {
+      "apiname": "crimson_haiku",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Crimson Haiku",
+      "description": "Perform five different types of stealth kills in one level."
+    },
+    {
+      "apiname": "inner_heaven",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Inner Heaven",
+      "description": "Kill a guard from inside the box."
+    },
+    {
+      "apiname": "dark_project",
+      "achieved": 1,
+      "unlocktime": 1798632605,
+      "name": "The Dark Project",
+      "description": "Get the Undetected bonus 10 times in one level."
+    },
+    {
+      "apiname": "unseen",
+      "achieved": 1,
+      "unlocktime": 1798634857,
+      "name": "Things Better Left Unseen",
+      "description": "Throw the body of one guard to terrorize another."
+    },
+    {
+      "apiname": "espionage",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Tactical Espionage Action",
+      "description": "Within a single Focus, aim and throw three different types of items."
+    },
+    {
+      "apiname": "live_forever",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "No One Lives Forever",
+      "description": "Stealth kill an elite guard after stunning him."
+    },
+    {
+      "apiname": "deadly_shadows",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Deadly Shadows",
+      "description": "Stealth kill a guard from inside a dumpster."
+    },
+    {
+      "apiname": "worst_allies",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Worst Allies",
+      "description": "Kill a guard by getting other guards to shoot him."
+    },
+    {
+      "apiname": "unstable_footing",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Unstable Footing",
+      "description": "Terrify a guard and cause him to stumble to his death."
+    },
+    {
+      "apiname": "gallows",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Gallows",
+      "description": "Terrify a guard with a hanging stealth kill five times."
+    },
+    {
+      "apiname": "snare",
+      "achieved": 1,
+      "unlocktime": 1798636687,
+      "name": "Snare",
+      "description": "Use a dead body to lure another guard and then stealth kill him."
+    },
+    {
+      "apiname": "days_long_past",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Days Long Past",
+      "description": "Complete Dosan's Tale."
+    },
+    {
+      "apiname": "humble_moth",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Humble Moth",
+      "description": "Stun an elite guard with moths then dispatch him."
+    },
+    {
+      "apiname": "behind_the_curtain",
+      "achieved": 1,
+      "unlocktime": 1798627428,
+      "name": "Behind the Curtain",
+      "description": "View any of the developer commentaries."
+    },
+    {
+      "apiname": "back_to_bed",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Back to Bed With You",
+      "description": "Knock out an enemy again that was revived from being knocked out."
+    },
+    {
+      "apiname": "what_could_have_been",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "What Could Have Been",
+      "description": "Complete one of the original Mark of the Ninja levels using the Path of Wisdom."
+    },
+    {
+      "apiname": "cordyceps",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Cordyceps",
+      "description": "Dispatch two enemies at once using a body infected with Toxic Fungus."
+    },
+    {
+      "apiname": "history_lesson",
+      "achieved": 1,
+      "unlocktime": 1798636132,
+      "name": "Well, *I* Think It's Interesting",
+      "description": "Read one of the history lesson developer commentaries."
+    },
+    {
+      "apiname": "spotlight_moths",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Couldn't Do That before",
+      "description": "Disable a spotlight using the Dusk Moths."
+    }
+  ]
+}

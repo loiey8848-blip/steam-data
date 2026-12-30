@@ -3,9 +3,9 @@
   "appid": 1620730,
   "game": "Hell is Us",
   "total": 40,
-  "unlocked": 35,
-  "percent": 87.5,
-  "updated_at_utc": "2026-12-30T05:07:26.392691+00:00",
+  "unlocked": 40,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-30T13:45:38.878239+00:00",
   "achievements": [
     {
       "apiname": "Act01_Complete",
@@ -23,8 +23,8 @@
     },
     {
       "apiname": "Act03_Complete",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798611220,
       "name": "Redemption",
       "description": "Complete Act 3"
     },
@@ -58,8 +58,8 @@
     },
     {
       "apiname": "Mystery_Step02",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798609390,
       "name": "Super-Sleuth",
       "description": "Resolve all Mysteries"
     },
@@ -121,8 +121,8 @@
     },
     {
       "apiname": "KillAllEnemies",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798617550,
       "name": "Legend of the Phol",
       "description": "Close all Timeloops and defeat all remaining entities"
     },
@@ -233,8 +233,8 @@
     },
     {
       "apiname": "Relics_Part02",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798612795,
       "name": "Antiquarian",
       "description": "Acquire all Relics"
     },
@@ -282,8 +282,8 @@
     },
     {
       "apiname": "BaseballCaps",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798610125,
       "name": "Passion for Fashion",
       "description": ""
     }

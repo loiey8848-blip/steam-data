@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-30T05:08:09.793341+00:00",
+  "updated_at_utc": "2026-12-30T13:46:21.551971+00:00",
   "games": [
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_2weeks": 4188,
-      "playtime_forever": 4188,
+      "playtime_2weeks": 4698,
+      "playtime_forever": 4698,
       "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 4188,
+      "playtime_windows_forever": 4698,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -16,10 +16,10 @@
     {
       "appid": 1620730,
       "name": "Hell is Us",
-      "playtime_2weeks": 1500,
-      "playtime_forever": 3672,
+      "playtime_2weeks": 1672,
+      "playtime_forever": 3844,
       "img_icon_url": "adfc47ee4fe9da2b969bc34c1c17afa4b162775c",
-      "playtime_windows_forever": 3672,
+      "playtime_windows_forever": 3844,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -53,17 +53,6 @@
       "playtime_forever": 1148,
       "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
       "playtime_windows_forever": 1148,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2050650,
-      "name": "Resident Evil 4",
-      "playtime_2weeks": 974,
-      "playtime_forever": 2538,
-      "img_icon_url": "817358b8013c55831ea10d031ef9c0b151110826",
-      "playtime_windows_forever": 2538,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -146,6 +135,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 2050650,
+      "name": "Resident Evil 4",
+      "playtime_2weeks": 625,
+      "playtime_forever": 2538,
+      "img_icon_url": "817358b8013c55831ea10d031ef9c0b151110826",
+      "playtime_windows_forever": 2538,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1623940,
       "name": "Bramble: The Mountain King",
       "playtime_2weeks": 508,
@@ -223,6 +223,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 860950,
+      "name": "Mark of the Ninja: Remastered",
+      "playtime_2weeks": 180,
+      "playtime_forever": 180,
+      "img_icon_url": "15cafd79313f15077051ef753a66e50fd2c41596",
+      "playtime_windows_forever": 180,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1720090,
       "name": "Aspire: Ina's Tale",
       "playtime_2weeks": 161,
@@ -256,28 +267,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 952060,
-      "name": "Resident Evil 3",
-      "playtime_2weeks": 119,
-      "playtime_forever": 1666,
-      "img_icon_url": "136b7a39787b0d8df93cf3b757c36ae1eb392784",
-      "playtime_windows_forever": 1666,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 883710,
-      "name": "Resident Evil 2",
-      "playtime_2weeks": 119,
-      "playtime_forever": 2384,
-      "img_icon_url": "86ef2fdebeced746313994ccf2d7afb1f2887bf0",
-      "playtime_windows_forever": 2384,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 2622380,
       "name": "ELDEN RING NIGHTREIGN",
       "playtime_2weeks": 100,
@@ -295,17 +284,6 @@
       "playtime_forever": 315,
       "img_icon_url": "29939f0e329a9b6b94679cf3e36a222f0ceb1282",
       "playtime_windows_forever": 315,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3498700,
-      "name": "Appulse",
-      "playtime_2weeks": 55,
-      "playtime_forever": 55,
-      "img_icon_url": "0ec551e6e9d3706a3b56bf707851f76cfc6a2642",
-      "playtime_windows_forever": 55,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

@@ -1,6 +1,6 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-30T05:08:09.793341+00:00",
+  "updated_at_utc": "2026-12-30T13:46:21.551971+00:00",
   "games": [
     {
       "appid": 3768760,
@@ -801,7 +801,7 @@
       "playtime_hours": 0.9,
       "last_played_unix": 1797418133,
       "last_played_utc": "2026-12-16T10:48:53+00:00",
-      "recent": true,
+      "recent": false,
       "achievements_unlocked": 3,
       "achievements_total": 44,
       "achievement_percent": 6.8
@@ -4983,6 +4983,18 @@
       "achievement_percent": null
     },
     {
+      "appid": 1562430,
+      "name": "DREDGE",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false,
+      "achievements_unlocked": null,
+      "achievements_total": null,
+      "achievement_percent": null
+    },
+    {
       "appid": 4019220,
       "name": "Dressmaker",
       "playtime_minutes": 0,
@@ -7865,14 +7877,14 @@
     {
       "appid": 1620730,
       "name": "Hell is Us",
-      "playtime_minutes": 3672,
-      "playtime_hours": 61.2,
-      "last_played_unix": 1798606633,
-      "last_played_utc": "2026-12-30T04:57:13+00:00",
+      "playtime_minutes": 3844,
+      "playtime_hours": 64.1,
+      "last_played_unix": 1798617558,
+      "last_played_utc": "2026-12-30T07:59:18+00:00",
       "recent": true,
-      "achievements_unlocked": 35,
+      "achievements_unlocked": 40,
       "achievements_total": 40,
-      "achievement_percent": 87.5
+      "achievement_percent": 100.0
     },
     {
       "appid": 3372060,
@@ -13779,6 +13791,18 @@
       "achievement_percent": 0.0
     },
     {
+      "appid": 1144200,
+      "name": "Ready or Not",
+      "playtime_minutes": 0,
+      "playtime_hours": 0.0,
+      "last_played_unix": 0,
+      "last_played_utc": null,
+      "recent": false,
+      "achievements_unlocked": null,
+      "achievements_total": null,
+      "achievement_percent": null
+    },
+    {
       "appid": 2129530,
       "name": "REANIMAL",
       "playtime_minutes": 319,
@@ -16253,14 +16277,14 @@
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_minutes": 4188,
-      "playtime_hours": 69.8,
-      "last_played_unix": 1798606362,
-      "last_played_utc": "2026-12-30T04:52:42+00:00",
+      "playtime_minutes": 4698,
+      "playtime_hours": 78.3,
+      "last_played_unix": 1798636969,
+      "last_played_utc": "2026-12-30T13:22:49+00:00",
       "recent": true,
-      "achievements_unlocked": 18,
+      "achievements_unlocked": 21,
       "achievements_total": 49,
-      "achievement_percent": 36.7
+      "achievement_percent": 42.9
     },
     {
       "appid": 1716740,
