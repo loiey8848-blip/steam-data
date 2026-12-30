@@ -3,9 +3,9 @@
   "appid": 1620730,
   "game": "Hell is Us",
   "total": 40,
-  "unlocked": 24,
-  "percent": 60.0,
-  "updated_at_utc": "2026-12-29T23:10:19.651855+00:00",
+  "unlocked": 35,
+  "percent": 87.5,
+  "updated_at_utc": "2026-12-30T05:07:26.392691+00:00",
   "achievements": [
     {
       "apiname": "Act01_Complete",
@@ -37,8 +37,8 @@
     },
     {
       "apiname": "GoodDeeds_Step02",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798607161,
       "name": "Man of the People",
       "description": "Accomplish all Good Deeds"
     },
@@ -128,8 +128,8 @@
     },
     {
       "apiname": "WeaponMaxUpgrade_AllWeapons_Once",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798604626,
       "name": "Good Vibrations",
       "description": "Upgrade one of each Weapon type to Grade 5"
     },
@@ -149,50 +149,50 @@
     },
     {
       "apiname": "Research_CivilWar_AllItems",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798593284,
       "name": "War Correspondent",
       "description": ""
     },
     {
       "apiname": "Research_Hadea_AllItems",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798591258,
       "name": "Historian",
       "description": ""
     },
     {
       "apiname": "Research_Conspiracy_AllItems",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798592382,
       "name": "Conspiracy Theorist",
       "description": ""
     },
     {
       "apiname": "Research_OrderOfTheEye_AllItems",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798592757,
       "name": "Gentleman Scholar",
       "description": ""
     },
     {
       "apiname": "Research_LymbicInvasions_AllItem",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798591947,
       "name": "Demonologist",
       "description": ""
     },
     {
       "apiname": "Research_Vigil_AllItems",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798591632,
       "name": "Sworn to Secrecy",
       "description": ""
     },
     {
       "apiname": "Research_AllCategories_AllItems",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798593284,
       "name": "Well-Read",
       "description": ""
     },
@@ -240,15 +240,15 @@
     },
     {
       "apiname": "Visit_AllMaps",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798586668,
       "name": "Well-Travelled",
       "description": ""
     },
     {
       "apiname": "Conversation_Part02",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798590523,
       "name": "Lend an Ear",
       "description": ""
     },
