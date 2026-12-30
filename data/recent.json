@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-30T13:46:21.551971+00:00",
+  "updated_at_utc": "2026-12-30T20:37:09.296057+00:00",
   "games": [
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_2weeks": 4698,
-      "playtime_forever": 4698,
+      "playtime_2weeks": 4849,
+      "playtime_forever": 4849,
       "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 4698,
+      "playtime_windows_forever": 4849,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -135,17 +135,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 2050650,
-      "name": "Resident Evil 4",
-      "playtime_2weeks": 625,
-      "playtime_forever": 2538,
-      "img_icon_url": "817358b8013c55831ea10d031ef9c0b151110826",
-      "playtime_windows_forever": 2538,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1623940,
       "name": "Bramble: The Mountain King",
       "playtime_2weeks": 508,
@@ -174,6 +163,17 @@
       "playtime_forever": 465,
       "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
       "playtime_windows_forever": 465,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 860950,
+      "name": "Mark of the Ninja: Remastered",
+      "playtime_2weeks": 403,
+      "playtime_forever": 403,
+      "img_icon_url": "15cafd79313f15077051ef753a66e50fd2c41596",
+      "playtime_windows_forever": 403,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -223,12 +223,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 860950,
-      "name": "Mark of the Ninja: Remastered",
-      "playtime_2weeks": 180,
-      "playtime_forever": 180,
-      "img_icon_url": "15cafd79313f15077051ef753a66e50fd2c41596",
-      "playtime_windows_forever": 180,
+      "appid": 2050650,
+      "name": "Resident Evil 4",
+      "playtime_2weeks": 214,
+      "playtime_forever": 2538,
+      "img_icon_url": "817358b8013c55831ea10d031ef9c0b151110826",
+      "playtime_windows_forever": 2538,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

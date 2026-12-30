@@ -3,9 +3,9 @@
   "appid": 860950,
   "game": "Mark of the Ninja: Remastered",
   "total": 38,
-  "unlocked": 10,
-  "percent": 26.3,
-  "updated_at_utc": "2026-12-30T13:44:52.357114+00:00",
+  "unlocked": 20,
+  "percent": 52.6,
+  "updated_at_utc": "2026-12-30T20:35:37.385574+00:00",
   "achievements": [
     {
       "apiname": "hisomus_heir",
@@ -23,8 +23,8 @@
     },
     {
       "apiname": "the_mercenary",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798638383,
       "name": "The Mercenary",
       "description": "Assassinate Kelly, the mercenary captain."
     },
@@ -114,8 +114,8 @@
     },
     {
       "apiname": "oni",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798644101,
       "name": "Oni",
       "description": "Terrorize 10 guards."
     },
@@ -142,15 +142,15 @@
     },
     {
       "apiname": "crimson_haiku",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798645736,
       "name": "Crimson Haiku",
       "description": "Perform five different types of stealth kills in one level."
     },
     {
       "apiname": "inner_heaven",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798646711,
       "name": "Inner Heaven",
       "description": "Kill a guard from inside the box."
     },
@@ -170,43 +170,43 @@
     },
     {
       "apiname": "espionage",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798640814,
       "name": "Tactical Espionage Action",
       "description": "Within a single Focus, aim and throw three different types of items."
     },
     {
       "apiname": "live_forever",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798649021,
       "name": "No One Lives Forever",
       "description": "Stealth kill an elite guard after stunning him."
     },
     {
       "apiname": "deadly_shadows",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798639959,
       "name": "Deadly Shadows",
       "description": "Stealth kill a guard from inside a dumpster."
     },
     {
       "apiname": "worst_allies",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798642090,
       "name": "The Worst Allies",
       "description": "Kill a guard by getting other guards to shoot him."
     },
     {
       "apiname": "unstable_footing",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798648166,
       "name": "Unstable Footing",
       "description": "Terrify a guard and cause him to stumble to his death."
     },
     {
       "apiname": "gallows",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798643245,
       "name": "Gallows",
       "description": "Terrify a guard with a hanging stealth kill five times."
     },
