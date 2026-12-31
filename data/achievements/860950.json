@@ -3,9 +3,9 @@
   "appid": 860950,
   "game": "Mark of the Ninja: Remastered",
   "total": 38,
-  "unlocked": 20,
-  "percent": 52.6,
-  "updated_at_utc": "2026-12-30T20:35:37.385574+00:00",
+  "unlocked": 35,
+  "percent": 92.1,
+  "updated_at_utc": "2026-12-31T02:12:44.158493+00:00",
   "achievements": [
     {
       "apiname": "hisomus_heir",
@@ -30,22 +30,22 @@
     },
     {
       "apiname": "kill_karajan",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798663156,
       "name": "Karajan's Fate",
       "description": "Assassinate Karajan."
     },
     {
       "apiname": "escape",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798666492,
       "name": "Escape",
       "description": "Escape from the Stronghold."
     },
     {
       "apiname": "fated",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798672357,
       "name": "Fated",
       "description": "Determine your fate."
     },
@@ -65,15 +65,15 @@
     },
     {
       "apiname": "perfection",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798682885,
       "name": "Perfection",
       "description": "Earn all three seals in every level."
     },
     {
       "apiname": "haiku",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798671682,
       "name": "Haiku",
       "description": "Find all three scrolls in every level."
     },
@@ -86,29 +86,29 @@
     },
     {
       "apiname": "mercy",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798678903,
       "name": "Mercy",
       "description": "Complete a level without killing any guards."
     },
     {
       "apiname": "masterful",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798678903,
       "name": "Masterful",
       "description": "Complete a level without getting detected."
     },
     {
       "apiname": "ghost",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798678903,
       "name": "Ghost",
       "description": "Complete a level without killing any guards and without being detected."
     },
     {
       "apiname": "ofthemind",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798670827,
       "name": "Of the Mind",
       "description": "Complete all of the challenge rooms."
     },
@@ -219,15 +219,15 @@
     },
     {
       "apiname": "days_long_past",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798675507,
       "name": "Days Long Past",
       "description": "Complete Dosan's Tale."
     },
     {
       "apiname": "humble_moth",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798676437,
       "name": "The Humble Moth",
       "description": "Stun an elite guard with moths then dispatch him."
     },
@@ -240,22 +240,22 @@
     },
     {
       "apiname": "back_to_bed",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798672972,
       "name": "Back to Bed With You",
       "description": "Knock out an enemy again that was revived from being knocked out."
     },
     {
       "apiname": "what_could_have_been",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798678903,
       "name": "What Could Have Been",
       "description": "Complete one of the original Mark of the Ninja levels using the Path of Wisdom."
     },
     {
       "apiname": "cordyceps",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798675942,
       "name": "Cordyceps",
       "description": "Dispatch two enemies at once using a body infected with Toxic Fungus."
     },
@@ -268,8 +268,8 @@
     },
     {
       "apiname": "spotlight_moths",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798677412,
       "name": "Couldn't Do That before",
       "description": "Disable a spotlight using the Dusk Moths."
     }
