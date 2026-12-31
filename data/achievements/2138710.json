@@ -3,9 +3,9 @@
   "appid": 2138710,
   "game": "Sifu",
   "total": 61,
-  "unlocked": 43,
-  "percent": 70.5,
-  "updated_at_utc": "2026-12-31T11:59:35.682852+00:00",
+  "unlocked": 51,
+  "percent": 83.6,
+  "updated_at_utc": "2026-12-31T19:42:10.559473+00:00",
   "achievements": [
     {
       "apiname": "SifuPlatinum",
@@ -310,22 +310,22 @@
     },
     {
       "apiname": "Arena_UnlockPack",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798721237,
       "name": "Project Arena",
       "description": "Unlock a new arena pack."
     },
     {
       "apiname": "Arena_3Stamps",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798720202,
       "name": "Diligence as a goal",
       "description": "Get 3 stamps in any arena challenge."
     },
     {
       "apiname": "Arena_25Challenges",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798735819,
       "name": "Bloody Sport",
       "description": "Clear 25 different arena challenges."
     },
@@ -338,8 +338,8 @@
     },
     {
       "apiname": "Arena_GoldManhunt",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798743853,
       "name": "Deadly Venom",
       "description": ""
     },
@@ -352,8 +352,8 @@
     },
     {
       "apiname": "Arena_GoldSurvival",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798726008,
       "name": "The best strikes are the ones we avoid",
       "description": ""
     },
@@ -387,8 +387,8 @@
     },
     {
       "apiname": "Arena_HeliportAllOut",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798730703,
       "name": "Master of the Flying Assassins",
       "description": "Clear any challenge of the Heliport arena by throwing all enemies out."
     },
@@ -422,15 +422,15 @@
     },
     {
       "apiname": "Arena_CustomMode",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798722032,
       "name": "Fight the way you practice",
       "description": "Clear an arena challenge with the Custom Mode enabled."
     },
     {
       "apiname": "Arena_Randomizer",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798718927,
       "name": "A Bit Of Everything, Simultaneously",
       "description": "Attempt to clear any level with the Modifiers Randomizer enabled."
     }

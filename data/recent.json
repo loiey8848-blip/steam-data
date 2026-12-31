@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-31T12:00:05.625075+00:00",
+  "updated_at_utc": "2026-12-31T19:42:40.378849+00:00",
   "games": [
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_2weeks": 5275,
-      "playtime_forever": 5275,
+      "playtime_2weeks": 5500,
+      "playtime_forever": 5500,
       "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 5275,
+      "playtime_windows_forever": 5500,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -20,6 +20,17 @@
       "playtime_forever": 3844,
       "img_icon_url": "adfc47ee4fe9da2b969bc34c1c17afa4b162775c",
       "playtime_windows_forever": 3844,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2138710,
+      "name": "Sifu",
+      "playtime_2weeks": 1616,
+      "playtime_forever": 1616,
+      "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
+      "playtime_windows_forever": 1616,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -42,17 +53,6 @@
       "playtime_forever": 1587,
       "img_icon_url": "eb857f25aa72c7195c6d4c9f94e43c3fbbc745d2",
       "playtime_windows_forever": 1587,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2138710,
-      "name": "Sifu",
-      "playtime_2weeks": 1148,
-      "playtime_forever": 1148,
-      "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
-      "playtime_windows_forever": 1148,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -146,23 +146,23 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3681010,
-      "name": "Nioh 3",
-      "playtime_2weeks": 495,
-      "playtime_forever": 6281,
-      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
-      "playtime_windows_forever": 6281,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 282140,
       "name": "SOMA",
       "playtime_2weeks": 472,
       "playtime_forever": 472,
       "img_icon_url": "018a23ae2cd618b302731b91fcef5954c22d615c",
       "playtime_windows_forever": 472,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3681010,
+      "name": "Nioh 3",
+      "playtime_2weeks": 437,
+      "playtime_forever": 6281,
+      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
+      "playtime_windows_forever": 6281,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -328,6 +328,17 @@
       "playtime_forever": 137,
       "img_icon_url": "180fc448c6fb2d067a67f559196196b58cb22c8c",
       "playtime_windows_forever": 137,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "playtime_2weeks": 1,
+      "playtime_forever": 1127,
+      "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
+      "playtime_windows_forever": 1127,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
