@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-31T02:14:13.273857+00:00",
+  "updated_at_utc": "2026-12-31T12:00:05.625075+00:00",
   "games": [
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_2weeks": 5177,
-      "playtime_forever": 5177,
+      "playtime_2weeks": 5275,
+      "playtime_forever": 5275,
       "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 5177,
+      "playtime_windows_forever": 5275,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -58,6 +58,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 860950,
+      "name": "Mark of the Ninja: Remastered",
+      "playtime_2weeks": 1088,
+      "playtime_forever": 1088,
+      "img_icon_url": "15cafd79313f15077051ef753a66e50fd2c41596",
+      "playtime_windows_forever": 1088,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 2918090,
       "name": "Fear The Timeloop",
       "playtime_2weeks": 937,
@@ -75,28 +86,6 @@
       "playtime_forever": 831,
       "img_icon_url": "a587657b55806de8d8a1fb4adc9138cae8647aa1",
       "playtime_windows_forever": 831,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 860950,
-      "name": "Mark of the Ninja: Remastered",
-      "playtime_2weeks": 725,
-      "playtime_forever": 725,
-      "img_icon_url": "15cafd79313f15077051ef753a66e50fd2c41596",
-      "playtime_windows_forever": 725,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 3681010,
-      "name": "Nioh 3",
-      "playtime_2weeks": 699,
-      "playtime_forever": 6281,
-      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
-      "playtime_windows_forever": 6281,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -157,6 +146,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 3681010,
+      "name": "Nioh 3",
+      "playtime_2weeks": 495,
+      "playtime_forever": 6281,
+      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
+      "playtime_windows_forever": 6281,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 282140,
       "name": "SOMA",
       "playtime_2weeks": 472,
@@ -170,7 +170,7 @@
     {
       "appid": 1597580,
       "name": "Clid the Snail",
-      "playtime_2weeks": 439,
+      "playtime_2weeks": 432,
       "playtime_forever": 465,
       "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
       "playtime_windows_forever": 465,
@@ -278,6 +278,17 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 1938090,
+      "name": "Call of Duty®",
+      "playtime_2weeks": 68,
+      "playtime_forever": 11913,
+      "img_icon_url": "8eaf32220060344996cbf11f697a4f4be943e5f3",
+      "playtime_windows_forever": 11913,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 262060,
       "name": "Darkest Dungeon®",
       "playtime_2weeks": 54,
@@ -295,6 +306,28 @@
       "playtime_forever": 24,
       "img_icon_url": "9cd00d8e169e3fac185ce9268df580337dffc630",
       "playtime_windows_forever": 24,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2285550,
+      "name": "Doloc Town",
+      "playtime_2weeks": 19,
+      "playtime_forever": 19,
+      "img_icon_url": "64fd5eaf8e4543c3b694d2a27f8a97468ef92326",
+      "playtime_windows_forever": 19,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3981100,
+      "name": "Leaf it Alone",
+      "playtime_2weeks": 10,
+      "playtime_forever": 137,
+      "img_icon_url": "180fc448c6fb2d067a67f559196196b58cb22c8c",
+      "playtime_windows_forever": 137,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

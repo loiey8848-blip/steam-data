@@ -1,0 +1,571 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 2285550,
+  "game": "Doloc Town",
+  "total": 80,
+  "unlocked": 0,
+  "percent": 0.0,
+  "updated_at_utc": "2026-12-31T11:59:35.828290+00:00",
+  "achievements": [
+    {
+      "apiname": "achievements_000_030_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "First Step On The Farm",
+      "description": "Earned 1,000G."
+    },
+    {
+      "apiname": "achievements_000_030_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Ten-Thousandaire",
+      "description": "Earned 10,000G."
+    },
+    {
+      "apiname": "achievements_000_030_020",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Farmstead Mogul",
+      "description": "Earned 100,000G."
+    },
+    {
+      "apiname": "achievements_000_030_030",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Wealth Is The Way",
+      "description": "Earned 1,000,000G."
+    },
+    {
+      "apiname": "achievements_000_060_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Culinary Enthusiast",
+      "description": "Made 10 different recipes."
+    },
+    {
+      "apiname": "achievements_000_060_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Master Chef",
+      "description": "Made 50 different recipes."
+    },
+    {
+      "apiname": "achievements_000_060_020",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Overcooked",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_040_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "It’s Getting There",
+      "description": "Planted 100 crops."
+    },
+    {
+      "apiname": "achievements_000_040_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Post-Apocalyptic Oasis",
+      "description": "Planted 1000 crops."
+    },
+    {
+      "apiname": "achievements_000_040_020",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Taste of Ruin",
+      "description": "Cleared away the dead crop."
+    },
+    {
+      "apiname": "achievements_000_040_030",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Eden's Miracle",
+      "description": "Unlocked 18 seeds."
+    },
+    {
+      "apiname": "achievements_000_020_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Paths Everywhere",
+      "description": "Expanded the path on the far left of the farm."
+    },
+    {
+      "apiname": "achievements_000_050_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fishing 101",
+      "description": "Caught 20 fish."
+    },
+    {
+      "apiname": "achievements_000_050_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fish Lord",
+      "description": "Caught 200 fish."
+    },
+    {
+      "apiname": "achievements_000_070_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Treasure Hunter",
+      "description": "Opened 20 treasure chests."
+    },
+    {
+      "apiname": "achievements_000_500_045",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Exactly Right!",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_050",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Wandering The Wild",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_055",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Tayzer Was Never Here",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_060",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Leap of Faith",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_010_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "It’s...Getting…Hot?",
+      "description": "Switched to dry season."
+    },
+    {
+      "apiname": "achievements_000_010_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Second Milestone",
+      "description": "Reached the second year in-game."
+    },
+    {
+      "apiname": "achievements_000_000_050",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Old Pal?",
+      "description": "Repaired the Treaty Port with the Kon-Tiki Archipelago Alliance."
+    },
+    {
+      "apiname": "achievements_000_110_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Blooming Friendship",
+      "description": "Completed Kasia’s friendship storyline."
+    },
+    {
+      "apiname": "achievements_000_080_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Thirst for Knowledge",
+      "description": "Completed 5 chip analysis."
+    },
+    {
+      "apiname": "achievements_000_100_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Big Guy",
+      "description": "Defeated the Autonomous Vessel."
+    },
+    {
+      "apiname": "achievements_000_090_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Adventurer",
+      "description": "Completed 5 guild missions."
+    },
+    {
+      "apiname": "achievements_000_090_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Daily Grind",
+      "description": "Completed 30 guild missions."
+    },
+    {
+      "apiname": "achievements_000_000_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Beyond Their Grasp",
+      "description": "Unlocked double jump."
+    },
+    {
+      "apiname": "achievements_000_000_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A Flash of Light",
+      "description": "Unlocked sprint."
+    },
+    {
+      "apiname": "achievements_000_000_060",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Through The Roof!",
+      "description": "Obtained the Flying Motorcycle."
+    },
+    {
+      "apiname": "achievements_000_000_030",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Eden’s Tech",
+      "description": "Fixed the Environmental Modifier investigation."
+    },
+    {
+      "apiname": "achievements_000_000_020",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Doloc, Our New Home",
+      "description": "Read the sign at the top of River Valley."
+    },
+    {
+      "apiname": "achievements_000_000_040",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Mayor’s Glory",
+      "description": "Cleaned up the River Valley."
+    },
+    {
+      "apiname": "achievements_000_000_070",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "In Boots, and Bare Feet",
+      "description": "Arrived in the wetland."
+    },
+    {
+      "apiname": "achievements_000_500_005",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "I Am Stupid",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Art of Fishing",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_015",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Littering The Wasteland",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_020",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "8 Elixir",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_025",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fungus Outbreak",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_030",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "A False Heir",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_035",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "I Have Plenty",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_040",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Sleep Away The Doubt",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "One Take",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_000_080",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Concrete Jungle",
+      "description": "Arrived in the Old City Ruins."
+    },
+    {
+      "apiname": "achievements_000_000_090",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Valley Bloom",
+      "description": "Completed the final broadcast."
+    },
+    {
+      "apiname": "achievements_000_020_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Boundless",
+      "description": "Completed the final farm expansion."
+    },
+    {
+      "apiname": "achievements_000_020_020",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Groundbreaking",
+      "description": "Placed the basic drone onto the automated drone base station."
+    },
+    {
+      "apiname": "achievements_000_020_030",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Laid-back Farmer",
+      "description": "Operating 20 automated drones on your farm simultaneously."
+    },
+    {
+      "apiname": "achievements_000_020_040",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Cozy Shelter",
+      "description": "Unlocked the Outpost Camp."
+    },
+    {
+      "apiname": "achievements_000_020_050",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Damp Campsite",
+      "description": "Unlocked the Wetland Farm."
+    },
+    {
+      "apiname": "achievements_000_020_060",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Toasty Haven",
+      "description": "Unlocked the Old City Farm."
+    },
+    {
+      "apiname": "achievements_000_040_040",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Genetic 101",
+      "description": "Breed your first genetically modified crop."
+    },
+    {
+      "apiname": "achievements_000_040_050",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "The Chosen One",
+      "description": "Breed a crop filled with multiple genes."
+    },
+    {
+      "apiname": "achievements_000_040_060",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Code of Life",
+      "description": "Unlocked 20 distinct gene capsules."
+    },
+    {
+      "apiname": "achievements_000_070_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Glory Beneath the Soil",
+      "description": "Opened 50 treasure chests."
+    },
+    {
+      "apiname": "achievements_000_080_100",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Master of the Past",
+      "description": "Unlocked all chip & plant archives."
+    },
+    {
+      "apiname": "achievements_000_100_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "'Siege Warfare'",
+      "description": "Defeated the Guardian of the Old City."
+    },
+    {
+      "apiname": "achievements_000_100_020",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Firecrackers Ring in the New Year",
+      "description": "Defeated the New Year Monster."
+    },
+    {
+      "apiname": "achievements_000_110_500",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Inner Circle",
+      "description": "Reached maximum favorability with 5 townsfolk."
+    },
+    {
+      "apiname": "achievements_000_110_600",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Networking Queen",
+      "description": "Reached maximum favorability with 10 townsfolk."
+    },
+    {
+      "apiname": "achievements_000_120_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Warmth of Life",
+      "description": "Raised your first animal."
+    },
+    {
+      "apiname": "achievements_000_120_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Noah's Ark",
+      "description": "Raised 4 different kinds of animals."
+    },
+    {
+      "apiname": "achievements_000_120_100",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Abundant Collection",
+      "description": "Breed 10 distinct fish-variants."
+    },
+    {
+      "apiname": "achievements_000_130_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Bustling Hub",
+      "description": "Fully upgrade the Treaty Port to its final form."
+    },
+    {
+      "apiname": "achievements_000_130_100",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Forever Home",
+      "description": "Maxed out Doloc Town reputations."
+    },
+    {
+      "apiname": "achievements_000_130_110",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Child of Tides",
+      "description": "Maxed out Kon-Tiki faction reputations."
+    },
+    {
+      "apiname": "achievements_000_130_120",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Friend of the Mountains",
+      "description": "Maxed out Cerro Rico faction reputations."
+    },
+    {
+      "apiname": "achievements_000_130_130",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Heaven's Blessing",
+      "description": "Maxed out Skychild faction reputations."
+    },
+    {
+      "apiname": "achievements_000_130_140",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Honored Guest of the Citadel",
+      "description": "Maxed out Vulture Citadel reputations."
+    },
+    {
+      "apiname": "achievements_000_140_000",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Salmon's Blessing",
+      "description": "Obtained the highest certification from the Light Man during the Salmon Fest."
+    },
+    {
+      "apiname": "achievements_000_140_010",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "MUSHROOM!",
+      "description": "Claimed the first place in the Mushroom Fest."
+    },
+    {
+      "apiname": "achievements_000_140_020",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "New Year's Eve Gathering",
+      "description": "Attended the New Year Dinner."
+    },
+    {
+      "apiname": "achievements_000_500_070",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Heart",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_080",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Sanctuary",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_090",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Bin Philosophy Session",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_100",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Circular Harvest",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_110",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Fade in Water",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_120",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "No Rest for the Strong",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_130",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Inevitable Fate",
+      "description": ""
+    },
+    {
+      "apiname": "achievements_000_500_140",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "King of Doloc",
+      "description": ""
+    }
+  ]
+}

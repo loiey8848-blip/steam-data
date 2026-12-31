@@ -3,9 +3,9 @@
   "appid": 860950,
   "game": "Mark of the Ninja: Remastered",
   "total": 38,
-  "unlocked": 35,
-  "percent": 92.1,
-  "updated_at_utc": "2026-12-31T02:12:44.158493+00:00",
+  "unlocked": 38,
+  "percent": 100.0,
+  "updated_at_utc": "2026-12-31T11:58:36.005302+00:00",
   "achievements": [
     {
       "apiname": "hisomus_heir",
@@ -51,15 +51,15 @@
     },
     {
       "apiname": "true_ninja",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798717141,
       "name": "True Ninja",
       "description": "Complete the game in New Game Plus."
     },
     {
       "apiname": "descendent",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798685120,
       "name": "Descendent of Iga",
       "description": "Earn three stars in every level."
     },
@@ -79,8 +79,8 @@
     },
     {
       "apiname": "marked",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798685315,
       "name": "Marked",
       "description": "Earn all of the upgrades."
     },

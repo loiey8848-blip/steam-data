@@ -2,10 +2,10 @@
   "steamid": "76561198098784097",
   "appid": 3981100,
   "game": "Leaf it Alone",
-  "total": 18,
-  "unlocked": 18,
-  "percent": 100.0,
-  "updated_at_utc": "2026-09-15T06:53:37.813036+00:00",
+  "total": 54,
+  "unlocked": 53,
+  "percent": 98.1,
+  "updated_at_utc": "2026-12-31T12:00:05.268772+00:00",
   "achievements": [
     {
       "apiname": "ACH_OBTAIN_ANY_ITEM",
@@ -117,21 +117,273 @@
       "achieved": 1,
       "unlocktime": 1780727537,
       "name": "Need for Sweep",
-      "description": "Complete the game in under 40 minutes"
+      "description": "Complete the Hometown in under 40 minutes"
     },
     {
       "apiname": "ACH_INLETLESS_RUN",
       "achieved": 1,
       "unlocktime": 1780727537,
       "name": "Craftsman",
-      "description": "Complete the game without repairing any leaf inlets"
+      "description": "Complete the Hometown without repairing any leaf inlets"
     },
     {
       "apiname": "ACH_COMPLETE_ALL_OBJECTIVES",
       "achieved": 1,
       "unlocktime": 1780726214,
       "name": "Perfectionist",
-      "description": "Complete all objectives in the game"
+      "description": "Complete all objectives in the Hometown"
+    },
+    {
+      "apiname": "ACH_COMPLETE_ALL_OBJECTIVES_CASTLE",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Castle Conquered",
+      "description": "Complete all objectives in castle"
+    },
+    {
+      "apiname": "ACH_CLEAN_UP_ALL_LEAVES_CASTLE",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Here we go again...",
+      "description": "Clean up all leaves in castle"
+    },
+    {
+      "apiname": "ACH_RING_BELL",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Ring My Bell",
+      "description": "Hit a bell with a leaf bag and make it ring"
+    },
+    {
+      "apiname": "ACH_SIXTY_SEVEN",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "The 67 Club",
+      "description": "Score exactly 67 points at the shooting range"
+    },
+    {
+      "apiname": "ACH_ASSEMBLE_ALL_MOSAICS",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Piece by piece",
+      "description": "Assemble all mosaics"
+    },
+    {
+      "apiname": "ACH_ASSEMBLE_BROKEN_MOSAIC",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "Sisyphus",
+      "description": "Destroy a mosaic and then assemble it again"
+    },
+    {
+      "apiname": "ACH_COMPLETE_MEMORY_ACTIVITY",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "No Peeking!",
+      "description": "Complete a memory game"
+    },
+    {
+      "apiname": "ACH_COMPLETE_CROSSBOW_ACTIVITY",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Bullseye",
+      "description": "Pass the crossbow test"
+    },
+    {
+      "apiname": "ACH_COMPLETE_SLIDING_PUZZLE_ACTIVITY",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "A Little to the Right",
+      "description": "Solve a sliding puzzle"
+    },
+    {
+      "apiname": "ACH_COMPLETE_PETAL_SORT_ACTIVITY",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Know your place",
+      "description": "Sort flower petals"
+    },
+    {
+      "apiname": "ACH_UNLOCK_COURTYARD",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Parole",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_UNLOCK_DINETTE",
+      "achieved": 1,
+      "unlocktime": 1798688365,
+      "name": "Bon Appétit!",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_UNLOCK_HALLWAY",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Castle or Museum?",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_UNLOCK_LOVE_GARDEN",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Carefree Corner",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_UNLOCK_THRONE_ROOM",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Your Excellency!",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_SELL_WORTHY_LEAF_BAG",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Trade Master",
+      "description": "Sell a leaf bag for $10"
+    },
+    {
+      "apiname": "ACH_FIND_ALL_COLLECTABLES_CASTLE",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Poker Hand",
+      "description": "Collect all playing cards"
+    },
+    {
+      "apiname": "ACH_PUT_BOOKS_ON_BOOKSHELF",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Librarian",
+      "description": "Put all books on the bookshelf"
+    },
+    {
+      "apiname": "ACH_COMPLETE_ALL_OBJECTIVES_SAKURA",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Like a Monk",
+      "description": "Complete all objectives in Sakura"
+    },
+    {
+      "apiname": "ACH_CLEAN_UP_ALL_LEAVES_SAKURA",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Reaching Zen",
+      "description": "Clean up all leaves in Sakura"
+    },
+    {
+      "apiname": "ACH_ACCUMULATE_MONEY",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Big Fish",
+      "description": "Earn $250 in one go"
+    },
+    {
+      "apiname": "ACH_BUY_TRACTOR",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "They see me rollin'",
+      "description": "Buy a mini tractor"
+    },
+    {
+      "apiname": "ACH_COLLECT_LEAVES_AT_DRIVING_SPEED",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Drive-by cleaning",
+      "description": "Collect leaves when driving at no less than 6 m/s"
+    },
+    {
+      "apiname": "ACH_DUMP_PRESET_LEAF_BAGS",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Bag to Basics",
+      "description": "Dispose of leaf bags spread across the park"
+    },
+    {
+      "apiname": "ACH_FIND_ALL_COLLECTABLES_SAKURA",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Gotta Find 'em All",
+      "description": "Collect all battle cards"
+    },
+    {
+      "apiname": "ACH_FULLY_UPGRADE_TRACTOR",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Pimp My Tractor",
+      "description": "Fully upgrade the mini tractor"
+    },
+    {
+      "apiname": "ACH_LIGHT_UP_LANTERNS",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Bright Idea",
+      "description": "Light up all of the hanging lanterns"
+    },
+    {
+      "apiname": "ACH_SPIN_ALL_PINWHEELS",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Spin Me Round",
+      "description": "Make all pinwheels spin at once"
+    },
+    {
+      "apiname": "ACH_SUCK_UP_LEAVES",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Herbivore",
+      "description": "Suck up 10,000 leaves with a leaf blower"
+    },
+    {
+      "apiname": "ACH_UNLOCK_TEMPLE",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Indiana Brooms",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_UNLOCK_SHRINES",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Your time to shrine",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_UNLOCK_LANTERNS",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Lightkeeper",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_UNLOCK_PARK",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Touch the Grass",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_UNLOCK_DOG_RUN",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Pawsome!",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_UNLOCK_ANCIENT_TREE",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "Ancient Acorn",
+      "description": ""
+    },
+    {
+      "apiname": "ACH_COMPLETE_STORY_MODE",
+      "achieved": 1,
+      "unlocktime": 1798716385,
+      "name": "500k leaves later...",
+      "description": "Complete the story mode"
     }
   ]
 }
