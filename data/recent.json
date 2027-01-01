@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2027-01-01T09:23:57.396335+00:00",
+  "updated_at_utc": "2027-01-01T17:59:57.336816+00:00",
   "games": [
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_2weeks": 6055,
-      "playtime_forever": 6055,
+      "playtime_2weeks": 6486,
+      "playtime_forever": 6486,
       "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 6055,
+      "playtime_windows_forever": 6486,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -16,10 +16,10 @@
     {
       "appid": 2138710,
       "name": "Sifu",
-      "playtime_2weeks": 2108,
-      "playtime_forever": 2108,
+      "playtime_2weeks": 2618,
+      "playtime_forever": 2618,
       "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
-      "playtime_windows_forever": 2108,
+      "playtime_windows_forever": 2618,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -201,17 +201,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3681010,
-      "name": "Nioh 3",
-      "playtime_2weeks": 241,
-      "playtime_forever": 6281,
-      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
-      "playtime_windows_forever": 6281,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1051310,
       "name": "Paper Dolls Original",
       "playtime_2weeks": 239,
@@ -229,6 +218,17 @@
       "playtime_forever": 12067,
       "img_icon_url": "8eaf32220060344996cbf11f697a4f4be943e5f3",
       "playtime_windows_forever": 12067,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 3681010,
+      "name": "Nioh 3",
+      "playtime_2weeks": 182,
+      "playtime_forever": 6281,
+      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
+      "playtime_windows_forever": 6281,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

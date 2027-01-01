@@ -3,9 +3,9 @@
   "appid": 2138710,
   "game": "Sifu",
   "total": 61,
-  "unlocked": 56,
-  "percent": 91.8,
-  "updated_at_utc": "2027-01-01T09:23:28.246395+00:00",
+  "unlocked": 59,
+  "percent": 96.7,
+  "updated_at_utc": "2027-01-01T17:59:27.035520+00:00",
   "achievements": [
     {
       "apiname": "SifuPlatinum",
@@ -366,8 +366,8 @@
     },
     {
       "apiname": "Arena_TigerAll",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798806599,
       "name": "Crouching Tiger",
       "description": "Clear all tiger arena challenges."
     },
@@ -380,8 +380,8 @@
     },
     {
       "apiname": "Arena_HighStamps",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798819096,
       "name": "Skill and an even stronger will",
       "description": "Collect 240 stamps in arenas."
     },
@@ -394,8 +394,8 @@
     },
     {
       "apiname": "Arena_SnowballKill",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798799622,
       "name": "Here Cometh the Iceman",
       "description": "Finish the target with a snowball in the \"Cyclone\" arena challenge."
     },
