@@ -3,9 +3,9 @@
   "appid": 2138710,
   "game": "Sifu",
   "total": 61,
-  "unlocked": 51,
-  "percent": 83.6,
-  "updated_at_utc": "2026-12-31T19:42:10.559473+00:00",
+  "unlocked": 54,
+  "percent": 88.5,
+  "updated_at_utc": "2027-01-01T01:15:34.104356+00:00",
   "achievements": [
     {
       "apiname": "SifuPlatinum",
@@ -331,8 +331,8 @@
     },
     {
       "apiname": "Arena_45Challenges",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798756664,
       "name": "Martial Hub",
       "description": "Clear 45 different arena challenges."
     },
@@ -345,8 +345,8 @@
     },
     {
       "apiname": "Arena_GoldCapture",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798748788,
       "name": "Secure, Protect, Leave",
       "description": ""
     },
@@ -415,8 +415,8 @@
     },
     {
       "apiname": "Arena_Music",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798759319,
       "name": "Beatmaker",
       "description": ""
     },

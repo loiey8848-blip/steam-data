@@ -1,14 +1,25 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2026-12-31T19:42:40.378849+00:00",
+  "updated_at_utc": "2027-01-01T01:16:05.023068+00:00",
   "games": [
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_2weeks": 5500,
-      "playtime_forever": 5500,
+      "playtime_2weeks": 5825,
+      "playtime_forever": 5825,
       "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 5500,
+      "playtime_windows_forever": 5825,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2138710,
+      "name": "Sifu",
+      "playtime_2weeks": 1944,
+      "playtime_forever": 1944,
+      "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
+      "playtime_windows_forever": 1944,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -20,17 +31,6 @@
       "playtime_forever": 3844,
       "img_icon_url": "adfc47ee4fe9da2b969bc34c1c17afa4b162775c",
       "playtime_windows_forever": 3844,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
-      "appid": 2138710,
-      "name": "Sifu",
-      "playtime_2weeks": 1616,
-      "playtime_forever": 1616,
-      "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
-      "playtime_windows_forever": 1616,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
