@@ -3,9 +3,9 @@
   "appid": 413150,
   "game": "Stardew Valley",
   "total": 49,
-  "unlocked": 21,
-  "percent": 42.9,
-  "updated_at_utc": "2027-01-01T01:13:39.297286+00:00",
+  "unlocked": 25,
+  "percent": 51.0,
+  "updated_at_utc": "2027-01-01T09:21:33.173989+00:00",
   "achievements": [
     {
       "apiname": "a0",
@@ -58,8 +58,8 @@
     },
     {
       "apiname": "7",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798775655,
       "name": "Best Friends",
       "description": "Reach a 10-heart friend level with someone."
     },
@@ -79,8 +79,8 @@
     },
     {
       "apiname": "12",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798775669,
       "name": "Networking",
       "description": "Reach a 5-heart friend level with 10 people."
     },
@@ -93,15 +93,15 @@
     },
     {
       "apiname": "15",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798774260,
       "name": "Cook",
       "description": "Cook 10 different recipes."
     },
     {
       "apiname": "16",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798774653,
       "name": "Sous Chef",
       "description": "Cook 25 different recipes."
     },

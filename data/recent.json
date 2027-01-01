@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2027-01-01T01:16:05.023068+00:00",
+  "updated_at_utc": "2027-01-01T09:23:57.396335+00:00",
   "games": [
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_2weeks": 5825,
-      "playtime_forever": 5825,
+      "playtime_2weeks": 6055,
+      "playtime_forever": 6055,
       "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 5825,
+      "playtime_windows_forever": 6055,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -16,10 +16,10 @@
     {
       "appid": 2138710,
       "name": "Sifu",
-      "playtime_2weeks": 1944,
-      "playtime_forever": 1944,
+      "playtime_2weeks": 2108,
+      "playtime_forever": 2108,
       "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
-      "playtime_windows_forever": 1944,
+      "playtime_windows_forever": 2108,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -157,17 +157,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 3681010,
-      "name": "Nioh 3",
-      "playtime_2weeks": 437,
-      "playtime_forever": 6281,
-      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
-      "playtime_windows_forever": 6281,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 1597580,
       "name": "Clid the Snail",
       "playtime_2weeks": 432,
@@ -212,12 +201,34 @@
       "playtime_deck_forever": 0
     },
     {
+      "appid": 3681010,
+      "name": "Nioh 3",
+      "playtime_2weeks": 241,
+      "playtime_forever": 6281,
+      "img_icon_url": "6fd20bd9cb64d2282d8eeeb4af058c382620e18c",
+      "playtime_windows_forever": 6281,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
       "appid": 1051310,
       "name": "Paper Dolls Original",
       "playtime_2weeks": 239,
       "playtime_forever": 239,
       "img_icon_url": "9f66a0b091eea93dd92472e8c55a9a61af4c975f",
       "playtime_windows_forever": 239,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1938090,
+      "name": "Call of Duty®",
+      "playtime_2weeks": 222,
+      "playtime_forever": 12067,
+      "img_icon_url": "8eaf32220060344996cbf11f697a4f4be943e5f3",
+      "playtime_windows_forever": 12067,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -278,12 +289,12 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1938090,
-      "name": "Call of Duty®",
-      "playtime_2weeks": 68,
-      "playtime_forever": 11913,
-      "img_icon_url": "8eaf32220060344996cbf11f697a4f4be943e5f3",
-      "playtime_windows_forever": 11913,
+      "appid": 3907790,
+      "name": "OxyRail",
+      "playtime_2weeks": 86,
+      "playtime_forever": 86,
+      "img_icon_url": "4e1465d3846abb6c18800ec9701ca181985a9000",
+      "playtime_windows_forever": 86,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

@@ -3,9 +3,9 @@
   "appid": 2138710,
   "game": "Sifu",
   "total": 61,
-  "unlocked": 54,
-  "percent": 88.5,
-  "updated_at_utc": "2027-01-01T01:15:34.104356+00:00",
+  "unlocked": 56,
+  "percent": 91.8,
+  "updated_at_utc": "2027-01-01T09:23:28.246395+00:00",
   "achievements": [
     {
       "apiname": "SifuPlatinum",
@@ -359,8 +359,8 @@
     },
     {
       "apiname": "Arena_GoldTimePerf",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798766954,
       "name": "A Touch of Acumen",
       "description": ""
     },
@@ -408,8 +408,8 @@
     },
     {
       "apiname": "Arena_Car",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798774290,
       "name": "Bonus Stage",
       "description": ""
     },
