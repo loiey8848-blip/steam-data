@@ -3,9 +3,9 @@
   "appid": 2138710,
   "game": "Sifu",
   "total": 61,
-  "unlocked": 59,
-  "percent": 96.7,
-  "updated_at_utc": "2027-01-01T17:59:27.035520+00:00",
+  "unlocked": 61,
+  "percent": 100.0,
+  "updated_at_utc": "2027-01-01T23:25:42.788100+00:00",
   "achievements": [
     {
       "apiname": "SifuPlatinum",
@@ -373,8 +373,8 @@
     },
     {
       "apiname": "Arena_DragonAll",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798841627,
       "name": "Hidden Dragon",
       "description": "Clear all dragon arena challenges."
     },
@@ -401,8 +401,8 @@
     },
     {
       "apiname": "Arena_LakeKill",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798829851,
       "name": "Fighter in the Pond",
       "description": "Throw the Disciple in the lake in the \"Bellowing Mountains\" arena challenge."
     },

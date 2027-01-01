@@ -3,9 +3,9 @@
   "appid": 2816950,
   "game": "Yaoling: Mythical Journey",
   "total": 69,
-  "unlocked": 1,
-  "percent": 1.4,
-  "updated_at_utc": "2026-09-15T06:53:01.854192+00:00",
+  "unlocked": 4,
+  "percent": 5.8,
+  "updated_at_utc": "2027-01-01T23:25:52.933387+00:00",
   "achievements": [
     {
       "apiname": "ACHV_ZUICHUDEHUOBAN",
@@ -149,8 +149,8 @@
     },
     {
       "apiname": "ACHV_QUANDASHENMUZONG",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798844349,
       "name": "Splitting Wood",
       "description": "Defeat the School of Nature"
     },
@@ -240,15 +240,15 @@
     },
     {
       "apiname": "ACHV_XIAOCAIYIDIE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798842594,
       "name": "Souped Up",
       "description": "Win your first Yaoling Keeper duel"
     },
     {
       "apiname": "ACHV_JIAQINGJIUSHU",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798845084,
       "name": "Practice Makes Perfect",
       "description": "Successfully seal 15 Yaolings"
     },

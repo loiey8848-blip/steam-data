@@ -1,14 +1,14 @@
 {
   "steamid": "76561198098784097",
-  "updated_at_utc": "2027-01-01T17:59:57.336816+00:00",
+  "updated_at_utc": "2027-01-01T23:26:14.242405+00:00",
   "games": [
     {
       "appid": 413150,
       "name": "Stardew Valley",
-      "playtime_2weeks": 6486,
-      "playtime_forever": 6486,
+      "playtime_2weeks": 6685,
+      "playtime_forever": 6685,
       "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
-      "playtime_windows_forever": 6486,
+      "playtime_windows_forever": 6685,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -16,10 +16,10 @@
     {
       "appid": 2138710,
       "name": "Sifu",
-      "playtime_2weeks": 2618,
-      "playtime_forever": 2618,
+      "playtime_2weeks": 2858,
+      "playtime_forever": 2858,
       "img_icon_url": "3930eb06cc31a6c91ab243afd4c45f49c9d0c5c1",
-      "playtime_windows_forever": 2618,
+      "playtime_windows_forever": 2858,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -157,17 +157,6 @@
       "playtime_deck_forever": 0
     },
     {
-      "appid": 1597580,
-      "name": "Clid the Snail",
-      "playtime_2weeks": 432,
-      "playtime_forever": 465,
-      "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
-      "playtime_windows_forever": 465,
-      "playtime_mac_forever": 0,
-      "playtime_linux_forever": 0,
-      "playtime_deck_forever": 0
-    },
-    {
       "appid": 956030,
       "name": "Creaks",
       "playtime_2weeks": 368,
@@ -218,6 +207,17 @@
       "playtime_forever": 12067,
       "img_icon_url": "8eaf32220060344996cbf11f697a4f4be943e5f3",
       "playtime_windows_forever": 12067,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 1597580,
+      "name": "Clid the Snail",
+      "playtime_2weeks": 214,
+      "playtime_forever": 465,
+      "img_icon_url": "5cb01968a8d33cf9af407298f17216f3cd700b16",
+      "playtime_windows_forever": 465,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0
@@ -295,6 +295,17 @@
       "playtime_forever": 86,
       "img_icon_url": "4e1465d3846abb6c18800ec9701ca181985a9000",
       "playtime_windows_forever": 86,
+      "playtime_mac_forever": 0,
+      "playtime_linux_forever": 0,
+      "playtime_deck_forever": 0
+    },
+    {
+      "appid": 2816950,
+      "name": "Yaoling: Mythical Journey",
+      "playtime_2weeks": 60,
+      "playtime_forever": 79,
+      "img_icon_url": "4a30353999d0a31242b875e4ae49922cd92eab75",
+      "playtime_windows_forever": 79,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0

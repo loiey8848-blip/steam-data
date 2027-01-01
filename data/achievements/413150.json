@@ -3,9 +3,9 @@
   "appid": 413150,
   "game": "Stardew Valley",
   "total": 49,
-  "unlocked": 25,
-  "percent": 51.0,
-  "updated_at_utc": "2027-01-01T17:57:28.211322+00:00",
+  "unlocked": 27,
+  "percent": 55.1,
+  "updated_at_utc": "2027-01-01T23:23:42.329539+00:00",
   "achievements": [
     {
       "apiname": "a0",
@@ -184,8 +184,8 @@
     },
     {
       "apiname": "29",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798833884,
       "name": "Gofer",
       "description": "Complete 10 'Help Wanted' requests."
     },
@@ -198,8 +198,8 @@
     },
     {
       "apiname": "31",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798844015,
       "name": "Polyculture",
       "description": "Ship 15 of each crop."
     },
