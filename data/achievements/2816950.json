@@ -3,9 +3,9 @@
   "appid": 2816950,
   "game": "Yaoling: Mythical Journey",
   "total": 69,
-  "unlocked": 4,
-  "percent": 5.8,
-  "updated_at_utc": "2027-01-01T23:25:52.933387+00:00",
+  "unlocked": 15,
+  "percent": 21.7,
+  "updated_at_utc": "2027-01-02T05:00:48.282416+00:00",
   "achievements": [
     {
       "apiname": "ACHV_ZUICHUDEHUOBAN",
@@ -23,36 +23,36 @@
     },
     {
       "apiname": "ACHV_SHENGHUOZUOFAN",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798849749,
       "name": "Fired Up",
       "description": "Invite Collie to your village"
     },
     {
       "apiname": "ACHV_SHENGYIKAIZHANG",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798848834,
       "name": "Entrepreneur",
       "description": "Invite Chu-Chu to your village"
     },
     {
       "apiname": "ACHV_KAIGENTUDI",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798856769,
       "name": "New Sprout",
       "description": "Invite Holly to your village"
     },
     {
       "apiname": "ACHV_JIANLILIECHANG",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798858044,
       "name": "On the Hunt",
       "description": "Invite Yamma to your village"
     },
     {
       "apiname": "ACHV_KAISHIXIUXING",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798862095,
       "name": "First Lesson",
       "description": "Invite Wu'er to your village"
     },
@@ -156,15 +156,15 @@
     },
     {
       "apiname": "ACHV_JIAOCAISHOUWANGZONG",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798847679,
       "name": "Taming Beasts",
       "description": "Defeat the School of Beasts"
     },
     {
       "apiname": "ACHV_HENGSAOCHONGMINGZONG",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798860880,
       "name": "Squashing Bugs",
       "description": "Defeat the School of Insects"
     },
@@ -233,8 +233,8 @@
     },
     {
       "apiname": "ACHV_DUIJUELIETIANZONG",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798855614,
       "name": "Hunting Prey",
       "description": "Defeat the School of Hunt"
     },
@@ -254,8 +254,8 @@
     },
     {
       "apiname": "ACHV_YISE",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798852959,
       "name": "Exotic!",
       "description": "Obtain a rare colored Yaoling"
     },
@@ -268,15 +268,15 @@
     },
     {
       "apiname": "ACHV_FUHU",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798851924,
       "name": "Roar of Fire",
       "description": "Defeat the Lord of Flames"
     },
     {
       "apiname": "ACHV_XIANGLONG",
-      "achieved": 0,
-      "unlocktime": 0,
+      "achieved": 1,
+      "unlocktime": 1798864750,
       "name": "Memory of Malice",
       "description": "Defeat the Lord of Plague"
     },

@@ -1,0 +1,53 @@
+{
+  "steamid": "76561198098784097",
+  "appid": 1983690,
+  "game": "Forest Camp Story",
+  "total": 6,
+  "unlocked": 5,
+  "percent": 83.3,
+  "updated_at_utc": "2027-01-02T05:00:25.924008+00:00",
+  "achievements": [
+    {
+      "apiname": "KAIROKUN",
+      "achieved": 0,
+      "unlocktime": 0,
+      "name": "It was more pleasant than just the park.",
+      "description": "Proof of a splendid campsite that Kairobot is also satisfied with."
+    },
+    {
+      "apiname": "ENDING",
+      "achieved": 1,
+      "unlocktime": 1798234216,
+      "name": "Vacation is off to camp..",
+      "description": "Proof of running a campsite for many years."
+    },
+    {
+      "apiname": "HIGH_HILL",
+      "achieved": 1,
+      "unlocktime": 1798234216,
+      "name": "A hill where you can see the stars in the sky.",
+      "description": "Proof of a campsite with a great view."
+    },
+    {
+      "apiname": "UFO",
+      "achieved": 1,
+      "unlocktime": 1798234216,
+      "name": "○ × △ ※ ～ (Hello from space)",
+      "description": "Proof of an attractive campsite where aliens come to visit."
+    },
+    {
+      "apiname": "CAPYBARA",
+      "achieved": 1,
+      "unlocktime": 1797008493,
+      "name": "A popular hot spring lover has arrived.",
+      "description": "Proof of a wonderful campsite where capybaras also come."
+    },
+    {
+      "apiname": "TENT",
+      "achieved": 1,
+      "unlocktime": 1796743938,
+      "name": "Setting up a tent is the first step in camping.",
+      "description": "Proof of setting up a tent for the first time."
+    }
+  ]
+}
